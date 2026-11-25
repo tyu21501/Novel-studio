@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "catalog_version": "1.0.0",
+  "scope": "research",
+  "authority": "candidate-until-reviewed-and-transaction-committed",
+  "recipes": [
+    {
+      "recipe_id": "source-curation",
+      "title_zh_tw": "來源整理與作品／章界修正",
+      "roles": ["director", "corpus-curator", "evidence-reviewer", "director"],
+      "required_inputs": ["user-instruction", "source-scope", "source-access-policy"],
+      "deliverables": [{"kind": "source-curation", "owner": "corpus-curator"}, {"kind": "evidence-review", "owner": "evidence-reviewer"}],
+      "acceptance_criteria": ["來源定位、版本、雜湊與使用範圍可核對", "身分與章界候選逐項覆核，排除具有交易證據", "相同內容 SHA-256 才能確認完全重複"],
+      "transaction_adapters": ["scripts/v3_source_hash_transaction.py", "scripts/v3_source_work_identity_decision.py", "scripts/v3_chapter_catalog_successor_transaction.py", "scripts/v3_source_terminal_transaction.py"]
+    },
+    {
+      "recipe_id": "novel-analysis",
+      "title_zh_tw": "小說逐章、跨章與全書分析",
+      "roles": ["director", "novel-analyst", "evidence-reviewer", "director"],
+      "required_inputs": ["user-instruction", "chapter-scope", "source-bindings", "execution-contract"],
+      "deliverables": [{"kind": "chapter-analysis", "owner": "novel-analyst"}, {"kind": "evidence-review", "owner": "evidence-reviewer"}],
+      "acceptance_criteria": ["章界與作品身分先通過覆核", "每章分析對應實際來源、精確範圍與執行證據，未讀不算完成", "完成分子只含有效且不重複章級證據；全書綜述不得替代逐章分析"],
+      "transaction_adapters": ["scripts/v3_source_terminal_transaction.py"]
+    },
+    {
+      "recipe_id": "domain-research",
+      "title_zh_tw": "跨領域研究與小說應用簡報",
+      "roles": ["director", "research-analyst", "evidence-reviewer", "director"],
+      "required_inputs": ["user-instruction", "question-scope", "source-access-policy", "execution-contract"],
+      "deliverables": [{"kind": "domain-research", "owner": "research-analyst"}, {"kind": "evidence-review", "owner": "evidence-reviewer"}],
+      "acceptance_criteria": ["每題至少兩個獨立來源，其中一個第一手或權威來源", "實證、傳統、假說與虛構分開，讀取及使用權限可核對", "交付具體小說用途與限制，專業資料不冒充小說 R3"],
+      "transaction_adapters": []
+    },
+    {
+      "recipe_id": "craft-synthesis",
+      "title_zh_tw": "技法提煉、反例與應用練習",
+      "roles": ["director", "craft-synthesizer", "evidence-reviewer", "director"],
+      "required_inputs": ["user-instruction", "evidence-scope", "claim-registry", "execution-contract"],
+      "deliverables": [{"kind": "craft-synthesis", "owner": "craft-synthesizer"}, {"kind": "evidence-review", "owner": "evidence-reviewer"}],
+      "acceptance_criteria": ["技法卡具機制、適用條件、限制、反例及不可挪用指紋", "適用與不適用練習在外部小說專案執行，不計作研究來源", "R4 候選由凍結登錄表及既有晉升交易逐項審結，不設定晉升數量配額"],
+      "transaction_adapters": ["scripts/knowledge_promotion_engine.py", "scripts/v3_claim_registry.py"]
+    },
+    {
+      "recipe_id": "evidence-review",
+      "title_zh_tw": "來源、分析、技法與 R4 獨立覆核",
+      "roles": ["director", "evidence-reviewer", "director"],
+      "required_inputs": ["user-instruction", "candidate-snapshot", "source-bindings", "producer-provenance", "execution-contract"],
+      "deliverables": [{"kind": "evidence-review", "owner": "evidence-reviewer"}],
+      "acceptance_criteria": ["精確候選、來源與角色契約雜湊一致", "宿主證明覆核脈絡不同且未參與製作，角色自述不算證據", "逐項核對實際來源與結論，修訂後重跑受影響範圍；覆核不等於交易已提交"],
+      "transaction_adapters": []
+    }
+  ]
+}

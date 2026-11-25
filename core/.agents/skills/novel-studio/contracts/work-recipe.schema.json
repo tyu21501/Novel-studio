@@ -1,0 +1,294 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://novel-studio.local/contracts/work-recipe.schema.json",
+  "title": "Novel Studio 工作配方目錄",
+  "description": "以輸入參照、權限、角色、產物與驗收條件描述可重現的小說工作配方；不得嵌入正文。",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "catalog_version",
+    "authority",
+    "recipes"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "catalog_version": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
+    },
+    "authority": {
+      "const": "workflow-candidate-only"
+    },
+    "recipes": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "$ref": "#/$defs/recipe"
+      }
+    }
+  },
+  "$defs": {
+    "role": {
+      "enum": [
+        "canon-steward",
+        "corpus-curator",
+        "craft-synthesizer",
+        "director",
+        "editor",
+        "evidence-reviewer",
+        "novel-analyst",
+        "reader-qa",
+        "research-analyst",
+        "scene-writer",
+        "story-architect"
+      ]
+    },
+    "mode": {
+      "enum": [
+        "setting-room",
+        "drafting",
+        "developmental-review",
+        "line-copy-edit",
+        "finalization"
+      ]
+    },
+    "artifactKind": {
+      "enum": [
+        "task-brief",
+        "project-contract",
+        "task-contract",
+        "style-contract",
+        "accepted-prose",
+        "canon-snapshot",
+        "story-contract",
+        "planning-contract",
+        "spoiler-boundary",
+        "research-brief",
+        "draft",
+        "canon-delta",
+        "editorial-report",
+        "narrative-evidence",
+        "release-gate",
+        "handoff",
+        "task-state",
+        "recovery-manifest",
+        "tool-report",
+        "other"
+      ]
+    },
+    "input": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "input_id",
+        "required",
+        "authority",
+        "description_zh_tw"
+      ],
+      "properties": {
+        "input_id": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9-]*$"
+        },
+        "required": {
+          "type": "boolean"
+        },
+        "authority": {
+          "enum": [
+            "user-instruction",
+            "accepted-prose",
+            "project-canon",
+            "approved-outline",
+            "style-contract",
+            "task-contract",
+            "external-requirement",
+            "candidate-support"
+          ]
+        },
+        "description_zh_tw": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "permissions": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "read_project",
+        "external_research",
+        "create_prose",
+        "modify_prose",
+        "propose_canon",
+        "commit_canon",
+        "finalize"
+      ],
+      "properties": {
+        "read_project": {
+          "type": "boolean"
+        },
+        "external_research": {
+          "type": "boolean"
+        },
+        "create_prose": {
+          "type": "boolean"
+        },
+        "modify_prose": {
+          "type": "boolean"
+        },
+        "propose_canon": {
+          "type": "boolean"
+        },
+        "commit_canon": {
+          "const": false
+        },
+        "finalize": {
+          "type": "boolean"
+        }
+      }
+    },
+    "deliverable": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "path_template",
+        "kind",
+        "owner_role",
+        "required"
+      ],
+      "properties": {
+        "path_template": {
+          "type": "string",
+          "pattern": "^\\.studio-work/\\{task_id\\}/[A-Za-z0-9._/-]+$"
+        },
+        "kind": {
+          "$ref": "#/$defs/artifactKind"
+        },
+        "owner_role": {
+          "$ref": "#/$defs/role"
+        },
+        "required": {
+          "type": "boolean"
+        }
+      }
+    },
+    "recovery": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "checkpoint_required",
+        "snapshot_required"
+      ],
+      "properties": {
+        "checkpoint_required": {
+          "type": "boolean"
+        },
+        "snapshot_required": {
+          "type": "boolean"
+        }
+      }
+    },
+    "recipe": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "recipe_id",
+        "title_zh_tw",
+        "purpose_zh_tw",
+        "primary_mode",
+        "inputs",
+        "permissions",
+        "assigned_roles",
+        "deliverables",
+        "acceptance_criteria",
+        "hard_constraints",
+        "optional_capabilities",
+        "recovery"
+      ],
+      "properties": {
+        "recipe_id": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9-]*$"
+        },
+        "title_zh_tw": {
+          "type": "string",
+          "minLength": 1
+        },
+        "purpose_zh_tw": {
+          "type": "string",
+          "minLength": 1
+        },
+        "primary_mode": {
+          "$ref": "#/$defs/mode"
+        },
+        "inputs": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/input"
+          }
+        },
+        "permissions": {
+          "$ref": "#/$defs/permissions"
+        },
+        "assigned_roles": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "prefixItems": [
+            {
+              "const": "director"
+            }
+          ],
+          "items": {
+            "$ref": "#/$defs/role"
+          }
+        },
+        "deliverables": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/deliverable"
+          }
+        },
+        "acceptance_criteria": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "hard_constraints": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "optional_capabilities": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "enum": [
+              "source-control",
+              "drive-source-index",
+              "evidence-research",
+              "quantitative-reasoning",
+              "project-tracking",
+              "visual-assets"
+            ]
+          }
+        },
+        "recovery": {
+          "$ref": "#/$defs/recovery"
+        }
+      }
+    }
+  }
+}

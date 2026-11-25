@@ -1,0 +1,199 @@
+{
+  "schema_version": "1.0",
+  "database_name": "四平台全排行榜盤點庫",
+  "observed_at": "2026-07-16",
+  "timezone": "Asia/Taipei",
+  "scope_note": "收錄盤點時可辨識的全部排行榜與榜單篩選狀態，不限小說類型。target_chart_states 是採集目標，不代表已取得榜單內容；只有 linked_snapshot_ids 非空的狀態才有本地前十快照。",
+  "chart_state_statuses": {
+    "snapshot_complete": "已有含來源與日期的本地前十快照",
+    "public_endpoint_pending": "已確認公開榜單網址，尚待建立前十快照",
+    "ui_state_pending": "已確認頁面內篩選狀態，獨立端點尚待解析或以瀏覽器切換",
+    "endpoint_unresolved": "已確認榜名，當前頁面未揭露可驗證端點",
+    "inferred_candidate": "依已觀察結構推導的候選組合，尚未逐頁確認存在"
+  },
+  "inventory_summary": {
+    "target_chart_states": 344,
+    "current_snapshot_complete_states": 14,
+    "pending_chart_states": 330,
+    "counting_policy": "起點男生網12榜×15分類；起點女生網14榜×5榜內篩選；番茄4榜群共74分類頁；黃金屋5個榜單信號；小說狂人5榜×3期間。分類導覽本身不另算榜單。"
+  },
+  "platforms": {
+    "qidian": {
+      "display_name": "起點小說",
+      "user_trust": true,
+      "access_status": "partially_observed_with_inferred_candidates",
+      "main": {
+        "display_name": "起點男生網",
+        "source_url": "https://www.qidian.com/rank/",
+        "state_generation": "cartesian_product",
+        "url_template": "https://www.qidian.com/rank/{chart_slug}/chn{filter_id}/",
+        "target_states": 180,
+        "chart_families": [
+          {"id": "yuepiao", "label": "月票榜"},
+          {"id": "hotsales", "label": "暢銷榜"},
+          {"id": "readindex", "label": "閱讀指數榜"},
+          {"id": "newfans", "label": "書友榜"},
+          {"id": "recom", "label": "推薦榜"},
+          {"id": "collect", "label": "收藏榜"},
+          {"id": "vipup", "label": "更新榜"},
+          {"id": "vipcollect", "label": "VIP收藏榜"},
+          {"id": "signnewbook", "label": "簽約作者新書榜"},
+          {"id": "pubnewbook", "label": "公眾作者新書榜"},
+          {"id": "newsign", "label": "新人簽約新書榜"},
+          {"id": "newauthor", "label": "新人作者新書榜"}
+        ],
+        "filters": [
+          {"id": "-1", "label": "全站"},
+          {"id": "21", "label": "玄幻"},
+          {"id": "1", "label": "奇幻"},
+          {"id": "2", "label": "武俠"},
+          {"id": "22", "label": "仙俠"},
+          {"id": "4", "label": "都市"},
+          {"id": "15", "label": "現實"},
+          {"id": "6", "label": "軍事"},
+          {"id": "5", "label": "歷史"},
+          {"id": "7", "label": "遊戲"},
+          {"id": "8", "label": "體育"},
+          {"id": "9", "label": "科幻"},
+          {"id": "20109", "label": "諸天無限"},
+          {"id": "10", "label": "懸疑靈異"},
+          {"id": "12", "label": "輕小說"}
+        ],
+        "directly_observed_chart_families": ["yuepiao", "hotsales", "readindex", "newfans", "newsign"],
+        "verification_note": "月票、暢銷、閱讀指數、書友與新人簽約榜已逐項觀察分類控制；其餘榜名與網址規則已盤點，仍逐頁驗證。"
+      },
+      "women": {
+        "display_name": "起點女生網",
+        "source_url": "https://www.qdmm.com/rank/",
+        "state_generation": "cartesian_product_ui_state",
+        "chart_url_template": "https://www.qdmm.com/rank/{chart_slug}/",
+        "target_states": 70,
+        "chart_families": [
+          {"id": "yuepiao", "label": "月票榜"},
+          {"id": "readindex", "label": "閱讀指數榜"},
+          {"id": "hotsales", "label": "暢銷榜"},
+          {"id": "newfans", "label": "書友榜"},
+          {"id": "subscr", "label": "熱門單訂榜"},
+          {"id": "recom", "label": "推薦榜"},
+          {"id": "collect", "label": "收藏榜"},
+          {"id": "vipsub", "label": "VIP單訂總榜"},
+          {"id": "vipup", "label": "VIP更新字數榜"},
+          {"id": "wordcount", "label": "總字數榜"},
+          {"id": "signnewbook", "label": "簽約作者新書榜"},
+          {"id": "pubnewbook", "label": "公眾作者新書榜"},
+          {"id": "newsign", "label": "新人簽約新書榜"},
+          {"id": "newauthor", "label": "新人作者新書榜"}
+        ],
+        "filters": [
+          {"id": "-1", "label": "全部"},
+          {"id": "21", "label": "古言分類榜"},
+          {"id": "22", "label": "現言分類榜"},
+          {"id": "23", "label": "幻言分類榜"},
+          {"id": "0", "label": "VIP新作"}
+        ],
+        "directly_observed_chart_families": ["yuepiao"],
+        "genre_navigation": ["古代言情", "仙俠奇緣", "現代言情", "浪漫青春", "玄幻言情", "懸疑推理", "科幻空間", "遊戲競技", "短篇"],
+        "verification_note": "五個榜內篩選值已在月票榜觀察；其餘榜單先建立同構採集目標，標記為UI狀態待逐榜驗證。"
+      }
+    },
+    "fanqie": {
+      "display_name": "番茄小說",
+      "user_trust": true,
+      "access_status": "public_pages_observed",
+      "source_url": "https://fanqienovel.com/rank",
+      "state_generation": "group_category_pages",
+      "target_states": 74,
+      "groups": [
+        {"id": "male-reading", "label": "男頻閱讀榜", "path_prefix": "https://fanqienovel.com/rank/1_2_", "category_set": "male"},
+        {"id": "male-new", "label": "男頻新書榜", "path_prefix": "https://fanqienovel.com/rank/1_1_", "category_set": "male"},
+        {"id": "female-reading", "label": "女頻閱讀榜", "path_prefix": "https://fanqienovel.com/rank/0_2_", "category_set": "female"},
+        {"id": "female-new", "label": "女頻新書榜", "path_prefix": "https://fanqienovel.com/rank/0_1_", "category_set": "female"}
+      ],
+      "category_sets": {
+        "male": [
+          {"id": "1141", "label": "西方奇幻"},
+          {"id": "1140", "label": "東方仙俠"},
+          {"id": "8", "label": "科幻末世"},
+          {"id": "261", "label": "都市日常"},
+          {"id": "124", "label": "都市修真"},
+          {"id": "1014", "label": "都市高武"},
+          {"id": "273", "label": "歷史古代"},
+          {"id": "27", "label": "戰神贅婿"},
+          {"id": "263", "label": "都市種田"},
+          {"id": "258", "label": "傳統玄幻"},
+          {"id": "272", "label": "歷史腦洞"},
+          {"id": "539", "label": "懸疑腦洞"},
+          {"id": "262", "label": "都市腦洞"},
+          {"id": "257", "label": "玄幻腦洞"},
+          {"id": "751", "label": "懸疑靈異"},
+          {"id": "504", "label": "抗戰諜戰"},
+          {"id": "746", "label": "遊戲體育"},
+          {"id": "718", "label": "動漫衍生"},
+          {"id": "1016", "label": "男頻衍生"}
+        ],
+        "female": [
+          {"id": "1139", "label": "古風世情"},
+          {"id": "8", "label": "科幻末世"},
+          {"id": "746", "label": "遊戲體育"},
+          {"id": "1015", "label": "女頻衍生"},
+          {"id": "248", "label": "玄幻言情"},
+          {"id": "23", "label": "種田"},
+          {"id": "79", "label": "年代"},
+          {"id": "267", "label": "現言腦洞"},
+          {"id": "246", "label": "宮鬥宅鬥"},
+          {"id": "539", "label": "懸疑腦洞"},
+          {"id": "253", "label": "古言腦洞"},
+          {"id": "24", "label": "快穿"},
+          {"id": "749", "label": "青春甜寵"},
+          {"id": "745", "label": "星光璀璨"},
+          {"id": "747", "label": "女頻懸疑"},
+          {"id": "750", "label": "職場婚戀"},
+          {"id": "748", "label": "豪門總裁"},
+          {"id": "1017", "label": "民國言情"}
+        ]
+      },
+      "verification_note": "四個榜群及其74個分類頁均由官方排行榜頁盤點；個別作品標題若受前端字形混淆，採集時須保留作品ID並另行核對。"
+    },
+    "hjw": {
+      "display_name": "黃金屋",
+      "user_trust": true,
+      "access_status": "public_page_observed_endpoints_partial",
+      "source_url": "withheld:source-pointer",
+      "state_generation": "explicit_signals",
+      "target_states": 5,
+      "chart_signals": [
+        {"id": "total-click", "label": "總點擊排行", "url": null, "initial_status": "endpoint_unresolved"},
+        {"id": "weekly-click", "label": "周點擊排行", "url": null, "initial_status": "endpoint_unresolved"},
+        {"id": "monthly-click", "label": "月點擊排行", "url": null, "initial_status": "endpoint_unresolved"},
+        {"id": "total-favorite", "label": "總搜藏排行", "url": null, "initial_status": "endpoint_unresolved"},
+        {"id": "home-recommendation", "label": "全站推薦", "url": "withheld:source-pointer", "initial_status": "public_endpoint_pending"}
+      ],
+      "category_navigation": ["玄幻", "奇幻", "武俠", "仙俠", "都市", "言情", "歷史", "軍事", "游戲", "競技", "科幻", "靈異", "全本", "全部"],
+      "verification_note": "首頁可見四個排行名稱，但當次頁面連結僅為井號；全站推薦已取得前十快照。分類導覽不與四榜擅自做笛卡兒積。"
+    },
+    "czbooks": {
+      "display_name": "小說狂人",
+      "user_trust": true,
+      "access_status": "public_pages_observed_browser_challenge_present",
+      "source_url": "withheld:source-pointer",
+      "state_generation": "family_period_pages",
+      "target_states": 15,
+      "url_template": "withheld:source-pointer",
+      "chart_families": [
+        {"id": "normal", "label": "精選排行"},
+        {"id": "all", "label": "人氣榜"},
+        {"id": "favorite", "label": "收藏榜"},
+        {"id": "finish", "label": "完本榜"},
+        {"id": "hot", "label": "工口榜"}
+      ],
+      "periods": [
+        {"id": "day", "label": "日排行", "path_suffix": ""},
+        {"id": "week", "label": "周排行", "path_suffix": "week"},
+        {"id": "total", "label": "總排行", "path_suffix": "total"}
+      ],
+      "category_navigation": ["玄幻奇幻", "言情", "武俠仙俠", "軍事歷史", "科幻未來", "靈異玄幻", "女生同人", "原創同人", "耽美", "百合", "日系", "奇幻冒險", "電視劇", "情色工口", "耽美工口", "經典文學", "推理", "女性向", "短篇"],
+      "sensitive_content_policy": "成人榜與成人分類只保存排行榜元資料、存取狀態與合規研究紀錄，不保存露骨章節原文。",
+      "verification_note": "五個榜系均有日、周、總排行頁，共15個榜單狀態；瀏覽器遇到Cloudflare挑戰時不得嘗試規避，改用可公開存取的頁面證據並標記限制。"
+    }
+  }
+}

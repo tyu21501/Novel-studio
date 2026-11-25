@@ -1,0 +1,276 @@
+{
+  "schemaVersion": 1,
+  "systemId": "novel-ai-agents",
+  "entrySkill": ".agents/skills/novel-studio/SKILL.md",
+  "authorityOrder": [
+    "user_latest_explicit_instruction",
+    "accepted_final_prose",
+    "project_hard_canon_and_state",
+    "approved_outline",
+    "project_style_contract",
+    "unified_agent_workflow",
+    "evidence_scoped_support"
+  ],
+  "agents": {
+    "director": "references/roles/director.md",
+    "canon-steward": "references/roles/canon-steward.md",
+    "story-architect": "references/roles/story-architect.md",
+    "scene-writer": "references/roles/scene-writer.md",
+    "editor": "references/roles/editor.md",
+    "reader-qa": "references/roles/reader-qa.md",
+    "corpus-curator": "references/roles/corpus-curator.md",
+    "novel-analyst": "references/roles/novel-analyst.md",
+    "research-analyst": "references/roles/research-analyst.md",
+    "craft-synthesizer": "references/roles/craft-synthesizer.md",
+    "evidence-reviewer": "references/roles/evidence-reviewer.md"
+  },
+  "workRecipes": {
+    "catalog": ".agents/skills/novel-studio/references/work-recipes.json",
+    "schema": ".agents/skills/novel-studio/contracts/work-recipe.schema.json",
+    "catalogVersion": "2.9.0",
+    "recipeCount": 11,
+    "binding": "revision-and-sha256",
+    "privateContentEmbedded": false
+  },
+  "capabilityAdapters": {
+    "runtime": "runtime/studio/capability_adapters.py",
+    "coreRequired": false,
+    "defaultAvailability": "optional-unavailable",
+    "defaultWritePolicy": "host-attested-user-grant",
+    "privateContentPersistence": false,
+    "authority": "candidate-support-only",
+    "capabilities": [
+      "source-control",
+      "drive-source-index",
+      "evidence-research",
+      "quantitative-reasoning",
+      "project-tracking",
+      "visual-assets"
+    ]
+  },
+  "portability": {
+    "mode": "local-first-provider-neutral",
+    "canonicalSkillSource": ".agents/skills/novel-studio/SKILL.md",
+    "portableCoreMarkers": [
+      "<!-- PORTABLE-CORE-START -->",
+      "<!-- PORTABLE-CORE-END -->"
+    ],
+    "installer": "scripts/install_novel_agents.py",
+    "bundleBuilder": "scripts/build_portable_release.py",
+    "validator": "scripts/validate_portable_skill.py",
+    "platforms": [
+      "antigravity",
+      "chatgpt",
+      "claude",
+      "codex",
+      "generic"
+    ],
+    "localMcp": {
+      "entry": "runtime/mcp/server.py",
+      "transport": "stdio",
+      "protocolVersion": "2025-06-18",
+      "externalPythonDependencies": false,
+      "providerApiKeyRequired": false,
+      "hostConfigurationMutation": false
+    }
+  },
+  "resourceLibrary": {
+    "root": ".agents/skills/novel-studio/references/source-derived",
+    "manifest": ".agents/skills/novel-studio/references/source-derived/resource-library.manifest.json",
+    "mode": "read-only-candidate-support",
+    "authority": "candidate-only",
+    "topics": {
+      "reader-feedback": [
+        "reader-feedback-and-serial-planning.md"
+      ],
+      "serial-planning": [
+        "reader-feedback-and-serial-planning.md"
+      ],
+      "market-platform": [
+        "market-and-platform-lenses.md"
+      ],
+      "character-psychology": [
+        "character-psychology-and-relationships.md"
+      ],
+      "relationships": [
+        "character-psychology-and-relationships.md"
+      ],
+      "myth-occult-strategy": [
+        "myth-occult-and-strategy-lenses.md"
+      ],
+      "action-progression": [
+        "action-and-progression-systems.md"
+      ]
+    }
+  },
+  "defaults": {
+    "contractStatus": "provisional",
+    "contractSource": "system-default-until-user-confirmed",
+    "language": "zh-Hant-TW",
+    "chapterLength": {
+      "mode": "adaptive",
+      "targetCharacters": null,
+      "minimumCharacters": null,
+      "minimumIsHardGate": false
+    },
+    "structure": {
+      "mode": "adaptive",
+      "threeWaveAvailable": true,
+      "threeWaveRequired": false
+    },
+    "punctuation": {
+      "dialogueQuotes": "corner-brackets",
+      "emDash": "project-defined",
+      "ellipsis": "fullwidth-six-dot"
+    },
+    "marketLens": "on-demand"
+  },
+  "engine": {
+    "root": "engine/verified-core",
+    "manifest": "engine/verified-core.manifest.json",
+    "mode": "read-only-support",
+    "sourceRevision": "c261397b2309aeb3231fab3c2a42b0e6129339d8",
+    "sourceTree": "c261397b2309aeb3231fab3c2a42b0e6129339d8",
+    "sourceTrackedFileCount": 92,
+    "materializedFileCount": 89,
+    "excludedSourceFiles": [
+      {
+        "path": "SKILL.md",
+        "sha256": "b9acbb5c24834618dde5c8d85947e22ee4331cbb1a0bb5a537097e773562a326",
+        "reason": "The unified repository has exactly one active Skill."
+      },
+      {
+        "path": "agents/openai.yaml",
+        "sha256": "b9acbb5c24834618dde5c8d85947e22ee4331cbb1a0bb5a537097e773562a326",
+        "reason": "Source activation metadata must not create a second implicit entry."
+      },
+      {
+        "path": "references/chinese-naturalization-and-hard-bans.md",
+        "sha256": "b9acbb5c24834618dde5c8d85947e22ee4331cbb1a0bb5a537097e773562a326",
+        "reason": "Conflicting source-wide style bans were replaced by project contracts."
+      }
+    ],
+    "transformedSourceFiles": [
+      {
+        "path": "references/prose-and-character.md",
+        "sourceSha256": "b9acbb5c24834618dde5c8d85947e22ee4331cbb1a0bb5a537097e773562a326",
+        "materializedSha256": "b61779965e6bac198fea8e22fd37632eba0881cd10a756512d67e493d859778e",
+        "reason": "Replaced duplicate global prose bans with project-contract-scoped signals."
+      },
+      {
+        "path": "references/editing-and-evaluation.md",
+        "sourceSha256": "b9acbb5c24834618dde5c8d85947e22ee4331cbb1a0bb5a537097e773562a326",
+        "materializedSha256": "39d948ac965951f373d64549177438c8bc3997d3209bebf745cf90f763643eab",
+        "reason": "Made prose release checks conditional on an explicit project or task contract."
+      },
+      {
+        "path": "references/regression-examples.md",
+        "sourceSha256": "b9acbb5c24834618dde5c8d85947e22ee4331cbb1a0bb5a537097e773562a326",
+        "materializedSha256": "4469227c41c25bb53447528f94979d0ae4a5fb5aa5e0f656b2133e3ad8e2f3c2",
+        "reason": "Converted the global style regression example into an opt-in contract check."
+      },
+      {
+        "path": "scripts/craft_system.py",
+        "sourceSha256": "b9acbb5c24834618dde5c8d85947e22ee4331cbb1a0bb5a537097e773562a326",
+        "materializedSha256": "e29d1fde226f521768374873e7f7491e4c4f42af3db48d4b754c37e9816314fa",
+        "reason": "Removed global prose bans from generated craft briefs while preserving evidence routing."
+      },
+      {
+        "path": "scripts/chapter_audit.py",
+        "sourceSha256": "b9acbb5c24834618dde5c8d85947e22ee4331cbb1a0bb5a537097e773562a326",
+        "materializedSha256": "585ff1951d3938df9261b1aed86d35b5b5a073ba8ca92a9d7f10c61bf88aa557",
+        "reason": "Changed global house-style pass/fail output into contract-neutral diagnostic signals."
+      },
+      {
+        "path": "scripts/chapter_audit_selftest.py",
+        "sourceSha256": "b9acbb5c24834618dde5c8d85947e22ee4331cbb1a0bb5a537097e773562a326",
+        "materializedSha256": "9dee370314cada2f5267199a750d538e9d5049fc41b5949a84204b270a901f9b",
+        "reason": "Updated regression assertions for contract-neutral audit behavior."
+      }
+    ],
+    "verificationCommands": [
+      [
+        "python",
+        "scripts/chapter_research_db.py",
+        "validate",
+        "--strict"
+      ],
+      [
+        "python",
+        "scripts/user_corpus_research.py",
+        "validate",
+        "--strict"
+      ],
+      [
+        "python",
+        "scripts/research_governance.py",
+        "validate"
+      ],
+      [
+        "python",
+        "scripts/craft_system.py",
+        "validate"
+      ],
+      [
+        "python",
+        "scripts/research_integrity.py",
+        "--strict"
+      ],
+      [
+        "python",
+        "scripts/research_selftest.py"
+      ],
+      [
+        "python",
+        "scripts/research_integrity_selftest.py"
+      ],
+      [
+        "python",
+        "scripts/chapter_audit_selftest.py"
+      ],
+      [
+        "python",
+        "scripts/craft_brief_selftest.py"
+      ],
+      [
+        "python",
+        "scripts/project_state_selftest.py"
+      ]
+    ]
+  },
+  "isolation": {
+    "embeddedProjectContent": "forbidden",
+    "projectsMustBeExternal": true,
+    "taskWorkspace": ".studio-work",
+    "engineMutation": "forbidden"
+  },
+  "runtimeIntegrity": {
+    "schemaVersion": 1,
+    "readerQaIsolation": {
+      "selfAttestationAllowed": false,
+      "requiresHostAttestation": true,
+      "requiresDistinctEvaluatorContext": true,
+      "requiresExactProseSha256": true
+    },
+    "styleDiagnostics": {
+      "defaultAuthority": "advisory",
+      "blockingRequiresContract": true
+    },
+    "cloudStaging": {
+      "capability": "MANIFEST_ONLY_NO_REMOTE_IO"
+    },
+    "r4Promotion": {
+      "evidencePolicy": "resolved-source-backed-r3-or-higher"
+    },
+    "narrativeAnalytics": {
+      "mode": "HEURISTIC_LEXICON_NOT_ML",
+      "predictiveClaimsAllowed": false
+    }
+  },
+  "roleRegistry": {
+    "path": ".agents/skills/novel-studio/references/role-registry.json",
+    "version": "1.0.0",
+    "binding": "registry-and-role-card-sha256",
+    "agentProjection": "generated-compatibility-view"
+  }
+}

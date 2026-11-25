@@ -1,0 +1,105 @@
+{
+  "schema": "novel-studio-optional-craft-distribution-index/1",
+  "distribution_projection": true,
+  "authority": "optional_advisory_only_no_R3_R4_promotion",
+  "counts": {
+    "sections": 19
+  },
+  "sections": [
+    {
+      "module_id": "character_interiority",
+      "section_id": "S01"
+    },
+    {
+      "module_id": "consent_safety_consequence",
+      "section_id": "S02"
+    },
+    {
+      "module_id": "continuity_causality",
+      "section_id": "S03"
+    },
+    {
+      "module_id": "craft_transfer_adaptation",
+      "section_id": "S04"
+    },
+    {
+      "module_id": "cross_chapter_seriality",
+      "section_id": "S05"
+    },
+    {
+      "module_id": "dialogue_performance",
+      "section_id": "S06"
+    },
+    {
+      "module_id": "diction_register",
+      "section_id": "S07"
+    },
+    {
+      "module_id": "domain_lens_integration",
+      "section_id": "S08"
+    },
+    {
+      "module_id": "editing_risk_control",
+      "section_id": "S09"
+    },
+    {
+      "module_id": "emotion_humor",
+      "section_id": "S10"
+    },
+    {
+      "module_id": "ending_payoff",
+      "section_id": "S11"
+    },
+    {
+      "module_id": "exposition_delivery",
+      "section_id": "S12"
+    },
+    {
+      "module_id": "opening_contract",
+      "section_id": "S13"
+    },
+    {
+      "module_id": "paragraph_rhythm",
+      "section_id": "S14"
+    },
+    {
+      "module_id": "plot_arc_architecture",
+      "section_id": "S15"
+    },
+    {
+      "module_id": "scene_design",
+      "section_id": "S16"
+    },
+    {
+      "module_id": "setting_world_operation",
+      "section_id": "S17"
+    },
+    {
+      "module_id": "staging_camera_language",
+      "section_id": "S18"
+    },
+    {
+      "module_id": "viewpoint_voice",
+      "section_id": "S19"
+    }
+  ],
+  "source_evidence": {
+    "availability": "OWNER_ONLY_NOT_BUNDLED",
+    "verification": "NOT_REVERIFIED",
+    "private_registry_modified": false
+  },
+  "resolve": [
+    "本檔只把模組對應到 RESEARCH-GUIDE.md 的章節，未附私人案例、終選紀錄或來源定位。",
+    "手冊可作有界技法參考；本包不能據此重新核對原始證據或宣稱研究信用。",
+    "原始資料持有者須在自己的既有授權範圍另行核對私有 registry；本包不提供存取權或查核收據。",
+    "歷史來源 manifest 中的原始索引 hash 不是本投影檔 hash；目前分發位元組以 INSTALL-MANIFEST.json 為準。"
+  ],
+  "limitations": {
+    "private_source_metadata_included": false,
+    "novel_text_included": false,
+    "source_bytes_included": false,
+    "new_original_read": false,
+    "reader_effect_test": false,
+    "R3_R4_promotion": false
+  }
+}

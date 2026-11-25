@@ -1,0 +1,187 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://novel-studio.local/contracts/narrative-evidence.schema.json",
+  "title": "Narrative Evidence",
+  "description": "不含正文、非作者身分判定的敘事自然度證據生命週期產物。",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version", "task_id", "revision", "candidate", "editor_context_id",
+    "diagnostic_profile_version", "authority", "detector_claim", "policy_binding",
+    "findings", "limitations", "aggregate_score", "authorship_claim",
+    "mutation_performed", "source_text_embedded", "overall_status", "blocked_rule_ids"
+  ],
+  "properties": {
+    "schema_version": {"const": 1},
+    "task_id": {"type": "string", "minLength": 1},
+    "revision": {"type": "string", "minLength": 1},
+    "candidate": {"$ref": "#/$defs/artifactBinding"},
+    "editor_context_id": {"type": "string", "minLength": 1},
+    "diagnostic_profile_version": {"type": "string", "minLength": 1},
+    "authority": {"const": "ADVISORY"},
+    "detector_claim": {"const": "EVIDENCE_PACKET_NOT_AUTHORSHIP_DETECTION"},
+    "policy_binding": {"$ref": "#/$defs/policyBinding"},
+    "findings": {
+      "type": "array",
+      "maxItems": 256,
+      "items": {"$ref": "#/$defs/finding"}
+    },
+    "limitations": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 64,
+      "items": {"type": "string", "minLength": 1, "maxLength": 1000}
+    },
+    "aggregate_score": {"type": "null"},
+    "authorship_claim": {"const": false},
+    "mutation_performed": {"const": false},
+    "source_text_embedded": {"const": false},
+    "overall_status": {"enum": ["ADVISORY_ONLY", "BLOCKED_BY_VERIFIED_CONTRACT"]},
+    "blocked_rule_ids": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {"$ref": "#/$defs/ruleId"}
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "policy_binding": {
+            "properties": {"status": {"const": "UNVERIFIED_STANDALONE"}},
+            "required": ["status"]
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "policy_binding": {
+            "properties": {
+              "contract": {"type": "null"},
+              "blocking_rule_ids": {"maxItems": 0}
+            }
+          },
+          "blocked_rule_ids": {"maxItems": 0},
+          "overall_status": {"const": "ADVISORY_ONLY"}
+        }
+      }
+    },
+    {
+      "if": {"properties": {"blocked_rule_ids": {"minItems": 1}}},
+      "then": {"properties": {"overall_status": {"const": "BLOCKED_BY_VERIFIED_CONTRACT"}}},
+      "else": {"properties": {"overall_status": {"const": "ADVISORY_ONLY"}}}
+    }
+  ],
+  "$defs": {
+    "projectRelativePath": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^(?![A-Za-z]:)(?![/\\\\])(?![Ff][Ii][Ll][Ee]:)(?!.*(?:^|[/\\\\])\\.\\.(?:[/\\\\]|$)).+$"
+    },
+    "sha256": {"type": "string", "pattern": "^[0-9a-fA-F]{64}$"},
+    "ruleId": {"type": "string", "pattern": "^[a-z0-9][a-z0-9._-]{0,127}$"},
+    "artifactBinding": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["path", "revision", "sha256"],
+      "properties": {
+        "path": {"$ref": "#/$defs/projectRelativePath"},
+        "revision": {"type": "string", "minLength": 1},
+        "sha256": {"$ref": "#/$defs/sha256"}
+      }
+    },
+    "contractBinding": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["path", "kind", "revision", "sha256"],
+      "properties": {
+        "path": {"$ref": "#/$defs/projectRelativePath"},
+        "kind": {"const": "task-brief"},
+        "revision": {"type": "string", "minLength": 1},
+        "sha256": {"$ref": "#/$defs/sha256"}
+      }
+    },
+    "policyBinding": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["status", "contract", "blocking_rule_ids"],
+      "properties": {
+        "status": {"enum": ["UNVERIFIED_STANDALONE", "VERIFIED_TASK_CONTRACT"]},
+        "contract": {"oneOf": [{"type": "null"}, {"$ref": "#/$defs/contractBinding"}]},
+        "blocking_rule_ids": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {"$ref": "#/$defs/ruleId"}
+        }
+      },
+      "allOf": [
+        {
+          "if": {"properties": {"status": {"const": "VERIFIED_TASK_CONTRACT"}}},
+          "then": {
+            "properties": {
+              "contract": {"$ref": "#/$defs/contractBinding"},
+              "blocking_rule_ids": {"minItems": 1}
+            }
+          }
+        }
+      ]
+    },
+    "evidenceLocation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["path", "line_start", "line_end"],
+      "properties": {
+        "path": {"$ref": "#/$defs/projectRelativePath"},
+        "line_start": {"type": "integer", "minimum": 1},
+        "line_end": {"type": "integer", "minimum": 1}
+      }
+    },
+    "finding": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "finding_id", "rule_id", "layer", "assessment", "evidence_locations",
+        "functional_loss", "overcorrection_risk", "notes"
+      ],
+      "properties": {
+        "finding_id": {"type": "string", "minLength": 1, "maxLength": 128},
+        "rule_id": {"$ref": "#/$defs/ruleId"},
+        "layer": {"enum": ["architecture", "discourse", "prose"]},
+        "assessment": {
+          "enum": ["observed", "not-applicable", "insufficient-evidence", "overcorrection-risk"]
+        },
+        "evidence_locations": {
+          "type": "array",
+          "maxItems": 64,
+          "items": {"$ref": "#/$defs/evidenceLocation"}
+        },
+        "functional_loss": {
+          "oneOf": [{"type": "null"}, {"type": "string", "minLength": 1, "maxLength": 1000}]
+        },
+        "overcorrection_risk": {
+          "oneOf": [{"type": "null"}, {"type": "string", "minLength": 1, "maxLength": 1000}]
+        },
+        "notes": {"type": "string", "maxLength": 1000}
+      },
+      "allOf": [
+        {
+          "if": {"properties": {"assessment": {"const": "observed"}}},
+          "then": {
+            "properties": {
+              "evidence_locations": {"minItems": 1},
+              "functional_loss": {"type": "string", "minLength": 1}
+            }
+          }
+        },
+        {
+          "if": {"properties": {"assessment": {"const": "overcorrection-risk"}}},
+          "then": {
+            "properties": {
+              "overcorrection_risk": {"type": "string", "minLength": 1}
+            }
+          }
+        }
+      ]
+    }
+  }
+}

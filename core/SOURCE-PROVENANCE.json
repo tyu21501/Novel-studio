@@ -1,0 +1,156 @@
+{
+  "schemaVersion": 2,
+  "sources": [
+    {
+      "repository": "private-upstream:resource-library-source",
+      "commit": "c261397b2309aeb3231fab3c2a42b0e6129339d8",
+      "tree": "c261397b2309aeb3231fab3c2a42b0e6129339d8",
+      "trackedFileCount": 47,
+      "resourceManifest": ".agents/skills/novel-studio/references/source-derived/resource-library.manifest.json",
+      "resourceManifestSha256": "874eace0e6066a189a3459a11d156bf6ce8d4dec1a50e50c4d6eb7477802dd20",
+      "classification": {
+        "directCopies": 0,
+        "sanitizedInputs": 36,
+        "superseded": 3,
+        "isolated": 8
+      },
+      "usage": "Sanitized candidate-only practice packs, external-project templates, and deterministic tooling mechanisms. No source project canon, prose, names, parallel instructions, universal formulas, or fabricated audience metrics were materialized."
+    },
+    {
+      "repository": "private-upstream:verified-engine-source",
+      "commit": "c261397b2309aeb3231fab3c2a42b0e6129339d8",
+      "activeRevision": "c261397b2309aeb3231fab3c2a42b0e6129339d8",
+      "expectedTree": "c261397b2309aeb3231fab3c2a42b0e6129339d8",
+      "manifestSha256": "b08cbd99a4adadd79df39b288099e719124d484714bb1b927bd710802d10da91",
+      "latestPointerSha256": "b9acbb5c24834618dde5c8d85947e22ee4331cbb1a0bb5a537097e773562a326",
+      "activeVerificationSha256": "b9acbb5c24834618dde5c8d85947e22ee4331cbb1a0bb5a537097e773562a326",
+      "archive": {
+        "decodedSha256": "b9acbb5c24834618dde5c8d85947e22ee4331cbb1a0bb5a537097e773562a326",
+        "parts": 92,
+        "decodedBytes": 6876201,
+        "materialized": false
+      },
+      "coverage": {
+        "repositoryTrackedFiles": 137,
+        "activeSnapshotTrackedFiles": 92,
+        "unchangedFiles": 83,
+        "transformedFiles": 6,
+        "excludedFiles": 3,
+        "materializedFiles": 89,
+        "hashMismatches": 0
+      },
+      "inactiveCandidate": {
+        "revision": "c261397b2309aeb3231fab3c2a42b0e6129339d8",
+        "tree": "c261397b2309aeb3231fab3c2a42b0e6129339d8",
+        "pointerSha256": "b9acbb5c24834618dde5c8d85947e22ee4331cbb1a0bb5a537097e773562a326",
+        "manifestSha256": "b9acbb5c24834618dde5c8d85947e22ee4331cbb1a0bb5a537097e773562a326",
+        "latestPointerUpdateAllowed": false,
+        "reason": "The account tree did not match the required candidate tree, so the candidate was not promoted or materialized."
+      },
+      "status": "verified",
+      "usage": "Read-only evidence, research, state-ledger, audit, and integrity engine. Source activation files and the standalone conflicting policy are excluded; duplicate policy passages and the audit interface are explicitly transformed to contract-neutral behavior. Source and transformed hashes remain separately verifiable."
+    },
+    {
+      "repository": "https://github.com/Nanako0129/sepia.git",
+      "commit": "b5a70677e8cd2ef6eaff828d12ad5ade9eaedc68",
+      "tree": "384b6c3f9367d8973a837e8a00668cc5f9e8a5a1",
+      "sourceStatus": "PR #7 head merged and inspected on 2026-08-30 Asia/Taipei",
+      "pullRequest": "https://github.com/Nanako0129/sepia/pull/7",
+      "mergeCommit": "fbeaa77fe79d295a5288cfe9b91aa8bcc296b1da",
+      "mergedAt": "2026-08-30T08:29:53Z",
+      "baseMainCommit": "1910b80f131292de5e232bebd5fbd77844d5a90e",
+      "baseMainTree": "0e648880d353acc3f8d95c0c5ee5821126c8c65a",
+      "evaluationReference": {
+        "pullRequest": "https://github.com/Nanako0129/sepia/pull/8",
+        "commit": "4b110a638febb5b0ef0b6520d42254ab185c08e8",
+        "tree": "e3c526920da22b0c2a06aca8c5683717d44813fc",
+        "sourceStatus": "closed unmerged historical evaluation PR head, excluded from the active stack, inspected on 2026-08-30 Asia/Taipei"
+      },
+      "operationEntryReference": {
+        "pullRequest": "https://github.com/Nanako0129/sepia/pull/10",
+        "commit": "206f765adae5cb8907f9bcd619c5c3ba2c95c07a",
+        "tree": "2fb02093436c78f09ea21bfddc1469b6db193ea3",
+        "sourceStatus": "PR #10 head merged via 367da8b9114987069f6efc442b293d7a9afed83d and inspected on 2026-08-30 Asia/Taipei",
+        "integrationDecision": "inspected but not imported; separate operation wrappers would violate the repository single-skill-entry contract"
+      },
+      "currentMainAtReview": {
+        "commit": "4c8d782f89a6518c0da6c24d5a466733db5ef7ab",
+        "tree": "5381a098f364bf7e35d99c07f1ffc84996364312",
+        "openPullRequestsObserved": 0
+      },
+      "latestUpstreamReview": {
+        "reviewedAt": "2026-08-31T15:51:00Z",
+        "currentMainCommit": "361e82e220c324017b34aa9bb80933ca383b934d",
+        "currentMainTree": "03469712428d340d85eb303a797e7e0b86d13c84",
+        "releaseTag": "v0.4.0",
+        "releaseCommit": "94f6dc2fc1eaff50570e735f2ae397eedbd49782",
+        "releaseTree": "03bdbff8016f97681cbe92718bacf5d1cf667b7e",
+        "releasePublishedAt": "2026-08-31T06:55:11Z",
+        "voiceCompositionPullRequest": "https://github.com/Nanako0129/sepia/pull/15",
+        "voiceCompositionMergedAt": "2026-08-31T06:45:59Z",
+        "installDocsPullRequest": "https://github.com/Nanako0129/sepia/pull/18",
+        "installDocsMergedAt": "2026-08-31T12:36:37Z",
+        "openPullRequestAtReview": "https://github.com/Nanako0129/sepia/pull/19",
+        "openPullRequestScope": "documentation-only-simplified-chinese-readme",
+        "sourceCoreReferenceBlobsCompared": 10,
+        "sourceCoreReferenceBlobsUnchanged": 10,
+        "sourceCoreReferenceBlobsChanged": false,
+        "sourceEntrySkillChangedAfterPinnedSource": true,
+        "activationMetadataImported": false,
+        "githubActionsRunsObserved": 0,
+        "integrationDecision": "retain-pinned-clean-room-mechanisms; do-not-import-experimental-voice-skill-or-installation-entrypoints"
+      },
+      "license": {
+        "spdx": "MIT",
+        "copyright": "Copyright (c) 2026 Nanako Tsai",
+        "licenseBlobSha": "8168a989db907a10605f36aff7a70b6f45c75a0c",
+        "licenseSha256": "7d3d6cf8de8f5ffe1b161b86c35e7286cfacf7f55d17b2a5c52efdad21a79df3",
+        "notice": "LICENSES.md section 4"
+      },
+      "integrationManifest": ".agents/skills/novel-studio/references/research/sepia-integration.manifest.json",
+      "integrationManifestSha256": "07c57e5b534b72cc9d8b031612a5d190b8843295f3a0a5dfd69f05d96b0ddf31",
+      "classification": {
+        "directCopies": 0,
+        "licenseNoticeCopies": 1,
+        "vendoredFiles": 0,
+        "activationMetadataImported": false,
+        "adaptation": "clean-room-mechanism-adaptation"
+      },
+      "status": "candidate-only-adaptation",
+      "usage": "Optional, non-predictive narrative-naturalness evidence and editorial routing. It does not activate Sepia as a second skill, infer authorship, add an aggregate score, or create a default release gate.",
+      "optionalMethodSupplement": {
+        "sourceVersion": "0.12.4",
+        "sourceCommit": "fb06be76abeae7dd606960a32f2b10c1d1798e0d",
+        "sourceIndex": ".agents/skills/novel-studio/references/optional/sepia/SOURCES.json",
+        "sourceIndexSha256": "725b6898e857ff54adc7d51d410eee0a35a94cd823101493399d883ceaadabc8",
+        "authority": "optional-advisory-only",
+        "historicalSourceBlockUnchanged": true
+      }
+    }
+  ],
+  "candidateSnapshotsActivated": false,
+  "licenseNote": "Original repository code and skills are Apache-2.0; Sepia-originating or adapted material retains its MIT notice. Third-party novels, external source snapshots, and other source materials are not redistributed and remain subject to their respective rights.",
+  "distributionProjection": {
+    "schema": "novel-studio-distribution-projection/1",
+    "distribution_projection": true,
+    "availability": "MAINTAINER_ONLY_NOT_BUNDLED",
+    "withheldTopLevelKeyCount": 3,
+    "withheldHistoryEntryCount": 0,
+    "rewrittenFields": [
+      "sources[0].repository",
+      "sources[0].resourceManifestSha256",
+      "sources[0].pins",
+      "sources[1].repository",
+      "sources[1].manifestSha256",
+      "sources[1].pins",
+      "sources[1].coverage",
+      "sources[2].integrationManifestSha256",
+      "timestamps"
+    ],
+    "resolve": [
+      "本檔是分發投影：維護倉庫的上游位址以中性代稱取代，維護歷史與只供維護倉庫使用的清單不隨包散布。",
+      "紀錄裡互相指向的雜湊，依本安裝包實際附帶的位元組重算；目前分發位元組以 INSTALL-MANIFEST.json 為準。",
+      "原始紀錄由維護者保管；本包不提供存取權，也不能據此重新核對維護倉庫的歷史。"
+    ]
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://novel-studio.local/contracts/planning-contract.schema.json",
+  "title": "Novel Studio Planning Contract",
+  "description": "企劃／大綱契約：記錄範圍、本次處理的候選、影響頁籤、待作者決定事項，以及運作引擎、可變狀態與後續義務；大綱另列單元功能、因果、揭露與伏筆。不含視角、人稱、時間或地點。尚未由作者決定的內容欄位只寫「作者保留」或「作者保留：說明」，AI 不得自行填入。",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "task_id",
+    "revision",
+    "scope",
+    "candidates",
+    "affected_tabs",
+    "pending_decisions",
+    "operating_engine",
+    "variable_state",
+    "follow_up_obligations",
+    "source_refs"
+  ],
+  "properties": {
+    "schema_version": {"const": 1},
+    "task_id": {"$ref": "#/$defs/text"},
+    "revision": {"$ref": "#/$defs/text"},
+    "scope": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["kind", "summary"],
+      "properties": {
+        "kind": {"enum": ["project", "outline"]},
+        "summary": {"$ref": "#/$defs/text"},
+        "range": {"$ref": "#/$defs/text"}
+      }
+    },
+    "candidates": {
+      "type": "array",
+      "items": {"$ref": "#/$defs/candidate"}
+    },
+    "affected_tabs": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {"type": "string", "pattern": "^[0-9A-Za-z][0-9A-Za-z-]{0,15}$"}
+    },
+    "pending_decisions": {
+      "type": "array",
+      "items": {"$ref": "#/$defs/pendingDecision"}
+    },
+    "operating_engine": {"$ref": "#/$defs/text"},
+    "variable_state": {"$ref": "#/$defs/texts"},
+    "follow_up_obligations": {"$ref": "#/$defs/texts"},
+    "outline": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["units"],
+      "properties": {
+        "units": {
+          "type": "array",
+          "minItems": 1,
+          "items": {"$ref": "#/$defs/unit"}
+        }
+      }
+    },
+    "source_refs": {"$ref": "#/$defs/texts"},
+    "author_resolutions": {"$ref": "#/$defs/authorResolutions"}
+  },
+  "allOf": [
+    {
+      "if": {
+        "required": ["scope"],
+        "properties": {"scope": {"required": ["kind"], "properties": {"kind": {"const": "outline"}}}}
+      },
+      "then": {"required": ["outline"]},
+      "else": {"properties": {"outline": false}}
+    }
+  ],
+  "$defs": {
+    "text": {"type": "string", "minLength": 1, "pattern": "\\S"},
+    "texts": {"type": "array", "items": {"$ref": "#/$defs/text"}},
+    "candidate": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "role_in_scope", "status_seen"],
+      "properties": {
+        "id": {"type": "string", "pattern": "^[0-9A-Za-z][0-9A-Za-z-]{0,31}$"},
+        "role_in_scope": {"$ref": "#/$defs/text"},
+        "status_seen": {"enum": ["approved", "dynamic", "candidate", "withdrawn", "unresolved"]}
+      }
+    },
+    "pendingDecision": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["topic", "options", "blocks", "owner"],
+      "properties": {
+        "topic": {"$ref": "#/$defs/text"},
+        "options": {"$ref": "#/$defs/texts"},
+        "blocks": {"$ref": "#/$defs/texts"},
+        "owner": {"const": "author"}
+      }
+    },
+    "reveals": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["allowed", "forbidden"],
+      "properties": {
+        "allowed": {"$ref": "#/$defs/texts"},
+        "forbidden": {"$ref": "#/$defs/texts"}
+      }
+    },
+    "foreshadowing": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "action", "note"],
+      "properties": {
+        "id": {"$ref": "#/$defs/text"},
+        "action": {"enum": ["plant", "advance", "payoff", "retire"]},
+        "note": {"$ref": "#/$defs/text"}
+      }
+    },
+    "unit": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["unit_id", "level", "function", "causes", "effects", "reveals", "foreshadowing"],
+      "properties": {
+        "unit_id": {"$ref": "#/$defs/text"},
+        "level": {"enum": ["volume", "arc", "chapter"]},
+        "function": {"$ref": "#/$defs/text"},
+        "causes": {"$ref": "#/$defs/texts"},
+        "effects": {"$ref": "#/$defs/texts"},
+        "reveals": {"$ref": "#/$defs/reveals"},
+        "foreshadowing": {"type": "array", "items": {"$ref": "#/$defs/foreshadowing"}}
+      }
+    },
+    "authorResolution": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["field", "source_ref"],
+      "properties": {
+        "field": {"$ref": "#/$defs/text"},
+        "source_ref": {"$ref": "#/$defs/text"},
+        "note": {"$ref": "#/$defs/text"}
+      }
+    },
+    "authorResolutions": {
+      "type": "array",
+      "minItems": 0,
+      "items": {"$ref": "#/$defs/authorResolution"}
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://novel-studio.local/contracts/story-contract.schema.json",
+  "title": "Novel Studio Story Contract",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "task_id", "revision", "viewpoint", "scene", "reveal_policy", "continuity_refs", "research_refs", "prose_constraints"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "task_id": {"type": "string", "minLength": 1},
+    "revision": {"type": "string", "minLength": 1},
+    "viewpoint": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["character", "person", "knowledge_boundary"],
+      "properties": {
+        "character": {"type": "string", "minLength": 1},
+        "person": {"type": "string", "minLength": 1},
+        "knowledge_boundary": {"type": "array", "items": {"type": "string", "minLength": 1}}
+      }
+    },
+    "scene": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["time", "place", "function", "start_state", "obstacles", "expected_change", "ending_effect"],
+      "properties": {
+        "time": {"type": "string", "minLength": 1},
+        "place": {"type": "string", "minLength": 1},
+        "function": {"type": "string", "minLength": 1},
+        "start_state": {"type": "array", "minItems": 1, "items": {"type": "string", "minLength": 1}},
+        "obstacles": {"type": "array", "minItems": 1, "items": {"type": "string", "minLength": 1}},
+        "turning_point": {"type": ["string", "null"]},
+        "decision": {"type": ["string", "null"]},
+        "expected_change": {"type": "array", "minItems": 1, "items": {"type": "string", "minLength": 1}},
+        "ending_effect": {"type": "string", "minLength": 1}
+      }
+    },
+    "reveal_policy": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["allowed", "forbidden"],
+      "properties": {
+        "allowed": {"type": "array", "items": {"type": "string", "minLength": 1}},
+        "forbidden": {"type": "array", "items": {"type": "string", "minLength": 1}}
+      }
+    },
+    "continuity_refs": {"type": "array", "items": {"type": "string", "minLength": 1}},
+    "research_refs": {"type": "array", "items": {"type": "string", "minLength": 1}},
+    "prose_constraints": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["hard", "adaptive"],
+      "properties": {
+        "hard": {"type": "array", "items": {"type": "string", "minLength": 1}},
+        "adaptive": {"type": "array", "items": {"type": "string", "minLength": 1}}
+      }
+    },
+    "author_resolutions": {
+      "type": "array",
+      "minItems": 0,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["field", "source_ref"],
+        "properties": {
+          "field": {"type": "string", "minLength": 1, "pattern": "\\S"},
+          "source_ref": {"type": "string", "minLength": 1, "pattern": "\\S"},
+          "note": {"type": "string", "minLength": 1, "pattern": "\\S"}
+        }
+      }
+    }
+  }
+}

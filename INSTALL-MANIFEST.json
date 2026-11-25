@@ -1,0 +1,1728 @@
+{
+  "artifact_type": "HOST_PLUGIN_DISTRIBUTION",
+  "files": [
+    {
+      "path": ".antigravity-plugin/plugin.json",
+      "sha256": "2162fb63845177058a41cdc1af1bca499bd093aec05f2584139f93b172318ead",
+      "size": 876
+    },
+    {
+      "path": ".claude-plugin/marketplace.json",
+      "sha256": "5b93ff719c08e2dbe03a21d1f194714213db8f314abd644caa34cf46d6cfe67d",
+      "size": 630
+    },
+    {
+      "path": ".claude-plugin/plugin.json",
+      "sha256": "35785f8b57b7a1ca4605a486207467ac43f55d8854deff66bbcc9c3786f4cb4d",
+      "size": 833
+    },
+    {
+      "path": ".codex-plugin/plugin.json",
+      "sha256": "0708ab18c1eb4f7b455502744c2269b64ae7073269e909e60a840ce268c1bce8",
+      "size": 713
+    },
+    {
+      "path": ".gitattributes",
+      "sha256": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da",
+      "size": 8
+    },
+    {
+      "path": ".mcp.json",
+      "sha256": "dd0340d3f5684a064aec8134678f75945e2008ccd63832d3f45309bb019cbf79",
+      "size": 177
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "b19989182cccd0651c9858307f338c3b4d64aed8dc9ef0c891531f82a5d89b7e",
+      "size": 11336
+    },
+    {
+      "path": "LICENSES.md",
+      "sha256": "7d022fd2eb991ed5db233e6af5a49717ca5824efc67411321c91485dc0c5d121",
+      "size": 6633
+    },
+    {
+      "path": "NOTICE",
+      "sha256": "e2612e5fb7ae6a337f76202569dec79acca6330a9d4968ca408f24c2706936a8",
+      "size": 1658
+    },
+    {
+      "path": "README.md",
+      "sha256": "4e4eb2e3f5a9db35f9b097ebb2bd0450fcf9efef5066c8cdd6b78d056d4296d7",
+      "size": 17241
+    },
+    {
+      "path": "core/.agents/rules/research-integrity.md",
+      "sha256": "f238540ceda67357cc0e5a3b73f68eb9182b820a4a383f899efccef5e1192faf",
+      "size": 4328
+    },
+    {
+      "path": "core/.agents/skills/novel-studio/SKILL.md",
+      "sha256": "3fedba61742a6e0ee8d7f6a637180381f90eb69044a7f682efdb16db36618546",
+      "size": 38830
+    },
+    {
+      "path": "core/.agents/skills/novel-studio/agents/openai.yaml",
+      "sha256": "d7f79bd1454fb8b7b8ec4efb4d344553513634ecedf7921ab60ab4bbab0c6ee9",
+      "size": 267
+    },
+    {
+      "path": "core/.agents/skills/novel-studio/assets/project-template/STYLE_CONTRACT.md",
+      "sha256": "f8e6fb0645cafa64bb42323cf2220cf324ecf768569aac9f290b6d577973677c",
+      "size": 908
+    },
+    {
+      "path": "core/.agents/skills/novel-studio/assets/project-template/canon/CHARACTERS.md",
+      "sha256": "f0c1297399690128c810e111adcbca53a0f9d0dd1f5ec3508bb9a4bca1381e57",
+      "size": 1273
+    },
+    {
+      "path": "core/.agents/skills/novel-studio/assets/project-template/canon/FORESHADOWING.md",
+      "sha256": "89ed8c804b9ea7df2a37da883e866984fe4c062101f27b3397cff6ddbd6ff80e",
+      "size": 1431
+    },
+    {
+      "path": "core/.agents/skills/novel-studio/assets/project-template/canon/PROJECT_BRIEF.md",
+      "sha256": "004fb6ed3c368878e65fc93597aae3d80fe75683a0213ab08e3bcf4025f05c2c",
+      "size": 898
+    },
+    {
+      "path": "core/.agents/skills/novel-studio/assets/project-template/canon/WORLD_SYSTEM.md",
+      "sha256": "8b5af747452229e9c4a1d1b3488df134582f11868de3f5cf6597ebb8c432aeb7",
+      "size": 1421
+    },
+    {
+      "path": "core/.agents/skills/novel-studio/assets/project-template/novel.project.json",
+      "sha256": "bca14708cfbf4087ac8a33ee03882b219fae0c6b840cded9cf24d5fd52cc733e",
+      "size": 1150
+    },
+    {
+      "path": "core/.agents/skills/novel-studio/assets/project-template/outlines/SERIES_ARC.md",
+      "sha256": "68eb3658713e988cfdb503703b262f958ffd875165c3ba2d7a558d5780968b8c",
+      "size": 1140
+    },
+    {
+      "path": "core/.agents/skills/novel-studio/assets/project-template/outlines/VOLUME_PLAN.md",
+      "sha256": "8420cdea2d93501af65d2c70e7321c73afe13463e871791afb9bca04c3c81356",
+      "size": 1575
+    },
+    {
+      "path": "core/.agents/skills/novel-studio/assets/work-recipe-template/WORK_RECIPE_INTAKE.md",
+      "sha256": "7afc7364e9d2c360f69d464cd72795f213fd75abbb31da575c36bbc68867cab0",
+      "size": 1030
+    },
+    {
+      "path": "core/.agents/skills/novel-studio/contracts/canon-delta.schema.json",
+      "sha256": "9763a4382d355e9fbabd8b1d3e57c9cd6d3e979f493ccc6eb293b4ac504ad02f",
+      "size": 2317
+    },
+    {
+      "path": "core/.agents/skills/novel-studio/contracts/comparative-study.schema.json",
+      "sha256": "6055e37f1a0f93b3e9f3e259c54dc19075c4dd0085923ca457b1db87263915f1",
+      "size": 12877
+    },
+    {
+      "path": "core/.agents/skills/novel-studio/contracts/editorial-report.schema.json",
+      "sha256": "8455258b0979bf1d0b0318c83bc6c0135cce5ad2c83008148c26e46b6da03ad7",
+      "size": 2596
+    },
+    {
+      "path": "core/.agents/skills/novel-studio/contracts/file-exchange.schema.json",
+      "sha256": "d50e57687a6742918d2b2af9b99362f75942811448e5152eadc6d7a676364ea2",
+      "size": 4893
+    },
+    {
+      "path": "core/.agents/skills/novel-studio/contracts/generation-canon-snapshot.schema.json",
+      "sha256": "0112362d1e18a8490e1120f7fd772bc4377a6e488ee79c8e1b6c751f2655068a",
+      "size": 859
+    },
+    {
+      "path": "core/.agents/skills/novel-studio/contracts/generation-request.schema.json",
+      "sha256": "4bd48007cb1c6b15f7745445ee4565efca743de84abce164ada423456979f579",
+      "size": 14307
+    },
+    {
+      "path": "core/.agents/skills/novel-studio/contracts/handoff.schema.json",
+      "sha256": "c0e97f022448a9842ba99eee7e9e60b3129109e25b7d4fc38c86f27d1e8800be",
+      "size": 6782
+    },
+    {
+      "path": "core/.agents/skills/novel-studio/contracts/narrative-evidence.schema.json",
+      "sha256": "83d8cd7588160a3a2970a876cda9bd7b571034cc398cebdb6a7ab6e42d52c308",
+      "size": 6537
+    },
+    {
+      "path": "core/.agents/skills/novel-studio/contracts/narrative-transaction.schema.json",
+      "sha256": "74b03ecad6c181f144bdf427f4d54f460bdd8d28343d5f70c4dfad93debbc0ca",
+      "size": 26841
+    },
+    {
+      "path": "core/.agents/skills/novel-studio/contracts/planning-contract.schema.json",
+      "sha256": "13602725a90b27655aa7817b2d250f96b5b41108d6732bbec9684f9a4a5a6d28",
+      "size": 4966
+    },
+    {
+      "path": "core/.agents/skills/novel-studio/contracts/recovery-manifest.schema.json",
+      "sha256": "055f1c66a78cadef91ab7e54c2bc134d265aae8f2fa04b2a6adfc9ebf59e930c",
+      "size": 1490
+    },
+    {
+      "path": "core/.agents/skills/novel-studio/contracts/release-gate.schema.json",
+      "sha256": "b2bbb3d21f64040657dac13c64cdf40f6ffec73322a3c80c372007334bd08e09",
+      "size": 10075
+    },
+    {
+      "path": "core/.agents/skills/novel-studio/contracts/research-rule-query.schema.json",
+      "sha256": "c9bea9b3d7648b3178c03cb3d9a03f9e4ba34ff9832ba58a3d0953b579587666",
+      "size": 1848
+    },
+    {
+      "path": "core/.agents/skills/novel-studio/contracts/research-rules.schema.json",
+      "sha256": "9917fca684d304e3eb6e6aa85d59fb791008760b5d716272b4c338df30faa4f3",
+      "size": 3500
+    },
+    {
+      "path": "core/.agents/skills/novel-studio/contracts/revision-candidate.schema.json",
+      "sha256": "cb975acf6084692e1bb1414a8a8b0f2c8de0489552635b5f23df2557f2b84b74",
+      "size": 1904
+    },
+    {
+      "path": "core/.agents/skills/novel-studio/contracts/scene-feedback.schema.json",
+      "sha256": "8cf1dfa304386e47c0602126c6edf8598f4856f85e89851de7873b3a49471e6f",
+      "size": 12944
+    },
+    {
+      "path": "core/.agents/skills/novel-studio/contracts/spoiler-boundary.schema.json",
+      "sha256": "dd419a4baa3dd1d47ec7f21d1aa70f5082c642dd4ea345cc5bd179e4ada4c61f",
+      "size": 1859
+    },
+    {
+      "path": "core/.agents/skills/novel-studio/contracts/stage34-selection.schema.json",
+      "sha256": "8a7c5d6b0008dd1030c441fd2f6323911f251862b18aabe683eee5c260739b85",
+      "size": 4363
+    },
+    {
+      "path": "core/.agents/skills/novel-studio/contracts/story-contract.schema.json",
+      "sha256": "f7e75804eee7adaee209cd4f16bab1e29b6936955c19b89963f145411baf0ee4",
+      "size": 3097
+    },
+    {
+      "path": "core/.agents/skills/novel-studio/contracts/task-brief.schema.json",
+      "sha256": "f17848b4e95d4f50fe20b0b7f6f866293ac6c152ee3605abbd1ce9a8609b380b",
+      "size": 7659
+    },
+    {
+      "path": "core/.agents/skills/novel-studio/contracts/task-state.schema.json",
+      "sha256": "961551efd90ce0d1f8c4a136d7403317579d626e41ddae092daceb8acd226a4b",
+      "size": 2014
+    },
+    {
+      "path": "core/.agents/skills/novel-studio/contracts/work-recipe.schema.json",
+      "sha256": "895b5643200f3fe1978f38da373757c18b4479687038210fefb09f70b60e088e",
+      "size": 6695
+    },
+    {
+      "path": "core/.agents/skills/novel-studio/references/authority.md",
+      "sha256": "0797bbe819663257a08d25480856645832551e0e9c9c2c65bdfbccc45994f505",
+      "size": 6663
+    },
+    {
+      "path": "core/.agents/skills/novel-studio/references/engine-map.md",
+      "sha256": "497cfc26f56e333298eac2026fcf973f1a50d97ab4ed5a0db4515fbd36332aca",
+      "size": 3671
+    },
+    {
+      "path": "core/.agents/skills/novel-studio/references/first-session.md",
+      "sha256": "2d4a26db57b423c3a00e6ab7402a830243d0914b3c8842a3f8aa2db0a37d2af7",
+      "size": 55386
+    },
+    {
+      "path": "core/.agents/skills/novel-studio/references/host-execution.md",
+      "sha256": "24cdda8a95fdfb84a0965f5d922995d9201257e781a13e8c1254b9a79d0c1eb4",
+      "size": 7921
+    },
+    {
+      "path": "core/.agents/skills/novel-studio/references/local-core.md",
+      "sha256": "fca4432a4e0ca9ba77fa296a0a341cfddce68bcaeaf4465fb97d4e253629b439",
+      "size": 22000
+    },
+    {
+      "path": "core/.agents/skills/novel-studio/references/narrative-acceptance.md",
+      "sha256": "f5f4b3c5d66540c664b281594f938de62ca2698c517f1b3861224bf5a6fe50cd",
+      "size": 10874
+    },
+    {
+      "path": "core/.agents/skills/novel-studio/references/narrative-naturalness.md",
+      "sha256": "3599b9155f8f7ef0420ce47effefde89d63171e87277b39991a37e6f23dee351",
+      "size": 9344
+    },
+    {
+      "path": "core/.agents/skills/novel-studio/references/optional/generic-craft/INTEGRATION.md",
+      "sha256": "2f22a698b2f8c90d90282f45337c4ea6ef482e4c4bc77a5022ec42bc105679f3",
+      "size": 4337
+    },
+    {
+      "path": "core/.agents/skills/novel-studio/references/optional/generic-craft/README.txt",
+      "sha256": "33c036a612a1da4a029e1e44fdaa49fcf89dfa9eb0d6fa22ae010c78c02ac8e1",
+      "size": 445
+    },
+    {
+      "path": "core/.agents/skills/novel-studio/references/optional/generic-craft/RESEARCH-GUIDE.md",
+      "sha256": "8da9539503fb1f876b83c5c6049a10b436720466a18539b894fd93b61a09063f",
+      "size": 17462
+    },
+    {
+      "path": "core/.agents/skills/novel-studio/references/optional/generic-craft/RESEARCH-SOURCES.json",
+      "sha256": "dd3bb89cc5423f7a6bd2e40320e8dd728d1d024b30a11c6a018e5a3f9fd67571",
+      "size": 2662
+    },
+    {
+      "path": "core/.agents/skills/novel-studio/references/optional/generic-craft/candidate.json",
+      "sha256": "c3e56c1a830f9a20dbf4ea5e19e0702d1da7c18b0e0e0c98b69a137d1f94a3c2",
+      "size": 8731
+    },
+    {
+      "path": "core/.agents/skills/novel-studio/references/optional/generic-craft/catalog.json",
+      "sha256": "496edacfccd4fedf4d2ca9fa6927633b092820ccd6d453386bd822d94051ca5e",
+      "size": 11235
+    },
+    {
+      "path": "core/.agents/skills/novel-studio/references/optional/generic-craft/manifest.json",
+      "sha256": "704adda0984cb0d809c7e73077b4090e14c1f063ca81e6617cd63e65d9d7c67e",
+      "size": 464
+    },
+    {
+      "path": "core/.agents/skills/novel-studio/references/optional/generic-craft/summary.txt",
+      "sha256": "d01b211f973df0c939acfa7f132770056770a36d688fd2836d538899454f7970",
+      "size": 5579
+    },
+    {
+      "path": "core/.agents/skills/novel-studio/references/optional/sepia/DIAGNOSTICS.md",
+      "sha256": "064f3342c658193e5fd225755bf3632f7fb2a758069ff193f3aceef9fabbc50e",
+      "size": 7792
+    },
+    {
+      "path": "core/.agents/skills/novel-studio/references/optional/sepia/SOURCES.json",
+      "sha256": "725b6898e857ff54adc7d51d410eee0a35a94cd823101493399d883ceaadabc8",
+      "size": 5802
+    },
+    {
+      "path": "core/.agents/skills/novel-studio/references/planning-checklist.json",
+      "sha256": "1d8071362c3eb205e4e29b09ee4edce90f8d0c962a0656ff4f9d726206b04631",
+      "size": 3362
+    },
+    {
+      "path": "core/.agents/skills/novel-studio/references/plugin-adapters.md",
+      "sha256": "63607c4937019575ef6238cc405f5b6e3cf0904015616df1812c5aa0129eee48",
+      "size": 2416
+    },
+    {
+      "path": "core/.agents/skills/novel-studio/references/portable-mode.md",
+      "sha256": "0a23243e5c31b17c922001279b80b07fc7f92822ad47d9302a63ebf854d2c1bc",
+      "size": 4201
+    },
+    {
+      "path": "core/.agents/skills/novel-studio/references/reader-finalization.md",
+      "sha256": "2bae9d8e97cc2b93612b6d0f55e54c0a0a62dafc8f199eecb486ad5fb65d2edb",
+      "size": 20103
+    },
+    {
+      "path": "core/.agents/skills/novel-studio/references/research/knowledge-promotion.md",
+      "sha256": "58db9c4ccada07d320677044b8c10fbd81d53b5fa17756b9d67525741c4144af",
+      "size": 3139
+    },
+    {
+      "path": "core/.agents/skills/novel-studio/references/research/ranking-evidence.md",
+      "sha256": "440f40e47d9fac2f0449fdaae615fe908b56efa79a40e37dce7aca1d5a11716e",
+      "size": 1557
+    },
+    {
+      "path": "core/.agents/skills/novel-studio/references/research/research-tiers.md",
+      "sha256": "a3dcab92935c55e9cfdb37b278ac117c75d24785ab7f8c0be75206a7218a9161",
+      "size": 3126
+    },
+    {
+      "path": "core/.agents/skills/novel-studio/references/research/sepia-integration.manifest.json",
+      "sha256": "07c57e5b534b72cc9d8b031612a5d190b8843295f3a0a5dfd69f05d96b0ddf31",
+      "size": 14603
+    },
+    {
+      "path": "core/.agents/skills/novel-studio/references/research/sepia-integration.pre-20261021.json",
+      "sha256": "f1bd07b3c14c3b69c283170fe011ae01c41bf6399f9723e579a7eef200398c4e",
+      "size": 14203
+    },
+    {
+      "path": "core/.agents/skills/novel-studio/references/research-recipes.json",
+      "sha256": "b603e20c57f21bc91f4f60eedcaae27f817de6d7cb495d4cfa35c5b5d0dd1303",
+      "size": 4013
+    },
+    {
+      "path": "core/.agents/skills/novel-studio/references/research-recipes.md",
+      "sha256": "a9022c69952db84be514d95b7fec95d647649a7f5da587311af379732f637563",
+      "size": 3498
+    },
+    {
+      "path": "core/.agents/skills/novel-studio/references/role-registry.json",
+      "sha256": "46f93941f11a6d3a54af729d74f392e7b3cdc1ad0b1d424b0ace0d49f3afcb99",
+      "size": 4648
+    },
+    {
+      "path": "core/.agents/skills/novel-studio/references/roles/canon-steward.md",
+      "sha256": "dafb091b9bab46a52c85aa4bb393c384e797db47c870ebc5932915ed9606661c",
+      "size": 4500
+    },
+    {
+      "path": "core/.agents/skills/novel-studio/references/roles/corpus-curator.md",
+      "sha256": "be3d1978b6606a8a49354369d078f0b922dbc5b9badd7b1ed7c8ad425e809590",
+      "size": 1607
+    },
+    {
+      "path": "core/.agents/skills/novel-studio/references/roles/craft-synthesizer.md",
+      "sha256": "db5bd42f9c88a53a321a9bddafa30f9e17c8369ad01b430d76cb86a9f41fc2ea",
+      "size": 1557
+    },
+    {
+      "path": "core/.agents/skills/novel-studio/references/roles/director.md",
+      "sha256": "686045617439ee244eca5b75848d7da553baa038510361fcd9f450ddef079149",
+      "size": 4203
+    },
+    {
+      "path": "core/.agents/skills/novel-studio/references/roles/editor.md",
+      "sha256": "fee2f0231b2f1cacb6dfdbf9f6a950d26c725a0cf20b327c9fc916129eccb05b",
+      "size": 4942
+    },
+    {
+      "path": "core/.agents/skills/novel-studio/references/roles/evidence-reviewer.md",
+      "sha256": "cc664da1ed1d85b9feffecff8b74c8b74a3821ae7fc28917948503abccf8fcb4",
+      "size": 1773
+    },
+    {
+      "path": "core/.agents/skills/novel-studio/references/roles/novel-analyst.md",
+      "sha256": "fa0ab925512372f3d076aebc20587d80ec4a65f5a2c9c3751d21d977e3e88fa0",
+      "size": 1799
+    },
+    {
+      "path": "core/.agents/skills/novel-studio/references/roles/reader-qa.md",
+      "sha256": "2e607826fc5840c54c84c85e57121750826e3321bcefaeaf0c49401a9e3abfeb",
+      "size": 3725
+    },
+    {
+      "path": "core/.agents/skills/novel-studio/references/roles/research-analyst.md",
+      "sha256": "f556133e48653e07b08f1d9c3c8c8bdbe6210cff7423b0230beadbd5313100cb",
+      "size": 4018
+    },
+    {
+      "path": "core/.agents/skills/novel-studio/references/roles/scene-writer.md",
+      "sha256": "05c93a85d26608c74d68c7c208e132369c5ea74f5e6c7bcb110cadd2dbecaf0e",
+      "size": 3638
+    },
+    {
+      "path": "core/.agents/skills/novel-studio/references/roles/story-architect.md",
+      "sha256": "13ae177eb3ec9d6a1e4bc7681fc89c2922d6433d8a6fbc8e14cdc7793f14d029",
+      "size": 6022
+    },
+    {
+      "path": "core/.agents/skills/novel-studio/references/routing.md",
+      "sha256": "e3cddc9da26caad1e0ac5bc690e364a8b51b3e3e313a47b739817a74a7272cb3",
+      "size": 23497
+    },
+    {
+      "path": "core/.agents/skills/novel-studio/references/setting-master.md",
+      "sha256": "59d3aecedc95837c68c3fedfa93c7a136acb22429607b97cd4cfa78ab8b80fbe",
+      "size": 35780
+    },
+    {
+      "path": "core/.agents/skills/novel-studio/references/single-environment.md",
+      "sha256": "786ea1c264a7fb112336967dbcb64886aa1f6e3880c50bf036ed04ce176466bf",
+      "size": 601
+    },
+    {
+      "path": "core/.agents/skills/novel-studio/references/source-derived/action-and-progression-systems.md",
+      "sha256": "617c4bab2bd7bdca2182ea8e065354da78c83675be7fe4478d91677f467da646",
+      "size": 2544
+    },
+    {
+      "path": "core/.agents/skills/novel-studio/references/source-derived/character-psychology-and-relationships.md",
+      "sha256": "47d5cc994f8f9320610b5b357e313223b55845930597e64e2dc896880f78eba9",
+      "size": 2429
+    },
+    {
+      "path": "core/.agents/skills/novel-studio/references/source-derived/market-and-platform-lenses.md",
+      "sha256": "e130fb7059be9981ecf788198c948e6af795b02377ce4f3c572293947f30a9d5",
+      "size": 2490
+    },
+    {
+      "path": "core/.agents/skills/novel-studio/references/source-derived/myth-occult-and-strategy-lenses.md",
+      "sha256": "bd4b066e262ca0be4570b0410ad3452d82ec5b13de445963ed92719c5d4edb4c",
+      "size": 2422
+    },
+    {
+      "path": "core/.agents/skills/novel-studio/references/source-derived/reader-feedback-and-serial-planning.md",
+      "sha256": "014db4b0a34b03f6c4cae13613e997deffadfc31aea9e9bf5c9b00cd8854e0be",
+      "size": 2666
+    },
+    {
+      "path": "core/.agents/skills/novel-studio/references/source-derived/resource-library.manifest.json",
+      "sha256": "874eace0e6066a189a3459a11d156bf6ce8d4dec1a50e50c4d6eb7477802dd20",
+      "size": 11125
+    },
+    {
+      "path": "core/.agents/skills/novel-studio/references/style-and-language.md",
+      "sha256": "f67678d8c1fe1aece2e2d6676055bc64c1dfc4f5d54d27d9d462b8b6292a341b",
+      "size": 2720
+    },
+    {
+      "path": "core/.agents/skills/novel-studio/references/work-recipes.json",
+      "sha256": "b7d0cce09ae235ae67fd56fed9eabcae6059d36fb733e10e31a435bd82e9f26c",
+      "size": 26619
+    },
+    {
+      "path": "core/.agents/skills/novel-studio/references/work-recipes.md",
+      "sha256": "fc2a903585d2e4f0ecb92aa0a193ea152237c62d40cdb9b5db19cd2ee6b29e40",
+      "size": 11913
+    },
+    {
+      "path": "core/.agents/skills/novel-studio/references/zero-project-planning.md",
+      "sha256": "7c88f6d46a2d9478f30ef9e83f2aaaf09e90726dc995db41f0fc0cc15b2362f7",
+      "size": 35293
+    },
+    {
+      "path": "core/.agents/skills/novel-studio/references/zh-tw-terminology.md",
+      "sha256": "fd2c123f76708a3102151dc912167fad4658870ab0cd3154dd98894a40ecb7c7",
+      "size": 5763
+    },
+    {
+      "path": "core/.agents/skills/novel-studio/scripts/novel_agents.py",
+      "sha256": "02156d79ac3bc97c331ef4831901228d77d0464d74008b631b280a6832557caf",
+      "size": 241492
+    },
+    {
+      "path": "core/AGENTS.md",
+      "sha256": "a34c6406cd2a9cae76fe4d041456b87f323010d8d6d084a0b51730d7281b7060",
+      "size": 5826
+    },
+    {
+      "path": "core/CORE-BUNDLE.md",
+      "sha256": "7ca401ca40398ebd072c983aa0f5b60e252a54158ed76e0694088714ef3f9731",
+      "size": 622
+    },
+    {
+      "path": "core/INSTALL-MANIFEST.json",
+      "sha256": "f02f21f3ea6ff5a93d985bb1c49b9708bb83910f70903614069ef06e18ad2b71",
+      "size": 47674
+    },
+    {
+      "path": "core/LICENSE",
+      "sha256": "b19989182cccd0651c9858307f338c3b4d64aed8dc9ef0c891531f82a5d89b7e",
+      "size": 11336
+    },
+    {
+      "path": "core/LICENSES.md",
+      "sha256": "7d022fd2eb991ed5db233e6af5a49717ca5824efc67411321c91485dc0c5d121",
+      "size": 6633
+    },
+    {
+      "path": "core/NOTICE",
+      "sha256": "e2612e5fb7ae6a337f76202569dec79acca6330a9d4968ca408f24c2706936a8",
+      "size": 1658
+    },
+    {
+      "path": "core/SOURCE-PROVENANCE.json",
+      "sha256": "6e6c588b6cc7bde9f07e99b6a60ff49146d9b23d616413aa638aacb67836183b",
+      "size": 8555
+    },
+    {
+      "path": "core/docs/HOST-MEMORY-WORKFLOW.md",
+      "sha256": "880f9167f631e12bf0a740e932c44014f0291842d9f7b0da35adaebef5d6a13c",
+      "size": 9986
+    },
+    {
+      "path": "core/docs/NOVEL-WORKFLOW-QUICKSTART.md",
+      "sha256": "14ee327ab4cac562bb964de1e6bb6759a5eaef2d4bbe91423dd340f8385c861e",
+      "size": 17975
+    },
+    {
+      "path": "core/docs/PORTABLE-INSTALLATION.md",
+      "sha256": "d491771559f7fad524e3cc96171be026ea82860549eaefef7c0bbfb7a8390502",
+      "size": 19303
+    },
+    {
+      "path": "core/docs/SDK-DISPATCH-INTEGRATION.md",
+      "sha256": "1d14d75860d837009214b83a2902c8aa202a59e008d9c97326dfa4cbc432f764",
+      "size": 7199
+    },
+    {
+      "path": "core/engine/verified-core/assets/icon.svg",
+      "sha256": "49315dda7125ec5fc77ef5f2b96126d8b2121c6e72944b4702972e90f321d3ee",
+      "size": 1210
+    },
+    {
+      "path": "core/engine/verified-core/references/chapter-research-database.json",
+      "sha256": "56dbe348c441f7d98c37f4740505735dd8bb00a8c85c81f677026accc829a452",
+      "size": 3898677
+    },
+    {
+      "path": "core/engine/verified-core/references/consent-safety-and-consequence.md",
+      "sha256": "a3b77f087aaa91f9895b653f5e7e4e9624bb09f6b92a16ea37c95013a43a0f79",
+      "size": 6516
+    },
+    {
+      "path": "core/engine/verified-core/references/continuity-and-causality.md",
+      "sha256": "6ba2ffa607ed89e0b470aa8169e58ac78682224eecba1564c1c3e73fd81a0f50",
+      "size": 5495
+    },
+    {
+      "path": "core/engine/verified-core/references/cross-work-synthesis.json",
+      "sha256": "65c3f3ff177ab7035c16db67dbb854c6dfd0ccd72c2391bc3275378f6db73e03",
+      "size": 22028
+    },
+    {
+      "path": "core/engine/verified-core/references/domain-research-lenses.md",
+      "sha256": "7dd399cb969e49225012459dd61d0ca6fdb93cf6c9d88186c7e2bac87391eec0",
+      "size": 4596
+    },
+    {
+      "path": "core/engine/verified-core/references/editing-and-evaluation.md",
+      "sha256": "39d948ac965951f373d64549177438c8bc3997d3209bebf745cf90f763643eab",
+      "size": 4935
+    },
+    {
+      "path": "core/engine/verified-core/references/fiction-craft-system.md",
+      "sha256": "8c0ece09dff372c53b8db264411d5816abec32ec6b913ebf18e514099cb3481d",
+      "size": 11235
+    },
+    {
+      "path": "core/engine/verified-core/references/internalized-craft-system-modules/character_interiority.json.gz",
+      "sha256": "c58bbf375960e7a530fbe3ae02576b8b081ead0dc58a154977a4bbfc74fea9e3",
+      "size": 163432
+    },
+    {
+      "path": "core/engine/verified-core/references/internalized-craft-system-modules/consent_safety_consequence.json.gz",
+      "sha256": "7f8f83a3e856cc6bca0f664a7181aad25ab544ab963b65555239a639e62e8a5c",
+      "size": 134575
+    },
+    {
+      "path": "core/engine/verified-core/references/internalized-craft-system-modules/continuity_causality.json.gz",
+      "sha256": "ca580ab3a889a163bbdfe380a5c6f9beb97b5feef99ab66d959ddfc577c0390e",
+      "size": 108626
+    },
+    {
+      "path": "core/engine/verified-core/references/internalized-craft-system-modules/craft_transfer_adaptation.json.gz",
+      "sha256": "bfcff9a6b765fe5de91dc6153d3c5d103793030ed4e2cef786416a4d8306adc6",
+      "size": 172696
+    },
+    {
+      "path": "core/engine/verified-core/references/internalized-craft-system-modules/cross_chapter_seriality.json.gz",
+      "sha256": "4bda871b016cc818c3e3b8cdbe847b4840438d72770c9ba31ba55f2d2813b94f",
+      "size": 121675
+    },
+    {
+      "path": "core/engine/verified-core/references/internalized-craft-system-modules/dialogue_performance.json.gz",
+      "sha256": "f9da489c7ecd4bcd85457d8c0a7cd6c2bbd13a350d301412eb8f74b15e719ca8",
+      "size": 108536
+    },
+    {
+      "path": "core/engine/verified-core/references/internalized-craft-system-modules/diction_register.json.gz",
+      "sha256": "d976dc80a7ec701a5ef2ec0648669ce19ad47a7dfe86b4846bacde99e3c41a43",
+      "size": 105549
+    },
+    {
+      "path": "core/engine/verified-core/references/internalized-craft-system-modules/domain_lens_integration.json.gz",
+      "sha256": "33eda9a12efee379aaf212fd428ed7a46888500dc8fa38e9328c3d30ee034586",
+      "size": 184919
+    },
+    {
+      "path": "core/engine/verified-core/references/internalized-craft-system-modules/editing_risk_control.json.gz",
+      "sha256": "da17de753313d561a9f97399c78b3f040a5c613c72be2fc9650e309e62f6402b",
+      "size": 129817
+    },
+    {
+      "path": "core/engine/verified-core/references/internalized-craft-system-modules/emotion_humor.json.gz",
+      "sha256": "97043d055e176e10e686b1bdea0307a04aca993c249de5962a05ddf12fe913ef",
+      "size": 143473
+    },
+    {
+      "path": "core/engine/verified-core/references/internalized-craft-system-modules/ending_payoff.json.gz",
+      "sha256": "5f1c961b183c2e85217d7e254efd6cdf38ba45ca005121dca24d89e30d50901e",
+      "size": 105085
+    },
+    {
+      "path": "core/engine/verified-core/references/internalized-craft-system-modules/exposition_delivery.json.gz",
+      "sha256": "8843f2062f8245e5fe144d6a79e6885bf00a19eabf282706d4123595863dca8e",
+      "size": 104789
+    },
+    {
+      "path": "core/engine/verified-core/references/internalized-craft-system-modules/opening_contract.json.gz",
+      "sha256": "62673cd1bdf491811fa81b30d202404de31e15a7722e1d0feb5e8350b4a2d88b",
+      "size": 104443
+    },
+    {
+      "path": "core/engine/verified-core/references/internalized-craft-system-modules/paragraph_rhythm.json.gz",
+      "sha256": "9e9198f449a1dd8bd339279e519147b2be9d5c4462d59a710bea322075099a36",
+      "size": 85882
+    },
+    {
+      "path": "core/engine/verified-core/references/internalized-craft-system-modules/plot_arc_architecture.json.gz",
+      "sha256": "29650f3d15b6ef728a4d339f66258a5adc993111887834d00d5c91a7ba0de96b",
+      "size": 97407
+    },
+    {
+      "path": "core/engine/verified-core/references/internalized-craft-system-modules/scene_design.json.gz",
+      "sha256": "11a12f88653276249a71866bd105a5eee3d657ab6079c696eee8563d904c70f7",
+      "size": 195906
+    },
+    {
+      "path": "core/engine/verified-core/references/internalized-craft-system-modules/setting_world_operation.json.gz",
+      "sha256": "d1b1a8f6b2d68da865fbb2706a4e057f275378acad34f3caaa839e99b3af4c71",
+      "size": 86012
+    },
+    {
+      "path": "core/engine/verified-core/references/internalized-craft-system-modules/staging_camera_language.json.gz",
+      "sha256": "1176ab79dfbd3444920d4e5e26cab2c0dce37ac9e6a605d76c3343960b778593",
+      "size": 196246
+    },
+    {
+      "path": "core/engine/verified-core/references/internalized-craft-system-modules/viewpoint_voice.json.gz",
+      "sha256": "3a23fd0e736362ce496c0b23566aec4a238dfc010b24415417c4062c3f1c257d",
+      "size": 102240
+    },
+    {
+      "path": "core/engine/verified-core/references/internalized-craft-system.json",
+      "sha256": "1d279dad79c374760f2a34c0a1affdda99d1500869c2c9ce41398133dd70824f",
+      "size": 54625
+    },
+    {
+      "path": "core/engine/verified-core/references/internalized-craft-system.md",
+      "sha256": "fb8d3f54435bfbe26491b54530bf00503e21dac82720ae76ff9238abcd80ea0a",
+      "size": 84308
+    },
+    {
+      "path": "core/engine/verified-core/references/market-database.md",
+      "sha256": "37be177bedd749197bf7792ee08d7a9e15b0bcc0a676bb50a973b25c4c8e0803",
+      "size": 12751
+    },
+    {
+      "path": "core/engine/verified-core/references/project-state-ledger.md",
+      "sha256": "0a3036503fc4a552912d5f4d5136b95ead5401486b3240466472414a4aff6f22",
+      "size": 1660
+    },
+    {
+      "path": "core/engine/verified-core/references/prose-and-character.md",
+      "sha256": "b61779965e6bac198fea8e22fd37632eba0881cd10a756512d67e493d859778e",
+      "size": 7192
+    },
+    {
+      "path": "core/engine/verified-core/references/ranking-database.json",
+      "sha256": "8f00250ce4a6e913d0808f2e3d773b7e356f7c3dc1b98382153b91fe7e0b0ef7",
+      "size": 25217
+    },
+    {
+      "path": "core/engine/verified-core/references/ranking-inventory.json",
+      "sha256": "70ea7d5463877f678145f4a5ed63f8afdce069fa249e15774c4d18b6dc07e580",
+      "size": 10838
+    },
+    {
+      "path": "core/engine/verified-core/references/regression-examples.md",
+      "sha256": "4469227c41c25bb53447528f94979d0ae4a5fb5aa5e0f656b2133e3ad8e2f3c2",
+      "size": 10959
+    },
+    {
+      "path": "core/engine/verified-core/references/research-checkpoints.json",
+      "sha256": "0400796d8827e8e2039f2c815e54d978395a96ea75d89b5ffaae6a7c93992d61",
+      "size": 1447
+    },
+    {
+      "path": "core/engine/verified-core/references/research-governance.json",
+      "sha256": "63083a7e2c89d4a837fe498cd90a9afa8726b2d0e0c0dc0f687c6b8dcc9c22bc",
+      "size": 361109
+    },
+    {
+      "path": "core/engine/verified-core/references/research-governance.md",
+      "sha256": "b804c2023cbc8be4c92631e80b8fd34ec2727791fd56198dcb2cc2fdf4ef5eec",
+      "size": 22838
+    },
+    {
+      "path": "core/engine/verified-core/references/research-integrity-workflow.md",
+      "sha256": "271c1526b65180f833bd48aad3fda9cad163acb3317762e7e288355b6cb32eea",
+      "size": 10761
+    },
+    {
+      "path": "core/engine/verified-core/references/settings-room.md",
+      "sha256": "ab99e46c54979cd668f44ac1f62e5212b3d41265fda4039ffb8cc1b82bf5f015",
+      "size": 2792
+    },
+    {
+      "path": "core/engine/verified-core/references/source-acquisition-and-fallback.md",
+      "sha256": "f8648c3b8c3f6c7644680fa64dc0b035492443b138c26cc3860bbf18dc6b184c",
+      "size": 3180
+    },
+    {
+      "path": "core/engine/verified-core/references/stop-slop-license.txt",
+      "sha256": "2e2b2beaf41cc0ce28485455a62aed81777cdcdf68702e142427aef1cd720f2c",
+      "size": 1070
+    },
+    {
+      "path": "core/engine/verified-core/references/style-learning.md",
+      "sha256": "2138ade5f5cfc875b4f8c792250dff1f89556f32974328bacf07b82cfa8e60e6",
+      "size": 7066
+    },
+    {
+      "path": "core/engine/verified-core/references/user-corpus-research-works/corpus-6ec324ab3aed7492/part-0001.json",
+      "sha256": "0aadd6b493b27af0ce93da77067ff823b6f9bbd05a3f8865bcbde62693ac1c13",
+      "size": 100146
+    },
+    {
+      "path": "core/engine/verified-core/references/user-corpus-research-works/corpus-6ec324ab3aed7492/part-0002.json",
+      "sha256": "bfe224a7d99b81cf3b11f66863982c84607508c1217ca070a46c29a0fd817add",
+      "size": 100146
+    },
+    {
+      "path": "core/engine/verified-core/references/user-corpus-research-works/corpus-6ec324ab3aed7492/part-0003.json",
+      "sha256": "53f34ec4a8dc309d42f975cd8223585c792ae622a445fb369e58bcccda96b382",
+      "size": 100146
+    },
+    {
+      "path": "core/engine/verified-core/references/user-corpus-research-works/corpus-6ec324ab3aed7492/part-0004.json",
+      "sha256": "4bb7ba9322d5dbfb754b939d8ad869fac743d0f10e3e75454590fcc6a4c3de08",
+      "size": 100146
+    },
+    {
+      "path": "core/engine/verified-core/references/user-corpus-research-works/corpus-6ec324ab3aed7492/part-0005.json",
+      "sha256": "2342c3371ba38876ba0ef7c3866154959a3c84c8669971554086c5f2f7f71239",
+      "size": 60458
+    },
+    {
+      "path": "core/engine/verified-core/references/user-corpus-research-works/corpus-c014991315a20a5f.json",
+      "sha256": "8caede301dbe20aae8f8651910dc6ebf2f0a611218f3d015a8f5b92543f68a77",
+      "size": 4779768
+    },
+    {
+      "path": "core/engine/verified-core/references/user-corpus-research-works/corpus-c3ee61747ac6f4a9/part-0001.json",
+      "sha256": "1891746903e89b1ac1826cd0172c1670eb79ce455b3ee2e4f69479ad001ed096",
+      "size": 100147
+    },
+    {
+      "path": "core/engine/verified-core/references/user-corpus-research-works/corpus-c3ee61747ac6f4a9/part-0002.json",
+      "sha256": "8b4bcc9253339d6ab076f7041df92ca8dd2fac353249a9fa86b0b4f315aec7f5",
+      "size": 100147
+    },
+    {
+      "path": "core/engine/verified-core/references/user-corpus-research-works/corpus-c3ee61747ac6f4a9/part-0003.json",
+      "sha256": "97865f0027d4aad78350bd1b030f6445349735957a29c1f8eefa3bab9746d258",
+      "size": 100147
+    },
+    {
+      "path": "core/engine/verified-core/references/user-corpus-research-works/corpus-c3ee61747ac6f4a9/part-0004.json",
+      "sha256": "9b4ce3bf0146fdcd092133a5176dc6496f7629fed9ac2427d0e67ccddc2801a0",
+      "size": 100147
+    },
+    {
+      "path": "core/engine/verified-core/references/user-corpus-research-works/corpus-c3ee61747ac6f4a9/part-0005.json",
+      "sha256": "629cd347d2ed67d6d99e852dabb42ea366efcff6b11d2de93d3008ea0be0cd41",
+      "size": 100147
+    },
+    {
+      "path": "core/engine/verified-core/references/user-corpus-research-works/corpus-c3ee61747ac6f4a9/part-0006.json",
+      "sha256": "eb52fdfb509fd5fabd86373a4f0d4ad6b84174235f7e7e218772f64812033d3e",
+      "size": 100147
+    },
+    {
+      "path": "core/engine/verified-core/references/user-corpus-research-works/corpus-c3ee61747ac6f4a9/part-0007.json",
+      "sha256": "6ab8ed4d79727d19623d82ef59abacfc0b20334e921ee7fb210ff8adce339671",
+      "size": 100147
+    },
+    {
+      "path": "core/engine/verified-core/references/user-corpus-research-works/corpus-c3ee61747ac6f4a9/part-0008.json",
+      "sha256": "7b823f7b3082081676abcfbe73fa9142a304627182ed7da644a7821abd79a9de",
+      "size": 100147
+    },
+    {
+      "path": "core/engine/verified-core/references/user-corpus-research-works/corpus-c3ee61747ac6f4a9/part-0009.json",
+      "sha256": "25ac50455198ee84e0d15ff82d0e05e1e2117f5af4d69d560b6bbc2f72ef3d4a",
+      "size": 100147
+    },
+    {
+      "path": "core/engine/verified-core/references/user-corpus-research-works/corpus-c3ee61747ac6f4a9/part-0010.json",
+      "sha256": "e7973ad19b085d720e81f7cde43554f2e899782eada9665c5f2feee8d8add7d6",
+      "size": 100148
+    },
+    {
+      "path": "core/engine/verified-core/references/user-corpus-research-works/corpus-c3ee61747ac6f4a9/part-0011.json",
+      "sha256": "8831c1d8e833f70965c3c873c3295776fda8ec94ccd73f7bcb23f5d6fa47101a",
+      "size": 100148
+    },
+    {
+      "path": "core/engine/verified-core/references/user-corpus-research-works/corpus-c3ee61747ac6f4a9/part-0012.json",
+      "sha256": "cf57f5f35bc7929a89d85a0ef44300165fdfae029cbc5af4b449da94d77986f2",
+      "size": 100148
+    },
+    {
+      "path": "core/engine/verified-core/references/user-corpus-research-works/corpus-c3ee61747ac6f4a9/part-0013.json",
+      "sha256": "a834d6f66df6c8d25437c2cb179a9d2b7f1fcd6a5ba892302484cc5288278de1",
+      "size": 28192
+    },
+    {
+      "path": "core/engine/verified-core/references/user-corpus-research-works/corpus-c62600d833559fa8.json",
+      "sha256": "a8fe2771e21c8152771c2507e47a15a5fc9f67c8ad77dfc0a541b1a8216c3001",
+      "size": 6274492
+    },
+    {
+      "path": "core/engine/verified-core/references/user-corpus-research-works/corpus-eb1feece8464b9ac/part-0001.json",
+      "sha256": "e189b72f73d38548cd8dd9c7ed8929dfacf8ace89e03baa39ad04924808d8411",
+      "size": 100146
+    },
+    {
+      "path": "core/engine/verified-core/references/user-corpus-research-works/corpus-eb1feece8464b9ac/part-0002.json",
+      "sha256": "5788889d94497e4c2b84c7f61b1d2f2312c1ac49c1c72f5fe00004773c1c8c4c",
+      "size": 100146
+    },
+    {
+      "path": "core/engine/verified-core/references/user-corpus-research-works/corpus-eb1feece8464b9ac/part-0003.json",
+      "sha256": "6afa41570de18f201ba4762a7957c2878d71c228567a1ba685ff4c2eaa19ef75",
+      "size": 100146
+    },
+    {
+      "path": "core/engine/verified-core/references/user-corpus-research-works/corpus-eb1feece8464b9ac/part-0004.json",
+      "sha256": "a795d0c34f0a6dffbb449790f45ead4a89de363634e4d9af0f7c1a0a4f55ee4b",
+      "size": 100146
+    },
+    {
+      "path": "core/engine/verified-core/references/user-corpus-research-works/corpus-eb1feece8464b9ac/part-0005.json",
+      "sha256": "4bdc6cf9cb90c33f82e74a77b41c2fe1f4cebb2f3e0a9262a993abe93b9fb4db",
+      "size": 67906
+    },
+    {
+      "path": "core/engine/verified-core/references/user-corpus-research.json",
+      "sha256": "f29d2ac90a023d7aeba4b57076f1cce245c80aeba495cdb6fff9d572df89588a",
+      "size": 12008
+    },
+    {
+      "path": "core/engine/verified-core/references/user-corpus-workflow.md",
+      "sha256": "b465c9fe92f441caf3f889553a78a4f244eeb8c85094cf181d03c754e03abdbc",
+      "size": 10993
+    },
+    {
+      "path": "core/engine/verified-core/scripts/chapter_audit.py",
+      "sha256": "585ff1951d3938df9261b1aed86d35b5b5a073ba8ca92a9d7f10c61bf88aa557",
+      "size": 14903
+    },
+    {
+      "path": "core/engine/verified-core/scripts/chapter_audit_selftest.py",
+      "sha256": "9dee370314cada2f5267199a750d538e9d5049fc41b5949a84204b270a901f9b",
+      "size": 1643
+    },
+    {
+      "path": "core/engine/verified-core/scripts/chapter_research_db.py",
+      "sha256": "50d4e544413024dfc2cc00c05080d334f79e1c7597def9ba8d5a5a58810128c4",
+      "size": 76579
+    },
+    {
+      "path": "core/engine/verified-core/scripts/craft_brief_selftest.py",
+      "sha256": "808ec6b317d0fb12a3ba5c2a8cc9bfe45e8b016459177cc5e1bb25520385fff7",
+      "size": 3218
+    },
+    {
+      "path": "core/engine/verified-core/scripts/craft_system.py",
+      "sha256": "e29d1fde226f521768374873e7f7491e4c4f42af3db48d4b754c37e9816314fa",
+      "size": 113644
+    },
+    {
+      "path": "core/engine/verified-core/scripts/novel_learning.py",
+      "sha256": "8f5d03490a316d7c1b0ef11b5316dfcc786937a64e32369a9a533ad3e7fb8c04",
+      "size": 21844
+    },
+    {
+      "path": "core/engine/verified-core/scripts/project_state.py",
+      "sha256": "355f1522223ae8a92cb88573a49e120f4fe45cc7c7133281d715939b4654e3df",
+      "size": 18517
+    },
+    {
+      "path": "core/engine/verified-core/scripts/project_state_selftest.py",
+      "sha256": "7a67a7e59761c6f3eac870b84f96116a675e7dff503c8a705d647d5463357d55",
+      "size": 4591
+    },
+    {
+      "path": "core/engine/verified-core/scripts/ranking_db.py",
+      "sha256": "126833b41d795b32f5da16d43a44bfe40ecfce416abee1c1af9744d87b95d904",
+      "size": 15209
+    },
+    {
+      "path": "core/engine/verified-core/scripts/research_governance.py",
+      "sha256": "d54a754a46cd0ca76626ff44a0cb05608d4a1498ac2ffb6fe714c3a5d74ce77f",
+      "size": 34862
+    },
+    {
+      "path": "core/engine/verified-core/scripts/research_integrity.py",
+      "sha256": "cb3b2bebdfa9872fca621ae426c71be9551b9badc696f1fc2ea60d12e87a980a",
+      "size": 24933
+    },
+    {
+      "path": "core/engine/verified-core/scripts/research_integrity_selftest.py",
+      "sha256": "36ef9ba87384b5a9fc044a2c2b3be9c895cefefeb456f1d958e5c97cffd3fee4",
+      "size": 6281
+    },
+    {
+      "path": "core/engine/verified-core/scripts/research_persistence.py",
+      "sha256": "d68b2e5f0d925b549eac9fa18376129430bfcd4b0f4589ccf64cbcd4fea125a4",
+      "size": 17058
+    },
+    {
+      "path": "core/engine/verified-core/scripts/research_selftest.py",
+      "sha256": "f656f8c3bb7198ddaba4dc1bca48c4e57fc1a4266b9c8744c2f97b5711969951",
+      "size": 44007
+    },
+    {
+      "path": "core/engine/verified-core/scripts/standalone_backup.py",
+      "sha256": "1295704abb0548cb38fcdf89a9073626383346bd56220bb82c5730087a6fa92a",
+      "size": 16899
+    },
+    {
+      "path": "core/engine/verified-core/scripts/user_corpus_index.py",
+      "sha256": "ac7945b6eaeac7bf002be45544026c2c86fcbe5840127bb8b598283822b18cfb",
+      "size": 16022
+    },
+    {
+      "path": "core/engine/verified-core/scripts/user_corpus_reader.py",
+      "sha256": "29d2f5446a5a0b4a9465e92579e17c441a3fa06ddd871fd728b2c999e1ad0e6f",
+      "size": 12957
+    },
+    {
+      "path": "core/engine/verified-core/scripts/user_corpus_research.py",
+      "sha256": "25b4dbbbab8866715889cdf388bef027fa913088127d3af1190545fee1c94fc1",
+      "size": 39390
+    },
+    {
+      "path": "core/engine/verified-core/scripts/user_corpus_storage.py",
+      "sha256": "82fca256848ea8793124d03056b9395cae26045cc8223f8dd0d2df017f6b5733",
+      "size": 25327
+    },
+    {
+      "path": "core/engine/verified-core.manifest.json",
+      "sha256": "b08cbd99a4adadd79df39b288099e719124d484714bb1b927bd710802d10da91",
+      "size": 48754
+    },
+    {
+      "path": "core/novel-agents.config.json",
+      "sha256": "82a366e7ccd6cf1955837000599c494725d3f7442da61608bde4911d1b34a822",
+      "size": 9295
+    },
+    {
+      "path": "core/package.json",
+      "sha256": "b7ef925857f5635a6eb4446d19f6b0863849174c90084539d542743e688f4db1",
+      "size": 1684
+    },
+    {
+      "path": "core/runtime/mcp/__init__.py",
+      "sha256": "5e3361c40b0a27c3b9f71df7355d87f8e4266a3d5640b1f781e608ad4d9600d9",
+      "size": 59
+    },
+    {
+      "path": "core/runtime/mcp/server.py",
+      "sha256": "11880e542c240b263b3bcc8a421852e51cc5408f65018bf7ec7d3a0d4df29f9d",
+      "size": 7661
+    },
+    {
+      "path": "core/runtime/mcp/tool_api.py",
+      "sha256": "2c271dadd670d2509a916d2d4b66d7ca6ca6b092dc022bab15dc458bc5710249",
+      "size": 22450
+    },
+    {
+      "path": "core/runtime/mcp/tool_contracts.py",
+      "sha256": "ae3e3eb74fa5a10f4a7454e7afce9b5eac1938b170cfd06ac29df7d21ac8cd97",
+      "size": 31788
+    },
+    {
+      "path": "core/runtime/studio/application.py",
+      "sha256": "d41934c3710dfb1c56628cfcd1d1d45ab05126ff0939f79b74363b4bc2440e89",
+      "size": 21919
+    },
+    {
+      "path": "core/runtime/studio/author_reserved.py",
+      "sha256": "fe28944e9525a8f399231c209cbdc24711aef948e8547476bc13ec0b55e499f8",
+      "size": 55381
+    },
+    {
+      "path": "core/runtime/studio/author_signoff.py",
+      "sha256": "5d388bdeff3cad0849da529f2a0f6ce7f301cdde9d341610eceaa811a1785410",
+      "size": 73986
+    },
+    {
+      "path": "core/runtime/studio/author_sources.py",
+      "sha256": "cb36e12765193dca35903176a9d96840edc43787026b330f8346ee114a996452",
+      "size": 111577
+    },
+    {
+      "path": "core/runtime/studio/capability_adapters.py",
+      "sha256": "3d5d1eb648bf21091e7a6958620bbd25f00e96ac8b5b17b06b0506068baf5427",
+      "size": 26419
+    },
+    {
+      "path": "core/runtime/studio/comparative_eval.py",
+      "sha256": "73b43646bdf782f546fa53259d7365dc077417e4c0f1285316000c0fecf45f8d",
+      "size": 24288
+    },
+    {
+      "path": "core/runtime/studio/drive_candidate_handoff.py",
+      "sha256": "0bd76435a942235c7da3c1a093ecb7e64907b73b9875c8ab2ca672dcb69cbd49",
+      "size": 23354
+    },
+    {
+      "path": "core/runtime/studio/execution_policy.py",
+      "sha256": "ca394adf9b71a6ae838cbd4765d22f9b973542110edcb98c0be075e2f9b9fc52",
+      "size": 12285
+    },
+    {
+      "path": "core/runtime/studio/file_exchange.py",
+      "sha256": "2c7264ad2e73c660a5b40b4fd3a9608e01d6442348346ae62264253cc50a6bcc",
+      "size": 10672
+    },
+    {
+      "path": "core/runtime/studio/final_export.py",
+      "sha256": "a37ae18d59bb2204798952ca2e65fc17ef9d4b72354ef727aebb02357148352f",
+      "size": 7650
+    },
+    {
+      "path": "core/runtime/studio/generation_preflight.py",
+      "sha256": "f2c192ca91dbe23ccd45834c25d9b564f5de7910922acf6e7d75a5803655c690",
+      "size": 49972
+    },
+    {
+      "path": "core/runtime/studio/host_workflow.py",
+      "sha256": "af9df81b3bd80998d40ddb4e7ece0e719d9d0e12b14cc1cf72f2bd61115b493b",
+      "size": 14337
+    },
+    {
+      "path": "core/runtime/studio/main.py",
+      "sha256": "e941b7afa5bf703fa7b13e74fd7a64a863c57f1f80f078f873415abdc82f5543",
+      "size": 45243
+    },
+    {
+      "path": "core/runtime/studio/manual_research.py",
+      "sha256": "8dd6d82fe7207613e312229c184b5ddf3ae5c23a87c068dacc9314c60ca923dd",
+      "size": 16664
+    },
+    {
+      "path": "core/runtime/studio/model_policy.py",
+      "sha256": "9435d2517a30027727e87aea538d6d5c29e3fe8f13c313eb5d3d078aa7247d02",
+      "size": 609
+    },
+    {
+      "path": "core/runtime/studio/narrative_journal.py",
+      "sha256": "73c392b4ea00382dd85623a43ac1ff33310b06abd36525ddf6461d072d4ec403",
+      "size": 32204
+    },
+    {
+      "path": "core/runtime/studio/narrative_memory.py",
+      "sha256": "06833da0ec565ab813f77d4e65c59a1b299a068680c988b75560153465687685",
+      "size": 10182
+    },
+    {
+      "path": "core/runtime/studio/narrative_state.py",
+      "sha256": "1cfa41b05d7841119bdd4871a1af1fe7ccde0e2483e5770c5ab218fed4311c34",
+      "size": 28705
+    },
+    {
+      "path": "core/runtime/studio/narrative_watch.py",
+      "sha256": "2545ab004d6ec57880fa24d679f729ecbed645ef0431f121f3d70ae46765f66c",
+      "size": 3051
+    },
+    {
+      "path": "core/runtime/studio/planning.py",
+      "sha256": "571063cbfaaee38ad91942b8084298c1f87ee19f117cb868d56c7b9a18c1d310",
+      "size": 54075
+    },
+    {
+      "path": "core/runtime/studio/project_checkpoint.py",
+      "sha256": "1bbaa774b60b8677ccc5e51a6e1ffd6ca205b421172bcdecac9370a63a91b13f",
+      "size": 21761
+    },
+    {
+      "path": "core/runtime/studio/reader_trust.py",
+      "sha256": "1d3953e75ffa6e204711ee81b991c2f66fe718e40854bf9f6f3fab322ef39732",
+      "size": 9912
+    },
+    {
+      "path": "core/runtime/studio/research_application.py",
+      "sha256": "9918c1f574981f531ef6b0d1d97769d338177f4724644aee3d08a4264bc688ec",
+      "size": 19457
+    },
+    {
+      "path": "core/runtime/studio/research_commit.py",
+      "sha256": "6c11cb20674056e37e392465cb73bbd2bcff2fb55b58e68b99eb99dda464b10a",
+      "size": 13857
+    },
+    {
+      "path": "core/runtime/studio/research_recipes.py",
+      "sha256": "e586ea43beeccf7b5afdc35e73b141fae04513f4b7860bb25353c9c1ac8cb5bb",
+      "size": 11390
+    },
+    {
+      "path": "core/runtime/studio/research_rules.py",
+      "sha256": "7a3492b9f910a9c33af8fb1123604d98c122a3c909802b08e618430c87d27e1b",
+      "size": 6234
+    },
+    {
+      "path": "core/runtime/studio/research_tasks.py",
+      "sha256": "68e2b26e4e2cfa5db4366dc583fa7673be0526f23de82c06a1b4bb419f1b67ce",
+      "size": 55110
+    },
+    {
+      "path": "core/runtime/studio/revision_candidates.py",
+      "sha256": "fc10a99840184e688170158468ab95253344e53d91bedb46ec8014af60646694",
+      "size": 13862
+    },
+    {
+      "path": "core/runtime/studio/role_registry.py",
+      "sha256": "4d429cc38603bcf4926d1df3dee62e2a85d2e30c609dbba06893f99347a2b911",
+      "size": 9396
+    },
+    {
+      "path": "core/runtime/studio/scene_feedback.py",
+      "sha256": "87dd011f53454a815acf54e82fd8bb15070e3d093ad199f0888b048cd024e1f6",
+      "size": 18263
+    },
+    {
+      "path": "core/runtime/studio/setting_master.py",
+      "sha256": "0d099d3080bc0ab6492a967b94f38248f0c6a505e0c3f33bc08967c4b8f34e06",
+      "size": 112169
+    },
+    {
+      "path": "core/runtime/studio/setting_registry.py",
+      "sha256": "fdd3e23f80fb52686f2799b442eb5a1cde7bea390a87eb6b74b355883c2fb354",
+      "size": 80441
+    },
+    {
+      "path": "core/runtime/studio/stage34_rules.py",
+      "sha256": "bc1bac726a8681e9c5082338c94f2b845160f44de2d78360c920106f0e4d614a",
+      "size": 7866
+    },
+    {
+      "path": "core/runtime/studio/studio_core.py",
+      "sha256": "f93ea258c62efb10f280f3d1c25351b741a0142aca21c1ac233187eb2b5043af",
+      "size": 202086
+    },
+    {
+      "path": "core/runtime/studio/style_decisions.py",
+      "sha256": "3d4df4f14fb40799fee369662f57fe3267b67da5e96d03bbc711553526c82069",
+      "size": 65250
+    },
+    {
+      "path": "core/runtime/studio/task_lock.py",
+      "sha256": "e1ba1dade101d8832d59ecbf3d0170bf55dd4cfbc8ad5b13f6b658b7a133340e",
+      "size": 8391
+    },
+    {
+      "path": "core/runtime/studio/upgrade_cli.py",
+      "sha256": "4913ed3720649fbc31f23358ed1afd46a14cfa141f2f273a9a4ce36558257fb0",
+      "size": 8318
+    },
+    {
+      "path": "core/runtime/studio/work_recipes.py",
+      "sha256": "f6e6d928627eb20821c7d9b43dd7fb12b5bc59c1f3a9d9d712be7c072e19264f",
+      "size": 40465
+    },
+    {
+      "path": "core/runtime/studio/zh_tw.py",
+      "sha256": "8f030e28cbbbea9efeea236d2c2e9f83581aaaf3ac6da4fc3f81bd3e0ab51b41",
+      "size": 29993
+    },
+    {
+      "path": "core/scripts/anti_ai_style_validator.py",
+      "sha256": "bf0b3d43318e53d35107c40849bb2d64d5ee66eb4f9745004554973dd5429924",
+      "size": 40432
+    },
+    {
+      "path": "core/scripts/build_portable_release.py",
+      "sha256": "2912120fdba68966592284997efa47517973fb7be6b688c9e947b6a24333ce93",
+      "size": 4080
+    },
+    {
+      "path": "core/scripts/install_novel_agents.py",
+      "sha256": "b518d132d036bf8588d13fdad76f4aa41a24957166ba2b48f8aefbbcede54921",
+      "size": 29598
+    },
+    {
+      "path": "core/scripts/novel_studio_zh_tw.py",
+      "sha256": "d2d40adb14c8022a400f850c213844b3c7960fc174e94236874cc2ccb951363d",
+      "size": 2934
+    },
+    {
+      "path": "core/scripts/package_safety.py",
+      "sha256": "b0fd757fc490cebfa6ccd74b3ba12f0c0a52b93a05c5239550b59da87601e455",
+      "size": 5436
+    },
+    {
+      "path": "core/scripts/portable_package.py",
+      "sha256": "a4218b8c45d291a7da4bc49f27b40e5e397ba50436c02e26a1b35b428b9a999f",
+      "size": 72853
+    },
+    {
+      "path": "core/scripts/validate_portable_skill.py",
+      "sha256": "55298a7c2b5ed96aa28ad63ae8c989c80e374c3210b17a85ee0438a4c2cc68b1",
+      "size": 8738
+    },
+    {
+      "path": "core/tests/portable/trigger_cases.json",
+      "sha256": "06fc0959c83766dc5c89f3c7cacde2220b9be47d767985f69ba0114e95a369aa",
+      "size": 818
+    },
+    {
+      "path": "gemini-extension.json",
+      "sha256": "9213df4f4a26baa6ff8450d5a4fcaabd9f64b2d1ff163b03fde459ae1ff45b66",
+      "size": 655
+    },
+    {
+      "path": "mcp_config.json",
+      "sha256": "8c092dd248fe324a9009580186dec1b82641ea16ad122185bcac5a88dfc64e87",
+      "size": 172
+    },
+    {
+      "path": "skills/novel-studio/INSTALL-MANIFEST.json",
+      "sha256": "0b01fc670a835fa5abe7f18b0879ffc834f0e2429f3424ef24852454d9edad79",
+      "size": 14997
+    },
+    {
+      "path": "skills/novel-studio/LICENSE",
+      "sha256": "b19989182cccd0651c9858307f338c3b4d64aed8dc9ef0c891531f82a5d89b7e",
+      "size": 11336
+    },
+    {
+      "path": "skills/novel-studio/LICENSES.md",
+      "sha256": "7d022fd2eb991ed5db233e6af5a49717ca5824efc67411321c91485dc0c5d121",
+      "size": 6633
+    },
+    {
+      "path": "skills/novel-studio/LOCAL-CORE.json",
+      "sha256": "7e99b193007baf32c2289d01934ee59d2cfe74564e0682cb0087d612cb301b53",
+      "size": 601
+    },
+    {
+      "path": "skills/novel-studio/NOTICE",
+      "sha256": "e2612e5fb7ae6a337f76202569dec79acca6330a9d4968ca408f24c2706936a8",
+      "size": 1658
+    },
+    {
+      "path": "skills/novel-studio/SKILL.md",
+      "sha256": "3f77513372e589c5fa8c8639cfcd6b641dd8c38098d1082eb5817b95a3e511c8",
+      "size": 9534
+    },
+    {
+      "path": "skills/novel-studio/agents/openai.yaml",
+      "sha256": "d7f79bd1454fb8b7b8ec4efb4d344553513634ecedf7921ab60ab4bbab0c6ee9",
+      "size": 267
+    },
+    {
+      "path": "skills/novel-studio/assets/project-template/STYLE_CONTRACT.md",
+      "sha256": "f8e6fb0645cafa64bb42323cf2220cf324ecf768569aac9f290b6d577973677c",
+      "size": 908
+    },
+    {
+      "path": "skills/novel-studio/assets/project-template/canon/CHARACTERS.md",
+      "sha256": "f0c1297399690128c810e111adcbca53a0f9d0dd1f5ec3508bb9a4bca1381e57",
+      "size": 1273
+    },
+    {
+      "path": "skills/novel-studio/assets/project-template/canon/FORESHADOWING.md",
+      "sha256": "89ed8c804b9ea7df2a37da883e866984fe4c062101f27b3397cff6ddbd6ff80e",
+      "size": 1431
+    },
+    {
+      "path": "skills/novel-studio/assets/project-template/canon/PROJECT_BRIEF.md",
+      "sha256": "004fb6ed3c368878e65fc93597aae3d80fe75683a0213ab08e3bcf4025f05c2c",
+      "size": 898
+    },
+    {
+      "path": "skills/novel-studio/assets/project-template/canon/WORLD_SYSTEM.md",
+      "sha256": "8b5af747452229e9c4a1d1b3488df134582f11868de3f5cf6597ebb8c432aeb7",
+      "size": 1421
+    },
+    {
+      "path": "skills/novel-studio/assets/project-template/novel.project.json",
+      "sha256": "bca14708cfbf4087ac8a33ee03882b219fae0c6b840cded9cf24d5fd52cc733e",
+      "size": 1150
+    },
+    {
+      "path": "skills/novel-studio/assets/project-template/outlines/SERIES_ARC.md",
+      "sha256": "68eb3658713e988cfdb503703b262f958ffd875165c3ba2d7a558d5780968b8c",
+      "size": 1140
+    },
+    {
+      "path": "skills/novel-studio/assets/project-template/outlines/VOLUME_PLAN.md",
+      "sha256": "8420cdea2d93501af65d2c70e7321c73afe13463e871791afb9bca04c3c81356",
+      "size": 1575
+    },
+    {
+      "path": "skills/novel-studio/assets/work-recipe-template/WORK_RECIPE_INTAKE.md",
+      "sha256": "7afc7364e9d2c360f69d464cd72795f213fd75abbb31da575c36bbc68867cab0",
+      "size": 1030
+    },
+    {
+      "path": "skills/novel-studio/contracts/canon-delta.schema.json",
+      "sha256": "9763a4382d355e9fbabd8b1d3e57c9cd6d3e979f493ccc6eb293b4ac504ad02f",
+      "size": 2317
+    },
+    {
+      "path": "skills/novel-studio/contracts/comparative-study.schema.json",
+      "sha256": "6055e37f1a0f93b3e9f3e259c54dc19075c4dd0085923ca457b1db87263915f1",
+      "size": 12877
+    },
+    {
+      "path": "skills/novel-studio/contracts/editorial-report.schema.json",
+      "sha256": "8455258b0979bf1d0b0318c83bc6c0135cce5ad2c83008148c26e46b6da03ad7",
+      "size": 2596
+    },
+    {
+      "path": "skills/novel-studio/contracts/file-exchange.schema.json",
+      "sha256": "d50e57687a6742918d2b2af9b99362f75942811448e5152eadc6d7a676364ea2",
+      "size": 4893
+    },
+    {
+      "path": "skills/novel-studio/contracts/generation-canon-snapshot.schema.json",
+      "sha256": "0112362d1e18a8490e1120f7fd772bc4377a6e488ee79c8e1b6c751f2655068a",
+      "size": 859
+    },
+    {
+      "path": "skills/novel-studio/contracts/generation-request.schema.json",
+      "sha256": "4bd48007cb1c6b15f7745445ee4565efca743de84abce164ada423456979f579",
+      "size": 14307
+    },
+    {
+      "path": "skills/novel-studio/contracts/handoff.schema.json",
+      "sha256": "c0e97f022448a9842ba99eee7e9e60b3129109e25b7d4fc38c86f27d1e8800be",
+      "size": 6782
+    },
+    {
+      "path": "skills/novel-studio/contracts/narrative-evidence.schema.json",
+      "sha256": "83d8cd7588160a3a2970a876cda9bd7b571034cc398cebdb6a7ab6e42d52c308",
+      "size": 6537
+    },
+    {
+      "path": "skills/novel-studio/contracts/narrative-transaction.schema.json",
+      "sha256": "74b03ecad6c181f144bdf427f4d54f460bdd8d28343d5f70c4dfad93debbc0ca",
+      "size": 26841
+    },
+    {
+      "path": "skills/novel-studio/contracts/planning-contract.schema.json",
+      "sha256": "13602725a90b27655aa7817b2d250f96b5b41108d6732bbec9684f9a4a5a6d28",
+      "size": 4966
+    },
+    {
+      "path": "skills/novel-studio/contracts/recovery-manifest.schema.json",
+      "sha256": "055f1c66a78cadef91ab7e54c2bc134d265aae8f2fa04b2a6adfc9ebf59e930c",
+      "size": 1490
+    },
+    {
+      "path": "skills/novel-studio/contracts/release-gate.schema.json",
+      "sha256": "b2bbb3d21f64040657dac13c64cdf40f6ffec73322a3c80c372007334bd08e09",
+      "size": 10075
+    },
+    {
+      "path": "skills/novel-studio/contracts/research-rule-query.schema.json",
+      "sha256": "c9bea9b3d7648b3178c03cb3d9a03f9e4ba34ff9832ba58a3d0953b579587666",
+      "size": 1848
+    },
+    {
+      "path": "skills/novel-studio/contracts/research-rules.schema.json",
+      "sha256": "9917fca684d304e3eb6e6aa85d59fb791008760b5d716272b4c338df30faa4f3",
+      "size": 3500
+    },
+    {
+      "path": "skills/novel-studio/contracts/revision-candidate.schema.json",
+      "sha256": "cb975acf6084692e1bb1414a8a8b0f2c8de0489552635b5f23df2557f2b84b74",
+      "size": 1904
+    },
+    {
+      "path": "skills/novel-studio/contracts/scene-feedback.schema.json",
+      "sha256": "8cf1dfa304386e47c0602126c6edf8598f4856f85e89851de7873b3a49471e6f",
+      "size": 12944
+    },
+    {
+      "path": "skills/novel-studio/contracts/spoiler-boundary.schema.json",
+      "sha256": "dd419a4baa3dd1d47ec7f21d1aa70f5082c642dd4ea345cc5bd179e4ada4c61f",
+      "size": 1859
+    },
+    {
+      "path": "skills/novel-studio/contracts/stage34-selection.schema.json",
+      "sha256": "8a7c5d6b0008dd1030c441fd2f6323911f251862b18aabe683eee5c260739b85",
+      "size": 4363
+    },
+    {
+      "path": "skills/novel-studio/contracts/story-contract.schema.json",
+      "sha256": "f7e75804eee7adaee209cd4f16bab1e29b6936955c19b89963f145411baf0ee4",
+      "size": 3097
+    },
+    {
+      "path": "skills/novel-studio/contracts/task-brief.schema.json",
+      "sha256": "f17848b4e95d4f50fe20b0b7f6f866293ac6c152ee3605abbd1ce9a8609b380b",
+      "size": 7659
+    },
+    {
+      "path": "skills/novel-studio/contracts/task-state.schema.json",
+      "sha256": "961551efd90ce0d1f8c4a136d7403317579d626e41ddae092daceb8acd226a4b",
+      "size": 2014
+    },
+    {
+      "path": "skills/novel-studio/contracts/work-recipe.schema.json",
+      "sha256": "895b5643200f3fe1978f38da373757c18b4479687038210fefb09f70b60e088e",
+      "size": 6695
+    },
+    {
+      "path": "skills/novel-studio/references/authority.md",
+      "sha256": "0797bbe819663257a08d25480856645832551e0e9c9c2c65bdfbccc45994f505",
+      "size": 6663
+    },
+    {
+      "path": "skills/novel-studio/references/first-session.md",
+      "sha256": "2d4a26db57b423c3a00e6ab7402a830243d0914b3c8842a3f8aa2db0a37d2af7",
+      "size": 55386
+    },
+    {
+      "path": "skills/novel-studio/references/host-execution.md",
+      "sha256": "24cdda8a95fdfb84a0965f5d922995d9201257e781a13e8c1254b9a79d0c1eb4",
+      "size": 7921
+    },
+    {
+      "path": "skills/novel-studio/references/local-core.md",
+      "sha256": "fca4432a4e0ca9ba77fa296a0a341cfddce68bcaeaf4465fb97d4e253629b439",
+      "size": 22000
+    },
+    {
+      "path": "skills/novel-studio/references/narrative-acceptance.md",
+      "sha256": "f5f4b3c5d66540c664b281594f938de62ca2698c517f1b3861224bf5a6fe50cd",
+      "size": 10874
+    },
+    {
+      "path": "skills/novel-studio/references/narrative-naturalness.md",
+      "sha256": "56100bf0739447b4a4281364a44c490b9795f6306e6621facee7248218d83647",
+      "size": 9371
+    },
+    {
+      "path": "skills/novel-studio/references/optional/generic-craft/RESEARCH-GUIDE.md",
+      "sha256": "8da9539503fb1f876b83c5c6049a10b436720466a18539b894fd93b61a09063f",
+      "size": 17462
+    },
+    {
+      "path": "skills/novel-studio/references/optional/generic-craft/RESEARCH-SOURCES.json",
+      "sha256": "dd3bb89cc5423f7a6bd2e40320e8dd728d1d024b30a11c6a018e5a3f9fd67571",
+      "size": 2662
+    },
+    {
+      "path": "skills/novel-studio/references/optional/sepia/DIAGNOSTICS.md",
+      "sha256": "064f3342c658193e5fd225755bf3632f7fb2a758069ff193f3aceef9fabbc50e",
+      "size": 7792
+    },
+    {
+      "path": "skills/novel-studio/references/optional/sepia/SOURCES.json",
+      "sha256": "725b6898e857ff54adc7d51d410eee0a35a94cd823101493399d883ceaadabc8",
+      "size": 5802
+    },
+    {
+      "path": "skills/novel-studio/references/planning-checklist.json",
+      "sha256": "1d8071362c3eb205e4e29b09ee4edce90f8d0c962a0656ff4f9d726206b04631",
+      "size": 3362
+    },
+    {
+      "path": "skills/novel-studio/references/plugin-adapters.md",
+      "sha256": "63607c4937019575ef6238cc405f5b6e3cf0904015616df1812c5aa0129eee48",
+      "size": 2416
+    },
+    {
+      "path": "skills/novel-studio/references/portable-evidence/knowledge-promotion.md",
+      "sha256": "58db9c4ccada07d320677044b8c10fbd81d53b5fa17756b9d67525741c4144af",
+      "size": 3139
+    },
+    {
+      "path": "skills/novel-studio/references/portable-evidence/ranking-evidence.md",
+      "sha256": "440f40e47d9fac2f0449fdaae615fe908b56efa79a40e37dce7aca1d5a11716e",
+      "size": 1557
+    },
+    {
+      "path": "skills/novel-studio/references/portable-evidence/research-tiers.md",
+      "sha256": "a3dcab92935c55e9cfdb37b278ac117c75d24785ab7f8c0be75206a7218a9161",
+      "size": 3126
+    },
+    {
+      "path": "skills/novel-studio/references/portable-evidence/sepia-integration.manifest.json",
+      "sha256": "07c57e5b534b72cc9d8b031612a5d190b8843295f3a0a5dfd69f05d96b0ddf31",
+      "size": 14603
+    },
+    {
+      "path": "skills/novel-studio/references/portable-evidence/sepia-integration.pre-20261021.json",
+      "sha256": "f1bd07b3c14c3b69c283170fe011ae01c41bf6399f9723e579a7eef200398c4e",
+      "size": 14203
+    },
+    {
+      "path": "skills/novel-studio/references/portable-mode.md",
+      "sha256": "0a23243e5c31b17c922001279b80b07fc7f92822ad47d9302a63ebf854d2c1bc",
+      "size": 4201
+    },
+    {
+      "path": "skills/novel-studio/references/reader-finalization.md",
+      "sha256": "2bae9d8e97cc2b93612b6d0f55e54c0a0a62dafc8f199eecb486ad5fb65d2edb",
+      "size": 20103
+    },
+    {
+      "path": "skills/novel-studio/references/research-recipes.json",
+      "sha256": "b603e20c57f21bc91f4f60eedcaae27f817de6d7cb495d4cfa35c5b5d0dd1303",
+      "size": 4013
+    },
+    {
+      "path": "skills/novel-studio/references/research-recipes.md",
+      "sha256": "a9022c69952db84be514d95b7fec95d647649a7f5da587311af379732f637563",
+      "size": 3498
+    },
+    {
+      "path": "skills/novel-studio/references/role-registry.json",
+      "sha256": "46f93941f11a6d3a54af729d74f392e7b3cdc1ad0b1d424b0ace0d49f3afcb99",
+      "size": 4648
+    },
+    {
+      "path": "skills/novel-studio/references/roles/canon-steward.md",
+      "sha256": "dafb091b9bab46a52c85aa4bb393c384e797db47c870ebc5932915ed9606661c",
+      "size": 4500
+    },
+    {
+      "path": "skills/novel-studio/references/roles/corpus-curator.md",
+      "sha256": "be3d1978b6606a8a49354369d078f0b922dbc5b9badd7b1ed7c8ad425e809590",
+      "size": 1607
+    },
+    {
+      "path": "skills/novel-studio/references/roles/craft-synthesizer.md",
+      "sha256": "8e9501b2d460c351e90fc4fef5ba1085cc9fcc991d0e2462c00dd42a559e8d74",
+      "size": 1566
+    },
+    {
+      "path": "skills/novel-studio/references/roles/director.md",
+      "sha256": "686045617439ee244eca5b75848d7da553baa038510361fcd9f450ddef079149",
+      "size": 4203
+    },
+    {
+      "path": "skills/novel-studio/references/roles/editor.md",
+      "sha256": "fee2f0231b2f1cacb6dfdbf9f6a950d26c725a0cf20b327c9fc916129eccb05b",
+      "size": 4942
+    },
+    {
+      "path": "skills/novel-studio/references/roles/evidence-reviewer.md",
+      "sha256": "cc664da1ed1d85b9feffecff8b74c8b74a3821ae7fc28917948503abccf8fcb4",
+      "size": 1773
+    },
+    {
+      "path": "skills/novel-studio/references/roles/novel-analyst.md",
+      "sha256": "73494047b8ea84399e600a2347e66421cf124c720ea38e01c174880e7e200917",
+      "size": 1808
+    },
+    {
+      "path": "skills/novel-studio/references/roles/reader-qa.md",
+      "sha256": "2e607826fc5840c54c84c85e57121750826e3321bcefaeaf0c49401a9e3abfeb",
+      "size": 3725
+    },
+    {
+      "path": "skills/novel-studio/references/roles/research-analyst.md",
+      "sha256": "897288fd6338eecac8ce0b4b58c46bffe003975ccd630ec65938d6fa4b990a6f",
+      "size": 4045
+    },
+    {
+      "path": "skills/novel-studio/references/roles/scene-writer.md",
+      "sha256": "05c93a85d26608c74d68c7c208e132369c5ea74f5e6c7bcb110cadd2dbecaf0e",
+      "size": 3638
+    },
+    {
+      "path": "skills/novel-studio/references/roles/story-architect.md",
+      "sha256": "13ae177eb3ec9d6a1e4bc7681fc89c2922d6433d8a6fbc8e14cdc7793f14d029",
+      "size": 6022
+    },
+    {
+      "path": "skills/novel-studio/references/routing.md",
+      "sha256": "e3cddc9da26caad1e0ac5bc690e364a8b51b3e3e313a47b739817a74a7272cb3",
+      "size": 23497
+    },
+    {
+      "path": "skills/novel-studio/references/setting-master.md",
+      "sha256": "59d3aecedc95837c68c3fedfa93c7a136acb22429607b97cd4cfa78ab8b80fbe",
+      "size": 35780
+    },
+    {
+      "path": "skills/novel-studio/references/single-environment.md",
+      "sha256": "786ea1c264a7fb112336967dbcb64886aa1f6e3880c50bf036ed04ce176466bf",
+      "size": 601
+    },
+    {
+      "path": "skills/novel-studio/references/source-derived/action-and-progression-systems.md",
+      "sha256": "617c4bab2bd7bdca2182ea8e065354da78c83675be7fe4478d91677f467da646",
+      "size": 2544
+    },
+    {
+      "path": "skills/novel-studio/references/source-derived/character-psychology-and-relationships.md",
+      "sha256": "47d5cc994f8f9320610b5b357e313223b55845930597e64e2dc896880f78eba9",
+      "size": 2429
+    },
+    {
+      "path": "skills/novel-studio/references/source-derived/market-and-platform-lenses.md",
+      "sha256": "e130fb7059be9981ecf788198c948e6af795b02377ce4f3c572293947f30a9d5",
+      "size": 2490
+    },
+    {
+      "path": "skills/novel-studio/references/source-derived/myth-occult-and-strategy-lenses.md",
+      "sha256": "bd4b066e262ca0be4570b0410ad3452d82ec5b13de445963ed92719c5d4edb4c",
+      "size": 2422
+    },
+    {
+      "path": "skills/novel-studio/references/source-derived/reader-feedback-and-serial-planning.md",
+      "sha256": "014db4b0a34b03f6c4cae13613e997deffadfc31aea9e9bf5c9b00cd8854e0be",
+      "size": 2666
+    },
+    {
+      "path": "skills/novel-studio/references/style-and-language.md",
+      "sha256": "f67678d8c1fe1aece2e2d6676055bc64c1dfc4f5d54d27d9d462b8b6292a341b",
+      "size": 2720
+    },
+    {
+      "path": "skills/novel-studio/references/work-recipes.json",
+      "sha256": "b7d0cce09ae235ae67fd56fed9eabcae6059d36fb733e10e31a435bd82e9f26c",
+      "size": 26619
+    },
+    {
+      "path": "skills/novel-studio/references/work-recipes.md",
+      "sha256": "fc2a903585d2e4f0ecb92aa0a193ea152237c62d40cdb9b5db19cd2ee6b29e40",
+      "size": 11913
+    },
+    {
+      "path": "skills/novel-studio/references/zero-project-planning.md",
+      "sha256": "7c88f6d46a2d9478f30ef9e83f2aaaf09e90726dc995db41f0fc0cc15b2362f7",
+      "size": 35293
+    },
+    {
+      "path": "skills/novel-studio/references/zh-tw-terminology.md",
+      "sha256": "fd2c123f76708a3102151dc912167fad4658870ab0cd3154dd98894a40ecb7c7",
+      "size": 5763
+    }
+  ],
+  "name": "novel-studio",
+  "platforms": [
+    "antigravity",
+    "claude",
+    "codex",
+    "gemini-cli"
+  ],
+  "private_manuscript_included": false,
+  "raw_research_source_included": false,
+  "safety_validation": {
+    "checked_files": 339,
+    "checks": [
+      "approved-source-inventory",
+      "path-policy",
+      "known-secret-patterns",
+      "raw-json-fields"
+    ],
+    "policy_version": "1.0.0",
+    "semantic_manuscript_detection": "NOT_CLAIMED"
+  },
+  "schema_version": "1.0.0",
+  "scope": null,
+  "source": {
+    "canonical_skill": ".agents/skills/novel-studio/SKILL.md",
+    "canonical_skill_sha256": "3fedba61742a6e0ee8d7f6a637180381f90eb69044a7f682efdb16db36618546",
+    "generated_from_single_entry": true
+  },
+  "version": "2.9.0-build.h7c921605"
+}

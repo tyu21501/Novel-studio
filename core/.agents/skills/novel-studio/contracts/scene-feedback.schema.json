@@ -1,0 +1,486 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "feedback_id",
+    "expected_request_sha256",
+    "user_reference",
+    "reason",
+    "scope",
+    "decisions",
+    "preferences",
+    "state_refs"
+  ],
+  "properties": {
+    "feedback_id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9_-]+$"
+    },
+    "expected_request_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "user_reference": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "reason": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "scope": {
+      "enum": [
+        "current",
+        "current-and-following"
+      ]
+    },
+    "decisions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "key",
+          "value",
+          "status"
+        ],
+        "properties": {
+          "key": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "value": {},
+          "status": {
+            "enum": [
+              "approved",
+              "dynamic",
+              "pending",
+              "candidate",
+              "rejected",
+              "withdrawn"
+            ]
+          }
+        }
+      }
+    },
+    "preferences": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "action",
+          "guidance"
+        ],
+        "properties": {
+          "action": {
+            "enum": [
+              "disable",
+              "replace",
+              "clear"
+            ]
+          },
+          "guidance": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "state_refs": {
+      "anyOf": [
+        {
+          "type": "null"
+        },
+        {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "domain",
+              "key"
+            ],
+            "properties": {
+              "domain": {
+                "type": "string",
+                "pattern": "\\S"
+              },
+              "key": {
+                "type": "string",
+                "pattern": "\\S"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "native_selection": {
+      "$schema": "https://json-schema.org/draft/2020-12/schema",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "scene_menu",
+        "selections",
+        "disabled_rule_ids",
+        "limit",
+        "max_chars",
+        "context_sha256"
+      ],
+      "properties": {
+        "scene_menu": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "selections": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "rule_id",
+              "variant_ids",
+              "why_this_scene",
+              "preconditions",
+              "failure_conditions",
+              "skip_when",
+              "preference_override"
+            ],
+            "properties": {
+              "rule_id": {
+                "type": "string",
+                "pattern": "\\S"
+              },
+              "variant_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "\\S"
+                },
+                "uniqueItems": true
+              },
+              "why_this_scene": {
+                "type": "string",
+                "pattern": "\\S"
+              },
+              "preconditions": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "status",
+                    "reason"
+                  ],
+                  "properties": {
+                    "status": {
+                      "enum": [
+                        "met",
+                        "not-met",
+                        "present",
+                        "absent",
+                        "unknown"
+                      ]
+                    },
+                    "reason": {
+                      "type": "string",
+                      "pattern": "\\S"
+                    }
+                  }
+                }
+              },
+              "failure_conditions": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "status",
+                    "reason"
+                  ],
+                  "properties": {
+                    "status": {
+                      "enum": [
+                        "met",
+                        "not-met",
+                        "present",
+                        "absent",
+                        "unknown"
+                      ]
+                    },
+                    "reason": {
+                      "type": "string",
+                      "pattern": "\\S"
+                    }
+                  }
+                }
+              },
+              "skip_when": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "status",
+                  "reason"
+                ],
+                "properties": {
+                  "status": {
+                    "enum": [
+                      "met",
+                      "not-met",
+                      "present",
+                      "absent",
+                      "unknown"
+                    ]
+                  },
+                  "reason": {
+                    "type": "string",
+                    "pattern": "\\S"
+                  }
+                }
+              },
+              "preference_override": {
+                "anyOf": [
+                  {
+                    "type": "null"
+                  },
+                  {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "guidance",
+                      "reason",
+                      "approval_ref"
+                    ],
+                    "properties": {
+                      "guidance": {
+                        "type": "string",
+                        "pattern": "\\S"
+                      },
+                      "reason": {
+                        "type": "string",
+                        "pattern": "\\S"
+                      },
+                      "approval_ref": {
+                        "type": "string",
+                        "pattern": "\\S"
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        },
+        "disabled_rule_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "uniqueItems": true
+        },
+        "limit": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 20
+        },
+        "max_chars": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 50000
+        },
+        "context_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        }
+      }
+    },
+    "semantic_assessment": {
+      "type": "object"
+    },
+    "execution_measurement": {
+      "type": "object"
+    },
+    "memory_refs": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "maxItems": 20
+    },
+    "research_application": {
+      "type": "object",
+      "description": "版本綁定的助理適用性判斷；由 research_application.py 驗證，舊請求未提供時明示未評估。"
+    },
+    "manual_research_application": {
+      "type": "object",
+      "description": "手動候選的版本綁定適用性判斷。此 schema 僅驗證結構；任務授權、候選位元組、來源限制與當前場景由 runtime/studio/manual_research.py 重綁驗證，不授予來源、模型或發布資格。",
+      "additionalProperties": false,
+      "required": [
+        "schema_version",
+        "context_sha256",
+        "problem",
+        "conclusion",
+        "considered"
+      ],
+      "properties": {
+        "schema_version": {
+          "type": "integer",
+          "const": 1
+        },
+        "context_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "problem": {
+          "type": "string",
+          "maxLength": 4000,
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "conclusion": {
+          "type": "string",
+          "maxLength": 4000,
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "considered": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 8,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "path",
+              "decision",
+              "reason",
+              "evidence_refs",
+              "preconditions",
+              "limitations",
+              "project_application",
+              "expected_textual_sign",
+              "editor_question",
+              "artifact_ref",
+              "method",
+              "observed_context"
+            ],
+            "properties": {
+              "path": {
+                "type": "string",
+                "maxLength": 4000,
+                "minLength": 1,
+                "pattern": "\\S"
+              },
+              "decision": {
+                "enum": [
+                  "apply",
+                  "not-applicable",
+                  "unknown"
+                ]
+              },
+              "reason": {
+                "type": "string",
+                "maxLength": 4000,
+                "minLength": 1,
+                "pattern": "\\S"
+              },
+              "evidence_refs": {
+                "type": "array",
+                "minItems": 1,
+                "uniqueItems": true,
+                "items": {
+                  "type": "string",
+                  "pattern": "\\S"
+                }
+              },
+              "preconditions": {
+                "type": "string",
+                "maxLength": 4000,
+                "minLength": 1,
+                "pattern": "\\S"
+              },
+              "limitations": {
+                "type": "string",
+                "maxLength": 4000,
+                "minLength": 1,
+                "pattern": "\\S"
+              },
+              "project_application": {
+                "type": "string",
+                "maxLength": 4000
+              },
+              "expected_textual_sign": {
+                "type": "string",
+                "maxLength": 4000
+              },
+              "editor_question": {
+                "type": "string",
+                "maxLength": 4000
+              },
+              "artifact_ref": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "path",
+                  "revision",
+                  "sha256"
+                ],
+                "properties": {
+                  "path": {
+                    "type": "string",
+                    "pattern": "\\S"
+                  },
+                  "revision": {
+                    "type": "string",
+                    "pattern": "^[0-9a-f]{64}$"
+                  },
+                  "sha256": {
+                    "type": "string",
+                    "pattern": "^[0-9a-f]{64}$"
+                  }
+                }
+              },
+              "method": {
+                "type": "string",
+                "pattern": "^manual-drive/[0-9a-f]{64}$"
+              },
+              "observed_context": {
+                "type": "object"
+              }
+            },
+            "if": {
+              "properties": {
+                "decision": {
+                  "const": "apply"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "project_application": {
+                  "type": "string",
+                  "maxLength": 4000,
+                  "minLength": 1,
+                  "pattern": "\\S"
+                },
+                "expected_textual_sign": {
+                  "type": "string",
+                  "maxLength": 4000,
+                  "minLength": 1,
+                  "pattern": "\\S"
+                },
+                "editor_question": {
+                  "type": "string",
+                  "maxLength": 4000,
+                  "minLength": 1,
+                  "pattern": "\\S"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

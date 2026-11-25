@@ -1,0 +1,180 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "scene_menu",
+    "selections",
+    "disabled_rule_ids",
+    "limit",
+    "max_chars",
+    "context_sha256"
+  ],
+  "properties": {
+    "scene_menu": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "selections": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "rule_id",
+          "variant_ids",
+          "why_this_scene",
+          "preconditions",
+          "failure_conditions",
+          "skip_when",
+          "preference_override"
+        ],
+        "properties": {
+          "rule_id": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "variant_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "\\S"
+            },
+            "uniqueItems": true
+          },
+          "why_this_scene": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "preconditions": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "status",
+                "reason"
+              ],
+              "properties": {
+                "status": {
+                  "enum": [
+                    "met",
+                    "not-met",
+                    "present",
+                    "absent",
+                    "unknown"
+                  ]
+                },
+                "reason": {
+                  "type": "string",
+                  "pattern": "\\S"
+                }
+              }
+            }
+          },
+          "failure_conditions": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "status",
+                "reason"
+              ],
+              "properties": {
+                "status": {
+                  "enum": [
+                    "met",
+                    "not-met",
+                    "present",
+                    "absent",
+                    "unknown"
+                  ]
+                },
+                "reason": {
+                  "type": "string",
+                  "pattern": "\\S"
+                }
+              }
+            }
+          },
+          "skip_when": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "status",
+              "reason"
+            ],
+            "properties": {
+              "status": {
+                "enum": [
+                  "met",
+                  "not-met",
+                  "present",
+                  "absent",
+                  "unknown"
+                ]
+              },
+              "reason": {
+                "type": "string",
+                "pattern": "\\S"
+              }
+            }
+          },
+          "preference_override": {
+            "anyOf": [
+              {
+                "type": "null"
+              },
+              {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "guidance",
+                  "reason",
+                  "approval_ref"
+                ],
+                "properties": {
+                  "guidance": {
+                    "type": "string",
+                    "pattern": "\\S"
+                  },
+                  "reason": {
+                    "type": "string",
+                    "pattern": "\\S"
+                  },
+                  "approval_ref": {
+                    "type": "string",
+                    "pattern": "\\S"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      }
+    },
+    "disabled_rule_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "\\S"
+      },
+      "uniqueItems": true
+    },
+    "limit": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 20
+    },
+    "max_chars": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 50000
+    },
+    "context_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    }
+  }
+}

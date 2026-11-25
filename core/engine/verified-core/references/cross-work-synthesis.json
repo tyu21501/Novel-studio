@@ -1,0 +1,530 @@
+{
+  "schema_version": "1.0",
+  "synthesis_type": "human_semantic_cross_work_craft",
+  "method": "Each candidate is a generalized mechanism supported by at least two independently identified works. Selectors are resolved against the active derivative research database during compilation; unresolved or ambiguous selectors fail validation.",
+  "candidates": [
+    {
+      "id": "setting-visible-consequence",
+      "module_id": "setting_world_operation",
+      "mechanism": "讓世界規則透過人物可做的選擇、資源成本、通行資格或制度分類產生可見後果，設定資訊只在人物必須判斷時進入。",
+      "candidate_role": "adopt",
+      "supports": [
+        {
+          "work_id": "corpus-c3ee61747ac6f4a9",
+          "dimension": "writing_methods",
+          "evidence_scope": "aggregate_profile",
+          "contains": "世界設定必須改變人物能做什麼"
+        },
+        {
+          "work_id": "work-8fc2d75f36c7",
+          "dimension": "writing_methods",
+          "chapter": 1,
+          "evidence_scope": "chapter_analysis",
+          "contains": "用多所學校的報價式對話擴張世界"
+        }
+      ],
+      "differences": [
+        "一部以神話世界的資源、通行與責任落地，另一部以教育、金融和身體成本落地。"
+      ],
+      "boundaries": [
+        "設定若不改變人物選擇或後果，只能視為背景資料，不能算已執行此機制。"
+      ]
+    },
+    {
+      "id": "plot-state-escalation",
+      "module_id": "plot_arc_architecture",
+      "mechanism": "把長線承諾拆成可驗證的短循環，每輪先提出具體問題，再讓資源、期限、能力或信任限制迫使選擇，結果隨即成為下一輪成本更高的條件。",
+      "candidate_role": "adopt",
+      "supports": [
+        {
+          "work_id": "corpus-c014991315a20a5f",
+          "dimension": "writing_methods",
+          "evidence_scope": "aggregate_profile",
+          "contains": "採用短循環推進"
+        },
+        {
+          "work_id": "work-8fc2d75f36c7",
+          "dimension": "writing_methods",
+          "evidence_scope": "aggregate_profile",
+          "contains": "將契約、考核、任務與資源限制串成連續推力"
+        }
+      ],
+      "differences": [
+        "一部偏向力量、交易與公開認證，另一部偏向制度負擔與生存壓力。"
+      ],
+      "boundaries": [
+        "短循環必須累積狀態，不能把每章寫成互不相干的重複考驗。"
+      ]
+    },
+    {
+      "id": "scene-evidence-escalation",
+      "module_id": "scene_design",
+      "mechanism": "場景先建立角色能理解的初始狀態，再用可檢查的新事實逐級迫使角色修正判斷；每次修正都要改變下一個行動，而不是只提高形容強度。",
+      "candidate_role": "adopt",
+      "supports": [
+        {
+          "work_id": "corpus-c62600d833559fa8",
+          "dimension": "scene_engine",
+          "chapter": 1,
+          "evidence_scope": "chapter_analysis",
+          "contains": "異常按可驗證程度逐級升高"
+        },
+        {
+          "work_id": "corpus-c3ee61747ac6f4a9",
+          "dimension": "scene_engine",
+          "chapter": 1,
+          "evidence_scope": "chapter_analysis",
+          "contains": "每一次確認都把陌生感推向更大的存在危機"
+        }
+      ],
+      "differences": [
+        "一部以物證和身體檢查推進，另一部以景觀、舊知識與時間斷層推進。"
+      ],
+      "boundaries": [
+        "場景不一定需要衝突，但必須形成知識、關係、資源、風險或承諾的可辨變化。"
+      ]
+    },
+    {
+      "id": "staging-attention-path",
+      "module_id": "staging_camera_language",
+      "mechanism": "以視線、距離、站位與物件建立連續注意路徑，景別變化必須帶來新線索、權力位置或情緒理解，不能只模仿電影術語。",
+      "candidate_role": "adopt",
+      "supports": [
+        {
+          "work_id": "corpus-c62600d833559fa8",
+          "dimension": "writing_methods",
+          "chapter": 1,
+          "evidence_scope": "chapter_analysis",
+          "contains": "沿視線依次布置筆記、燈、鋼筆與手槍"
+        },
+        {
+          "work_id": "corpus-c3ee61747ac6f4a9",
+          "dimension": "writing_methods",
+          "chapter": 1,
+          "evidence_scope": "chapter_analysis",
+          "contains": "從世界全景逐層縮到小墳與蒼白手掌"
+        }
+      ],
+      "differences": [
+        "一部用室內巡視組織物證，另一部用全景收束建立宏觀與個體反差。"
+      ],
+      "boundaries": [
+        "如果人物位置、視線來源或取物動線無法回溯，畫面感不能抵銷連續性錯誤。"
+      ]
+    },
+    {
+      "id": "character-orientation-under-pressure",
+      "module_id": "character_interiority",
+      "mechanism": "把人物的當下目標、可知資訊、情緒防衛與可承受代價分開，讓壓力改變其注意、說法與下一步，而不是由旁白直接替人物下心理結論。",
+      "candidate_role": "adopt",
+      "supports": [
+        {
+          "work_id": "work-8fc2d75f36c7",
+          "dimension": "character_goal_or_orientation",
+          "chapter": 1,
+          "evidence_scope": "chapter_analysis",
+          "contains": "本能地尋找上升可能和最低限度的生存辦法"
+        },
+        {
+          "work_id": "corpus-c014991315a20a5f",
+          "dimension": "character_goal_or_orientation",
+          "chapter": 1,
+          "evidence_scope": "chapter_analysis",
+          "contains": "想維持尊嚴並熬過公開測驗"
+        }
+      ],
+      "differences": [
+        "一部以生存與債務重排優先級，另一部以公開羞辱和關係選邊顯示內外差。"
+      ],
+      "boundaries": [
+        "同類事件不預設正常反應，反應必須由人物經驗、文化、身體與關係位置回溯。"
+      ]
+    },
+    {
+      "id": "viewpoint-functional-distance",
+      "module_id": "viewpoint_voice",
+      "mechanism": "先鎖定資訊可知來源，再依場景功能調整敘事距離；距離拉遠或切換焦點時必須提供原視角無法完成的必要功能，並留下清楚邊界。",
+      "candidate_role": "adopt",
+      "supports": [
+        {
+          "work_id": "corpus-c62600d833559fa8",
+          "dimension": "narrative_viewpoint_and_distance",
+          "chapter": 1,
+          "evidence_scope": "chapter_analysis",
+          "contains": "讀者只接收他當下能感知、聯想或由新記憶解碼的資訊"
+        },
+        {
+          "work_id": "corpus-c3ee61747ac6f4a9",
+          "dimension": "narrative_viewpoint_and_distance",
+          "chapter": 1,
+          "evidence_scope": "chapter_analysis",
+          "contains": "前段採較遠的全景敘述介紹陵園"
+        }
+      ],
+      "differences": [
+        "一部維持極近距離的調查感，另一部先以遠景承諾世界尺度再貼近人物。"
+      ],
+      "boundaries": [
+        "視角切換若只為提前解釋或替作者評論，不屬於功能性距離調整。"
+      ]
+    },
+    {
+      "id": "dialogue-changes-conditions",
+      "module_id": "dialogue_performance",
+      "mechanism": "每輪對話都應有話語行動，角色可質問、試探、錨定、拒絕或交換；回合結束時至少一項資訊、價格、權力、期限或關係條件已改變。",
+      "candidate_role": "adopt",
+      "supports": [
+        {
+          "work_id": "corpus-c014991315a20a5f",
+          "dimension": "dialogue_script",
+          "evidence_scope": "aggregate_profile",
+          "contains": "有效對白通常有當下任務"
+        },
+        {
+          "work_id": "work-8fc2d75f36c7",
+          "dimension": "dialogue_script",
+          "chapter": 1,
+          "evidence_scope": "chapter_analysis",
+          "contains": "權力始終掌握在出題者手中"
+        }
+      ],
+      "differences": [
+        "一部強調談判、估值與策略性口徑，另一部用短問答展示制度權力。"
+      ],
+      "boundaries": [
+        "角色的說法不自動等於客觀事實，後續必須由行動、物證或制度結果驗證。"
+      ]
+    },
+    {
+      "id": "emotion-humor-preserves-weight",
+      "module_id": "emotion_humor",
+      "mechanism": "情緒與幽默應由特定人物的認知、防衛或制度錯位產生；笑點可以降壓，但不能取消事件的身體、資源、關係或責任後果。",
+      "candidate_role": "adopt",
+      "supports": [
+        {
+          "work_id": "corpus-c62600d833559fa8",
+          "dimension": "strengths",
+          "chapter": 1,
+          "evidence_scope": "chapter_analysis",
+          "contains": "恐怖與口語幽默共存"
+        },
+        {
+          "work_id": "work-8fc2d75f36c7",
+          "dimension": "prose_style",
+          "chapter": 1,
+          "evidence_scope": "chapter_analysis",
+          "contains": "事件導向的黑色荒誕與社會諷刺"
+        }
+      ],
+      "differences": [
+        "一部用現代自嘲緩衝身體恐怖，另一部用制度冷語與人物熱反應製造荒誕。"
+      ],
+      "boundaries": [
+        "幽默政策必須依主動專案、人物與場景重量調整，不能把來源笑法當通用口吻。"
+      ]
+    },
+    {
+      "id": "diction-functional-contrast",
+      "module_id": "diction_register",
+      "mechanism": "把詞彙分配給旁白、人物與制度，使專業詞、時代詞或網路語言承擔身分、權力與世界差異；語域反差必須服務理解或人物聲音。",
+      "candidate_role": "adopt",
+      "supports": [
+        {
+          "work_id": "corpus-c62600d833559fa8",
+          "dimension": "diction",
+          "chapter": 1,
+          "evidence_scope": "chapter_analysis",
+          "contains": "現代生活詞"
+        },
+        {
+          "work_id": "work-8fc2d75f36c7",
+          "dimension": "diction",
+          "chapter": 1,
+          "evidence_scope": "chapter_analysis",
+          "contains": "混用升學、貸款、合約、藥物、器官與修煉名詞"
+        }
+      ],
+      "differences": [
+        "一部以現代心語對照蒸汽與神秘詞，一部把現代制度詞直接變成修仙世界的運作語言。"
+      ],
+      "boundaries": [
+        "來源專名、口頭禪與迷因只能作指紋，不得直接移植為主動專案聲音。"
+      ]
+    },
+    {
+      "id": "paragraph-function-variation",
+      "module_id": "paragraph_rhythm",
+      "mechanism": "句段長度依焦點、信息負荷、動作速度與情緒落點變化，短段負責落點或加速，中長段承擔推理、制度與後果，不把作品均值寫成固定格式。",
+      "candidate_role": "adopt",
+      "supports": [
+        {
+          "work_id": "corpus-c62600d833559fa8",
+          "dimension": "paragraph_line_rhythm",
+          "chapter": 1,
+          "evidence_scope": "chapter_analysis",
+          "contains": "醒后以中短段按視線掃描物件"
+        },
+        {
+          "work_id": "work-8fc2d75f36c7",
+          "dimension": "paragraph_line_rhythm",
+          "chapter": 1,
+          "evidence_scope": "chapter_analysis",
+          "contains": "短回合落點"
+        }
+      ],
+      "differences": [
+        "一部隨物證調查收放，另一部在對話、因果壓縮與制度說明之間變速。"
+      ],
+      "boundaries": [
+        "量測只提供診斷信號；段落是否有效仍由功能、聲音與閱讀媒介判定。"
+      ]
+    },
+    {
+      "id": "exposition-on-demand",
+      "module_id": "exposition_delivery",
+      "mechanism": "設定資訊附著於人物正在執行的檢查、交易、移動或選擇，先建立當下需要，再投放足以改變判斷的部分，避免在需求出現前交完整百科。",
+      "candidate_role": "adopt",
+      "supports": [
+        {
+          "work_id": "work-8fc2d75f36c7",
+          "dimension": "writing_methods",
+          "chapter": 1,
+          "evidence_scope": "chapter_analysis",
+          "contains": "用多所學校的報價式對話擴張世界"
+        },
+        {
+          "work_id": "corpus-c62600d833559fa8",
+          "dimension": "writing_methods",
+          "chapter": 1,
+          "evidence_scope": "chapter_analysis",
+          "contains": "在人物勉強冷靜后才投放記憶"
+        }
+      ],
+      "differences": [
+        "一部透過制度對話揭露規則，另一部透過感知、物證與記憶逐步解碼。"
+      ],
+      "boundaries": [
+        "信息投放後若不改變人物理解或下一步，只是延遲行動的說明。"
+      ]
+    },
+    {
+      "id": "opening-immediate-contract",
+      "module_id": "opening_contract",
+      "mechanism": "章首先用人物眼前可感的問題或熟悉座標建立閱讀契約，再逐步改寫常識；除非換線需要定位，不重述完整前情或預付尚無用途的世界觀。",
+      "candidate_role": "adopt",
+      "supports": [
+        {
+          "work_id": "corpus-c62600d833559fa8",
+          "dimension": "chapter_opening",
+          "chapter": 1,
+          "evidence_scope": "chapter_analysis",
+          "contains": "不交代人名、年代或世界"
+        },
+        {
+          "work_id": "work-8fc2d75f36c7",
+          "dimension": "chapter_opening",
+          "chapter": 1,
+          "evidence_scope": "chapter_analysis",
+          "contains": "熟悉場景被一項項改寫"
+        }
+      ],
+      "differences": [
+        "一部由身體危機切入，另一部由面試與家庭負擔切入。"
+      ],
+      "boundaries": [
+        "高概念景觀也可作章首，但必須在合理距離內轉成人物問題或核心承諾。"
+      ]
+    },
+    {
+      "id": "ending-payment-and-variable",
+      "module_id": "ending_payoff",
+      "mechanism": "章尾先支付本章的關鍵答案、勝負或關係變化，再留下可執行的新變量；下一章應能直接處理其後果，而不是只重複一個泛稱危機。",
+      "candidate_role": "adopt",
+      "supports": [
+        {
+          "work_id": "corpus-c62600d833559fa8",
+          "dimension": "chapter_ending",
+          "chapter": 1,
+          "evidence_scope": "chapter_analysis",
+          "contains": "穿越成功的答案和原主已死"
+        },
+        {
+          "work_id": "work-8fc2d75f36c7",
+          "dimension": "chapter_ending",
+          "chapter": 1,
+          "evidence_scope": "chapter_analysis",
+          "contains": "結尾同時保留明日生存問題、債務追索和異常能力三個方向"
+        }
+      ],
+      "differences": [
+        "一部把答案與更大死亡謎題放在同一畫面，另一部把債務、生存與未知進度並行。"
+      ],
+      "boundaries": [
+        "不同出版形式可選餘韻、完成或懸置，不必把每個章尾都寫成強制驚嚇。"
+      ]
+    },
+    {
+      "id": "seriality-consequence-handoff",
+      "module_id": "cross_chapter_seriality",
+      "mechanism": "固定章末已改變的人物、物件、資源、風險與知識狀態，下一章直接處理其中一項後果；有意跳轉時只補足理解新任務所需的定位。",
+      "candidate_role": "adopt",
+      "supports": [
+        {
+          "work_id": "corpus-c62600d833559fa8",
+          "dimension": "cross_chapter_transition",
+          "chapter": 1,
+          "evidence_scope": "chapter_analysis",
+          "contains": "下一章可不重述穿越過程"
+        },
+        {
+          "work_id": "work-8fc2d75f36c7",
+          "dimension": "cross_chapter_transition",
+          "chapter": 1,
+          "evidence_scope": "chapter_analysis",
+          "contains": "下一章的可執行問題具體化"
+        }
+      ],
+      "differences": [
+        "一部由傷口與現場驗證交棒，另一部由生活欠款和異常進度交棒。"
+      ],
+      "boundaries": [
+        "稀疏抽樣只能支持局部橋接，不能用總章數冒充連續長線證據。"
+      ]
+    },
+    {
+      "id": "continuity-state-ledger",
+      "module_id": "continuity_causality",
+      "mechanism": "將人物知識、物件歸屬、資源、傷勢、期限、關係與規則版本分開追蹤；每次變化都回指事件，角色口徑、傳聞與客觀事實不得互相覆蓋。",
+      "candidate_role": "adopt",
+      "supports": [
+        {
+          "work_id": "corpus-c62600d833559fa8",
+          "dimension": "outcome_or_state_change",
+          "chapter": 1,
+          "evidence_scope": "chapter_analysis",
+          "contains": "下一步必須先驗證生存狀態和死亡現場"
+        },
+        {
+          "work_id": "work-8fc2d75f36c7",
+          "dimension": "outcome_or_state_change",
+          "chapter": 1,
+          "evidence_scope": "chapter_analysis",
+          "contains": "形成現實危機與超自然進度兩條後續線"
+        }
+      ],
+      "differences": [
+        "一部以身分、記憶與物證為核心，另一部以債務、身體資源和進度時鐘為核心。"
+      ],
+      "boundaries": [
+        "只追蹤本作高風險狀態，避免把連續性帳變成無差別抄錄。"
+      ]
+    },
+    {
+      "id": "domain-concepts-become-costs",
+      "module_id": "domain_lens_integration",
+      "mechanism": "心理、經濟、制度或傳統知識必須轉成人物可見的選擇、成本、誤判與後果，並標明其是實證知識、文化模型、角色偏見或作品內規則。",
+      "candidate_role": "adopt",
+      "supports": [
+        {
+          "work_id": "work-8fc2d75f36c7",
+          "dimension": "strengths",
+          "chapter": 1,
+          "evidence_scope": "chapter_analysis",
+          "contains": "具體金額、時間與身體成本"
+        },
+        {
+          "work_id": "work-5c1e883a5543",
+          "dimension": "writing_methods",
+          "chapter": 1,
+          "evidence_scope": "chapter_analysis",
+          "contains": "文本沒有把任何單一行為寫成臨床診斷"
+        }
+      ],
+      "differences": [
+        "一部把經濟與制度寫進生活代價，另一部以群體歸因解讀衝突但保留非診斷邊界。"
+      ],
+      "boundaries": [
+        "刪除術語後仍應看得見人物選擇與制度作用，否則專題鏡頭已變成講義。"
+      ]
+    },
+    {
+      "id": "risk-event-agency-consequence",
+      "module_id": "consent_safety_consequence",
+      "mechanism": "高風險情節保留行動者、受影響者、欲望、權力、資訊、選擇能力、升級與停止點，再依作品目標處理後果或刻意無後果；風險標記只限定轉移方式，不降低其小說技法資格。",
+      "candidate_role": "boundary",
+      "supports": [
+        {
+          "work_id": "corpus-c3ee61747ac6f4a9",
+          "dimension": "transferable_mechanisms",
+          "evidence_scope": "aggregate_profile",
+          "contains": "高風險情節完整保存目標、權力、順序、同意、升級、停止點"
+        },
+        {
+          "work_id": "corpus-c014991315a20a5f",
+          "dimension": "transferable_mechanisms",
+          "evidence_scope": "aggregate_profile",
+          "contains": "越界與犯罪"
+        }
+      ],
+      "differences": [
+        "一部明確要求保存同意、停止點與後果，另一部強調越界情節可服務爽點、恐怖、黑色幽默、墮落或制度描寫。"
+      ],
+      "boundaries": [
+        "此候選只用於小說事件分類、視角與後果設計，不整理成現實傷害、犯罪或規避執法指南。",
+        "現有大部分事件召回仍來自關鍵字，沒有結構化事件欄位時不得宣稱完成精確事件統計。"
+      ]
+    },
+    {
+      "id": "editing-diagnose-smallest-unit",
+      "module_id": "editing_risk_control",
+      "mechanism": "先判斷缺陷位於詞句、人物表演、場景、連續性或篇章，再修改能修正原因的最小完整單位；保留有效機制，並以同層級回歸檢查確認沒有新增問題。",
+      "candidate_role": "adopt",
+      "supports": [
+        {
+          "work_id": "corpus-c3ee61747ac6f4a9",
+          "dimension": "transferable_mechanisms",
+          "evidence_scope": "aggregate_profile",
+          "contains": "編修時先診斷問題層級"
+        },
+        {
+          "work_id": "corpus-c014991315a20a5f",
+          "dimension": "weaknesses",
+          "evidence_scope": "aggregate_profile",
+          "contains": "信息增量下降與角色反應趨同"
+        }
+      ],
+      "differences": [
+        "一部直接提出編修流程，另一部提供同質反應應由信息增量與角色差異診斷的案例。"
+      ],
+      "boundaries": [
+        "情境訊號不能自動升格為全專案禁令，使用者明示的硬限制除外。"
+      ]
+    },
+    {
+      "id": "transfer-function-not-surface",
+      "module_id": "craft_transfer_adaptation",
+      "mechanism": "先把來源拆成功能、限制、驗證與後果，再依主動專案的受眾、視角、調性與既有聲音重新組合；來源措辭、專名、人物配置和場面排列只作不可複製指紋。",
+      "candidate_role": "adopt",
+      "supports": [
+        {
+          "work_id": "corpus-c3ee61747ac6f4a9",
+          "dimension": "transferable_mechanisms",
+          "evidence_scope": "aggregate_profile",
+          "contains": "跨作品使用前以主動專案的受眾、視角、調性"
+        },
+        {
+          "work_id": "corpus-c62600d833559fa8",
+          "dimension": "transferable_mechanisms",
+          "evidence_scope": "aggregate_profile",
+          "contains": "只轉移功能、限制、驗證與後果"
+        }
+      ],
+      "differences": [
+        "一部強調專案適配與多來源混合，另一部明確列出不可移植的表面元素與危險操作。"
+      ],
+      "boundaries": [
+        "單一作品即使證據很多，也不能單獨形成通用聲音或可辨識模仿。"
+      ]
+    }
+  ]
+}

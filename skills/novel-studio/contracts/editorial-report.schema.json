@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://novel-studio.local/contracts/editorial-report.schema.json",
+  "title": "Editorial Report",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "task_id", "mode", "candidate", "editor_context_id", "mutation_performed", "authorized_rewrite", "findings", "blockers", "summary"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "task_id": {"type": "string", "minLength": 1},
+    "mode": {
+      "enum": ["drafting", "developmental-review", "line-copy-edit", "finalization"],
+      "description": "drafting 用於主要模式為 drafting 的任務（書名簡介、投稿摘要與宣傳文案等文案任務），與 developmental-review 一樣只審不改（mutation_performed 必須為 false）；執行層只在 drafting 任務接受 drafting 模式。嚴重度與證據規則各模式相同。"
+    },
+    "candidate": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["path", "revision", "sha256"],
+      "properties": {
+        "path": {"type": "string", "minLength": 1},
+        "revision": {"type": "string", "minLength": 1},
+        "sha256": {"type": "string", "pattern": "^[0-9a-fA-F]{64}$"}
+      }
+    },
+    "editor_context_id": {"type": "string", "minLength": 1},
+    "mutation_performed": {"type": "boolean"},
+    "authorized_rewrite": {"type": "boolean"},
+    "findings": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["finding_id", "severity", "category", "symptom", "cause", "evidence_refs", "minimal_repair", "status", "rerun_scope"],
+        "properties": {
+          "finding_id": {"type": "string", "minLength": 1},
+          "severity": {"enum": ["blocker", "major", "moderate", "minor", "note"]},
+          "category": {"enum": ["structure", "character", "continuity", "causality", "pacing", "prose", "dialogue", "language", "delivery", "research"]},
+          "symptom": {"type": "string", "minLength": 1},
+          "cause": {"type": "string", "minLength": 1},
+          "evidence_refs": {"type": "array", "minItems": 1, "items": {"type": "string", "minLength": 1}},
+          "minimal_repair": {"type": "string", "minLength": 1},
+          "status": {"type": "string", "minLength": 1},
+          "rerun_scope": {"type": "array", "items": {"type": "string", "minLength": 1}}
+        }
+      }
+    },
+    "blockers": {"type": "array", "items": {"type": "string", "minLength": 1}},
+    "summary": {"type": "string", "minLength": 1}
+  }
+}

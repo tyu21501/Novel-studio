@@ -1,0 +1,48 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://novel-studio.local/contracts/spoiler-boundary.schema.json",
+  "title": "Novel Studio Spoiler Boundary",
+  "description": "書名簡介、投稿摘要與宣傳文案任務的劇透邊界：只記錄可揭露與不可揭露的內容及其來源，不含場景契約欄位。allowed 與 forbidden 至少一項非空；尚未由作者決定的揭露範圍只寫「作者保留」或「作者保留：說明」。",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "task_id", "revision", "reveal_policy", "source_refs"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "task_id": {"$ref": "#/$defs/text"},
+    "revision": {"$ref": "#/$defs/text"},
+    "reveal_policy": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["allowed", "forbidden"],
+      "properties": {
+        "allowed": {"$ref": "#/$defs/texts"},
+        "forbidden": {"$ref": "#/$defs/texts"}
+      },
+      "anyOf": [
+        {"properties": {"allowed": {"minItems": 1}}},
+        {"properties": {"forbidden": {"minItems": 1}}}
+      ]
+    },
+    "source_refs": {"$ref": "#/$defs/texts"},
+    "author_resolutions": {"$ref": "#/$defs/authorResolutions"}
+  },
+  "$defs": {
+    "text": {"type": "string", "minLength": 1, "pattern": "\\S"},
+    "texts": {"type": "array", "items": {"$ref": "#/$defs/text"}},
+    "authorResolution": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["field", "source_ref"],
+      "properties": {
+        "field": {"$ref": "#/$defs/text"},
+        "source_ref": {"$ref": "#/$defs/text"},
+        "note": {"$ref": "#/$defs/text"}
+      }
+    },
+    "authorResolutions": {
+      "type": "array",
+      "minItems": 0,
+      "items": {"$ref": "#/$defs/authorResolution"}
+    }
+  }
+}

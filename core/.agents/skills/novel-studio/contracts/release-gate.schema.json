@@ -1,0 +1,471 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://novel-studio.local/contracts/release-gate.schema.json",
+  "title": "Novel Studio 發布閘門",
+  "description": "由獨立 Reader QA 對指定 revision 出具可追溯的 pass、block 或 not-run 判定。",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "task_id",
+    "evaluator_role",
+    "evaluation_context",
+    "host_attestation",
+    "candidate",
+    "contract_revisions",
+    "overall_status",
+    "gates",
+    "blockers",
+    "evidence_limits",
+    "next_route"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "task_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "evaluator_role": {
+      "const": "reader-qa"
+    },
+    "evaluation_context": {
+      "$ref": "#/$defs/evaluationContext"
+    },
+    "host_attestation": {
+      "oneOf": [
+        {
+          "$ref": "#/$defs/hostAttestation"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "candidate": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "path",
+        "revision",
+        "sha256"
+      ],
+      "properties": {
+        "path": {
+          "$ref": "#/$defs/projectRelativePath"
+        },
+        "revision": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        }
+      }
+    },
+    "contract_revisions": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "project",
+        "task",
+        "canon_snapshot"
+      ],
+      "properties": {
+        "project": {
+          "$ref": "#/$defs/nullableRevision"
+        },
+        "task": {
+          "$ref": "#/$defs/revision"
+        },
+        "story": {
+          "$ref": "#/$defs/nullableRevision"
+        },
+        "canon_snapshot": {
+          "$ref": "#/$defs/revision"
+        },
+        "style": {
+          "$ref": "#/$defs/nullableRevision"
+        }
+      }
+    },
+    "overall_status": {
+      "enum": [
+        "pass",
+        "block",
+        "not-run"
+      ]
+    },
+    "gates": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/gate"
+      }
+    },
+    "blockers": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/blocker"
+      }
+    },
+    "evidence_limits": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "next_route": {
+      "oneOf": [
+        {
+          "$ref": "#/$defs/role"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "overall_status": {
+            "const": "pass"
+          }
+        },
+        "required": [
+          "overall_status"
+        ]
+      },
+      "then": {
+        "properties": {
+          "gates": {
+            "items": {
+              "allOf": [
+                {
+                  "$ref": "#/$defs/gate"
+                },
+                {
+                  "properties": {
+                    "status": {
+                      "enum": [
+                        "pass",
+                        "not-applicable"
+                      ]
+                    }
+                  }
+                }
+              ]
+            }
+          },
+          "blockers": {
+            "maxItems": 0
+          },
+          "evaluation_context": {
+            "properties": {
+              "independent": {
+                "const": true
+              },
+              "excluded_context_ids": {
+                "minItems": 1
+              }
+            }
+          },
+          "host_attestation": {
+            "$ref": "#/$defs/hostAttestation"
+          },
+          "next_route": {
+            "enum": [
+              "director",
+              "canon-steward"
+            ]
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "blockers": {
+            "minItems": 1
+          }
+        }
+      }
+    }
+  ],
+  "$defs": {
+    "projectRelativePath": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^(?![A-Za-z]:)(?![/\\\\])(?![Ff][Ii][Ll][Ee]:)(?!.*(?:^|[/\\\\])\\.\\.(?:[/\\\\]|$)).+$"
+    },
+    "evaluationContext": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "context_id",
+        "independent",
+        "excluded_context_ids"
+      ],
+      "properties": {
+        "context_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "independent": {
+          "type": "boolean"
+        },
+        "excluded_context_ids": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "hostAttestation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schema_version",
+        "issuer",
+        "receipt_id",
+        "method",
+        "execution_id",
+        "evaluator_context_id",
+        "producer_context_ids",
+        "candidate_sha256",
+        "observed_artifacts",
+        "trace_id",
+        "workspace_id",
+        "runtime_contract_version",
+        "signature_algorithm",
+        "signature"
+      ],
+      "properties": {
+        "schema_version": {
+          "const": 1
+        },
+        "issuer": {
+          "type": "string",
+          "minLength": 1
+        },
+        "receipt_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "method": {
+          "enum": [
+            "host-isolated-context",
+            "sandbox-workspace",
+            "external-review-run"
+          ]
+        },
+        "execution_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "evaluator_context_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "producer_context_ids": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "candidate_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "observed_artifacts": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "trace_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "workspace_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "runtime_contract_version": {
+          "type": "string",
+          "minLength": 1
+        },
+        "signature_algorithm": {
+          "enum": [
+            "HMAC-SHA256",
+            "SSHSIG-ED25519"
+          ]
+        },
+        "issued_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "isolation_policy": {
+          "const": "fresh-context-candidate-only-v1"
+        },
+        "signature": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "signature_algorithm": {
+                "const": "SSHSIG-ED25519"
+              }
+            },
+            "required": [
+              "signature_algorithm"
+            ]
+          },
+          "then": {
+            "required": [
+              "issued_at",
+              "isolation_policy"
+            ]
+          }
+        }
+      ]
+    },
+    "role": {
+      "enum": [
+        "canon-steward",
+        "corpus-curator",
+        "craft-synthesizer",
+        "director",
+        "editor",
+        "evidence-reviewer",
+        "novel-analyst",
+        "reader-qa",
+        "research-analyst",
+        "scene-writer",
+        "story-architect"
+      ]
+    },
+    "revision": {
+      "type": "string",
+      "minLength": 1
+    },
+    "nullableRevision": {
+      "oneOf": [
+        {
+          "$ref": "#/$defs/revision"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "gate": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "gate_id",
+        "category",
+        "status",
+        "finding",
+        "evidence_refs",
+        "repair_owner"
+      ],
+      "properties": {
+        "gate_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "category": {
+          "enum": [
+            "authority",
+            "canon",
+            "continuity",
+            "story-contract",
+            "character",
+            "prose",
+            "research",
+            "task-contract",
+            "delivery"
+          ]
+        },
+        "status": {
+          "enum": [
+            "pass",
+            "fail",
+            "not-applicable",
+            "not-run"
+          ]
+        },
+        "finding": {
+          "type": "string",
+          "minLength": 1
+        },
+        "evidence_refs": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "repair_owner": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/role"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      }
+    },
+    "blocker": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "gate_id",
+        "summary",
+        "repair_owner",
+        "rerun_scope"
+      ],
+      "properties": {
+        "gate_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "summary": {
+          "type": "string",
+          "minLength": 1
+        },
+        "repair_owner": {
+          "$ref": "#/$defs/role"
+        },
+        "rerun_scope": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    }
+  }
+}

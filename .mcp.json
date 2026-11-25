@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "novel-studio": {
+      "args": [
+        "-B",
+        "./core/runtime/mcp/server.py"
+      ],
+      "command": "python3",
+      "cwd": "."
+    }
+  }
+}

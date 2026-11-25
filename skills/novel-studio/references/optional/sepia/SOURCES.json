@@ -1,0 +1,159 @@
+{
+  "research_date": "2026-10-21",
+  "repository": "Nanako0129/sepia",
+  "commit": "fb06be76abeae7dd606960a32f2b10c1d1798e0d",
+  "version": "0.12.4",
+  "method": "Fixed-version research incorporated as optional authored diagnostic guidance; no Sepia executable installed or run. Evidence and efficacy limits remain as stated in DIAGNOSTICS.md.",
+  "sources": [
+    {
+      "id": "S01",
+      "title": "版本與完整核心規程",
+      "url": "https://github.com/Nanako0129/sepia/blob/fb06be76abeae7dd606960a32f2b10c1d1798e0d/skills/sepia/SKILL.md"
+    },
+    {
+      "id": "S02",
+      "title": "敘事架構檢查",
+      "url": "https://github.com/Nanako0129/sepia/blob/fb06be76abeae7dd606960a32f2b10c1d1798e0d/skills/sepia/references/narrative-pass.md"
+    },
+    {
+      "id": "S03",
+      "title": "篇章與隱含問題檢查",
+      "url": "https://github.com/Nanako0129/sepia/blob/fb06be76abeae7dd606960a32f2b10c1d1798e0d/skills/sepia/references/discourse-pass.md"
+    },
+    {
+      "id": "S04",
+      "title": "30 項敘事診斷表",
+      "url": "https://github.com/Nanako0129/sepia/blob/fb06be76abeae7dd606960a32f2b10c1d1798e0d/skills/sepia/references/rubric.md"
+    },
+    {
+      "id": "S05",
+      "title": "句段表層與編修回歸檢查",
+      "url": "https://github.com/Nanako0129/sepia/blob/fb06be76abeae7dd606960a32f2b10c1d1798e0d/skills/sepia/references/style-pass.md"
+    },
+    {
+      "id": "S06",
+      "title": "中文校準與證據邊界",
+      "url": "https://github.com/Nanako0129/sepia/blob/fb06be76abeae7dd606960a32f2b10c1d1798e0d/skills/sepia/references/languages/zh.md"
+    },
+    {
+      "id": "S07",
+      "title": "聲音組合與例外契約",
+      "url": "https://github.com/Nanako0129/sepia/blob/fb06be76abeae7dd606960a32f2b10c1d1798e0d/skills/sepia/references/voice-skills.md"
+    },
+    {
+      "id": "S08",
+      "title": "聲音適配與自動觸發",
+      "url": "https://github.com/Nanako0129/sepia/blob/fb06be76abeae7dd606960a32f2b10c1d1798e0d/skills/sepia/references/voices/registry.md"
+    },
+    {
+      "id": "S09",
+      "title": "作者聲音範本",
+      "url": "https://github.com/Nanako0129/sepia/blob/fb06be76abeae7dd606960a32f2b10c1d1798e0d/skills/sepia/references/voices/PERSONA-TEMPLATE.md"
+    },
+    {
+      "id": "S10",
+      "title": "模型差異表",
+      "url": "https://github.com/Nanako0129/sepia/blob/fb06be76abeae7dd606960a32f2b10c1d1798e0d/skills/sepia/references/model-fingerprints.md"
+    },
+    {
+      "id": "S11",
+      "title": "敘事研究摘要及待更正條目",
+      "url": "https://github.com/Nanako0129/sepia/blob/fb06be76abeae7dd606960a32f2b10c1d1798e0d/research/citations-narrative.md"
+    },
+    {
+      "id": "S12",
+      "title": "診斷專用入口",
+      "url": "https://github.com/Nanako0129/sepia/blob/fb06be76abeae7dd606960a32f2b10c1d1798e0d/skills/sepia-review/SKILL.md"
+    },
+    {
+      "id": "S13",
+      "title": "最小編修專用入口",
+      "url": "https://github.com/Nanako0129/sepia/blob/fb06be76abeae7dd606960a32f2b10c1d1798e0d/skills/sepia-refactor/SKILL.md"
+    },
+    {
+      "id": "S14",
+      "title": "行為評測配置",
+      "url": "https://github.com/Nanako0129/sepia/blob/fb06be76abeae7dd606960a32f2b10c1d1798e0d/.github/workflows/behavioral-eval.yml"
+    },
+    {
+      "id": "S15",
+      "title": "單一評測案例與檢查器",
+      "url": "https://github.com/Nanako0129/sepia/tree/fb06be76abeae7dd606960a32f2b10c1d1798e0d/evals/deaify-release-note"
+    },
+    {
+      "id": "S16",
+      "title": "行為評測執行紀錄",
+      "url": "https://github.com/Nanako0129/sepia/actions/runs/38670352899/job/116211785493"
+    },
+    {
+      "id": "S17",
+      "title": "單元測試執行紀錄",
+      "url": "https://github.com/Nanako0129/sepia/actions/runs/38670352831/job/116211785006"
+    },
+    {
+      "id": "S18",
+      "title": "完整版本檔案樹",
+      "url": "https://github.com/Nanako0129/sepia/tree/fb06be76abeae7dd606960a32f2b10c1d1798e0d"
+    },
+    {
+      "id": "S19",
+      "title": "MIT 授權",
+      "url": "https://github.com/Nanako0129/sepia/blob/fb06be76abeae7dd606960a32f2b10c1d1798e0d/LICENSE"
+    },
+    {
+      "id": "S20",
+      "title": "StoryScope 原論文版本 6",
+      "url": "https://arxiv.org/abs/2604.03136v6"
+    },
+    {
+      "id": "S21",
+      "title": "Echoes in AI 原論文版本 2",
+      "url": "https://arxiv.org/html/2501.00273v2"
+    },
+    {
+      "id": "S22",
+      "title": "固定提交",
+      "url": "https://github.com/Nanako0129/sepia/commit/fb06be76abeae7dd606960a32f2b10c1d1798e0d"
+    }
+  ],
+  "schema": "novel-studio-optional-sepia-sources/1",
+  "license": {
+    "spdx": "MIT",
+    "copyright": "Copyright (c) 2026 Nanako Tsai",
+    "source_id": "S19",
+    "implementation": "Authored selective synthesis only; no upstream code or full skill document copied."
+  },
+  "diagnostic_sources": {
+    "D1": [
+      "S01",
+      "S04",
+      "S12",
+      "S13"
+    ],
+    "D2": [
+      "S03"
+    ],
+    "D3": [
+      "S02"
+    ],
+    "D4": [
+      "S05"
+    ],
+    "D5": [
+      "S06",
+      "S07",
+      "S08",
+      "S09"
+    ]
+  },
+  "provenance": {
+    "research_report_title": "Sepia 小說寫作方法研究與取用建議",
+    "research_report_sha256": "ab9c244a2cf7d809df8bec48ce4eb570c29bee098b9ea75357fafed4aa0d0abf",
+    "basis": "Previously completed fixed-version read-only source review; portable public source URLs are below. The report is not a required local dependency."
+  },
+  "supersession_scope": [
+    "Correct only the named Echoes metric and arithmetic interpretation.",
+    "Reject mandatory distribution quotas and automatic author-style selection.",
+    "Do not overwrite the historical Sepia integration manifest, existing runtime policy, or earlier test receipts."
+  ]
+}

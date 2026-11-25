@@ -1,0 +1,44 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://novel-studio.local/contracts/task-state.schema.json",
+  "title": "Studio Task State",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "studio_core_version", "task_id", "primary_mode", "task_revision", "state_revision", "status", "expected_role", "handoff_tip", "handoffs", "artifacts", "blockers", "pause_reason", "paused_from_status", "completion"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "studio_core_version": {"type": "string", "minLength": 1},
+    "task_id": {"type": "string", "minLength": 1},
+    "primary_mode": {"enum": ["setting-room", "drafting", "developmental-review", "line-copy-edit", "finalization"]},
+    "task_revision": {"type": "string", "minLength": 1},
+    "state_revision": {"type": "integer", "minimum": 0},
+    "status": {"enum": ["ACTIVE", "BLOCKED", "PAUSED", "READY_TO_COMPLETE", "COMPLETED"]},
+    "expected_role": {"type": ["string", "null"]},
+    "handoff_tip": {"type": ["string", "null"]},
+    "handoffs": {"type": "array"},
+    "artifacts": {"type": "object"},
+    "exchange_receipts": {
+      "type": "object", "maxProperties": 1024,
+      "additionalProperties": {"$ref": "file-exchange.schema.json#/$defs/receipt"}
+    },
+    "blockers": {"type": "array"},
+    "pause_reason": {"type": ["string", "null"]},
+    "paused_from_status": {"enum": ["ACTIVE", "BLOCKED", "READY_TO_COMPLETE", null]},
+    "completion": {
+      "oneOf": [
+        {"type": "null"},
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["task_revision", "release_gate", "editorial_report", "recovery_required"],
+          "properties": {
+            "task_revision": {"type": "string", "minLength": 1},
+            "release_gate": {"type": ["object", "null"]},
+            "editorial_report": {"type": ["object", "null"]},
+            "recovery_required": {"type": "boolean"}
+          }
+        }
+      ]
+    }
+  }
+}

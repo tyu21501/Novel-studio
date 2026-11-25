@@ -1,0 +1,1297 @@
+{
+  "active_revision": "c261397b2309aeb3231fab3c2a42b0e6129339d8",
+  "archive": {
+    "compression": "gzip",
+    "decoded_bytes": 6876201,
+    "decoded_sha256": "b9acbb5c24834618dde5c8d85947e22ee4331cbb1a0bb5a537097e773562a326",
+    "encoding": "base64",
+    "format": "git_archive_tar",
+    "parts": [
+      {
+        "bytes": 100000,
+        "path": "snapshot.part-0001.b64",
+        "sha256": "b9acbb5c24834618dde5c8d85947e22ee4331cbb1a0bb5a537097e773562a326"
+      },
+      {
+        "bytes": 100000,
+        "path": "snapshot.part-0002.b64",
+        "sha256": "b9acbb5c24834618dde5c8d85947e22ee4331cbb1a0bb5a537097e773562a326"
+      },
+      {
+        "bytes": 100000,
+        "path": "snapshot.part-0003.b64",
+        "sha256": "b9acbb5c24834618dde5c8d85947e22ee4331cbb1a0bb5a537097e773562a326"
+      },
+      {
+        "bytes": 100000,
+        "path": "snapshot.part-0004.b64",
+        "sha256": "b9acbb5c24834618dde5c8d85947e22ee4331cbb1a0bb5a537097e773562a326"
+      },
+      {
+        "bytes": 100000,
+        "path": "snapshot.part-0005.b64",
+        "sha256": "b9acbb5c24834618dde5c8d85947e22ee4331cbb1a0bb5a537097e773562a326"
+      },
+      {
+        "bytes": 100000,
+        "path": "snapshot.part-0006.b64",
+        "sha256": "b9acbb5c24834618dde5c8d85947e22ee4331cbb1a0bb5a537097e773562a326"
+      },
+      {
+        "bytes": 100000,
+        "path": "snapshot.part-0007.b64",
+        "sha256": "b9acbb5c24834618dde5c8d85947e22ee4331cbb1a0bb5a537097e773562a326"
+      },
+      {
+        "bytes": 100000,
+        "path": "snapshot.part-0008.b64",
+        "sha256": "b9acbb5c24834618dde5c8d85947e22ee4331cbb1a0bb5a537097e773562a326"
+      },
+      {
+        "bytes": 100000,
+        "path": "snapshot.part-0009.b64",
+        "sha256": "b9acbb5c24834618dde5c8d85947e22ee4331cbb1a0bb5a537097e773562a326"
+      },
+      {
+        "bytes": 100000,
+        "path": "snapshot.part-0010.b64",
+        "sha256": "b9acbb5c24834618dde5c8d85947e22ee4331cbb1a0bb5a537097e773562a326"
+      },
+      {
+        "bytes": 100000,
+        "path": "snapshot.part-0011.b64",
+        "sha256": "b9acbb5c24834618dde5c8d85947e22ee4331cbb1a0bb5a537097e773562a326"
+      },
+      {
+        "bytes": 100000,
+        "path": "snapshot.part-0012.b64",
+        "sha256": "b9acbb5c24834618dde5c8d85947e22ee4331cbb1a0bb5a537097e773562a326"
+      },
+      {
+        "bytes": 100000,
+        "path": "snapshot.part-0013.b64",
+        "sha256": "b9acbb5c24834618dde5c8d85947e22ee4331cbb1a0bb5a537097e773562a326"
+      },
+      {
+        "bytes": 100000,
+        "path": "snapshot.part-0014.b64",
+        "sha256": "b9acbb5c24834618dde5c8d85947e22ee4331cbb1a0bb5a537097e773562a326"
+      },
+      {
+        "bytes": 100000,
+        "path": "snapshot.part-0015.b64",
+        "sha256": "b9acbb5c24834618dde5c8d85947e22ee4331cbb1a0bb5a537097e773562a326"
+      },
+      {
+        "bytes": 100000,
+        "path": "snapshot.part-0016.b64",
+        "sha256": "b9acbb5c24834618dde5c8d85947e22ee4331cbb1a0bb5a537097e773562a326"
+      },
+      {
+        "bytes": 100000,
+        "path": "snapshot.part-0017.b64",
+        "sha256": "b9acbb5c24834618dde5c8d85947e22ee4331cbb1a0bb5a537097e773562a326"
+      },
+      {
+        "bytes": 100000,
+        "path": "snapshot.part-0018.b64",
+        "sha256": "b9acbb5c24834618dde5c8d85947e22ee4331cbb1a0bb5a537097e773562a326"
+      },
+      {
+        "bytes": 100000,
+        "path": "snapshot.part-0019.b64",
+        "sha256": "b9acbb5c24834618dde5c8d85947e22ee4331cbb1a0bb5a537097e773562a326"
+      },
+      {
+        "bytes": 100000,
+        "path": "snapshot.part-0020.b64",
+        "sha256": "b9acbb5c24834618dde5c8d85947e22ee4331cbb1a0bb5a537097e773562a326"
+      },
+      {
+        "bytes": 100000,
+        "path": "snapshot.part-0021.b64",
+        "sha256": "b9acbb5c24834618dde5c8d85947e22ee4331cbb1a0bb5a537097e773562a326"
+      },
+      {
+        "bytes": 100000,
+        "path": "snapshot.part-0022.b64",
+        "sha256": "b9acbb5c24834618dde5c8d85947e22ee4331cbb1a0bb5a537097e773562a326"
+      },
+      {
+        "bytes": 100000,
+        "path": "snapshot.part-0023.b64",
+        "sha256": "b9acbb5c24834618dde5c8d85947e22ee4331cbb1a0bb5a537097e773562a326"
+      },
+      {
+        "bytes": 100000,
+        "path": "snapshot.part-0024.b64",
+        "sha256": "b9acbb5c24834618dde5c8d85947e22ee4331cbb1a0bb5a537097e773562a326"
+      },
+      {
+        "bytes": 100000,
+        "path": "snapshot.part-0025.b64",
+        "sha256": "b9acbb5c24834618dde5c8d85947e22ee4331cbb1a0bb5a537097e773562a326"
+      },
+      {
+        "bytes": 100000,
+        "path": "snapshot.part-0026.b64",
+        "sha256": "b9acbb5c24834618dde5c8d85947e22ee4331cbb1a0bb5a537097e773562a326"
+      },
+      {
+        "bytes": 100000,
+        "path": "snapshot.part-0027.b64",
+        "sha256": "b9acbb5c24834618dde5c8d85947e22ee4331cbb1a0bb5a537097e773562a326"
+      },
+      {
+        "bytes": 100000,
+        "path": "snapshot.part-0028.b64",
+        "sha256": "b9acbb5c24834618dde5c8d85947e22ee4331cbb1a0bb5a537097e773562a326"
+      },
+      {
+        "bytes": 100000,
+        "path": "snapshot.part-0029.b64",
+        "sha256": "b9acbb5c24834618dde5c8d85947e22ee4331cbb1a0bb5a537097e773562a326"
+      },
+      {
+        "bytes": 100000,
+        "path": "snapshot.part-0030.b64",
+        "sha256": "b9acbb5c24834618dde5c8d85947e22ee4331cbb1a0bb5a537097e773562a326"
+      },
+      {
+        "bytes": 100000,
+        "path": "snapshot.part-0031.b64",
+        "sha256": "b9acbb5c24834618dde5c8d85947e22ee4331cbb1a0bb5a537097e773562a326"
+      },
+      {
+        "bytes": 100000,
+        "path": "snapshot.part-0032.b64",
+        "sha256": "b9acbb5c24834618dde5c8d85947e22ee4331cbb1a0bb5a537097e773562a326"
+      },
+      {
+        "bytes": 100000,
+        "path": "snapshot.part-0033.b64",
+        "sha256": "b9acbb5c24834618dde5c8d85947e22ee4331cbb1a0bb5a537097e773562a326"
+      },
+      {
+        "bytes": 100000,
+        "path": "snapshot.part-0034.b64",
+        "sha256": "b9acbb5c24834618dde5c8d85947e22ee4331cbb1a0bb5a537097e773562a326"
+      },
+      {
+        "bytes": 100000,
+        "path": "snapshot.part-0035.b64",
+        "sha256": "b9acbb5c24834618dde5c8d85947e22ee4331cbb1a0bb5a537097e773562a326"
+      },
+      {
+        "bytes": 100000,
+        "path": "snapshot.part-0036.b64",
+        "sha256": "b9acbb5c24834618dde5c8d85947e22ee4331cbb1a0bb5a537097e773562a326"
+      },
+      {
+        "bytes": 100000,
+        "path": "snapshot.part-0037.b64",
+        "sha256": "b9acbb5c24834618dde5c8d85947e22ee4331cbb1a0bb5a537097e773562a326"
+      },
+      {
+        "bytes": 100000,
+        "path": "snapshot.part-0038.b64",
+        "sha256": "b9acbb5c24834618dde5c8d85947e22ee4331cbb1a0bb5a537097e773562a326"
+      },
+      {
+        "bytes": 100000,
+        "path": "snapshot.part-0039.b64",
+        "sha256": "b9acbb5c24834618dde5c8d85947e22ee4331cbb1a0bb5a537097e773562a326"
+      },
+      {
+        "bytes": 100000,
+        "path": "snapshot.part-0040.b64",
+        "sha256": "b9acbb5c24834618dde5c8d85947e22ee4331cbb1a0bb5a537097e773562a326"
+      },
+      {
+        "bytes": 100000,
+        "path": "snapshot.part-0041.b64",
+        "sha256": "b9acbb5c24834618dde5c8d85947e22ee4331cbb1a0bb5a537097e773562a326"
+      },
+      {
+        "bytes": 100000,
+        "path": "snapshot.part-0042.b64",
+        "sha256": "b9acbb5c24834618dde5c8d85947e22ee4331cbb1a0bb5a537097e773562a326"
+      },
+      {
+        "bytes": 100000,
+        "path": "snapshot.part-0043.b64",
+        "sha256": "b9acbb5c24834618dde5c8d85947e22ee4331cbb1a0bb5a537097e773562a326"
+      },
+      {
+        "bytes": 100000,
+        "path": "snapshot.part-0044.b64",
+        "sha256": "b9acbb5c24834618dde5c8d85947e22ee4331cbb1a0bb5a537097e773562a326"
+      },
+      {
+        "bytes": 100000,
+        "path": "snapshot.part-0045.b64",
+        "sha256": "b9acbb5c24834618dde5c8d85947e22ee4331cbb1a0bb5a537097e773562a326"
+      },
+      {
+        "bytes": 100000,
+        "path": "snapshot.part-0046.b64",
+        "sha256": "b9acbb5c24834618dde5c8d85947e22ee4331cbb1a0bb5a537097e773562a326"
+      },
+      {
+        "bytes": 100000,
+        "path": "snapshot.part-0047.b64",
+        "sha256": "b9acbb5c24834618dde5c8d85947e22ee4331cbb1a0bb5a537097e773562a326"
+      },
+      {
+        "bytes": 100000,
+        "path": "snapshot.part-0048.b64",
+        "sha256": "b9acbb5c24834618dde5c8d85947e22ee4331cbb1a0bb5a537097e773562a326"
+      },
+      {
+        "bytes": 100000,
+        "path": "snapshot.part-0049.b64",
+        "sha256": "b9acbb5c24834618dde5c8d85947e22ee4331cbb1a0bb5a537097e773562a326"
+      },
+      {
+        "bytes": 100000,
+        "path": "snapshot.part-0050.b64",
+        "sha256": "b9acbb5c24834618dde5c8d85947e22ee4331cbb1a0bb5a537097e773562a326"
+      },
+      {
+        "bytes": 100000,
+        "path": "snapshot.part-0051.b64",
+        "sha256": "b9acbb5c24834618dde5c8d85947e22ee4331cbb1a0bb5a537097e773562a326"
+      },
+      {
+        "bytes": 100000,
+        "path": "snapshot.part-0052.b64",
+        "sha256": "b9acbb5c24834618dde5c8d85947e22ee4331cbb1a0bb5a537097e773562a326"
+      },
+      {
+        "bytes": 100000,
+        "path": "snapshot.part-0053.b64",
+        "sha256": "b9acbb5c24834618dde5c8d85947e22ee4331cbb1a0bb5a537097e773562a326"
+      },
+      {
+        "bytes": 100000,
+        "path": "snapshot.part-0054.b64",
+        "sha256": "b9acbb5c24834618dde5c8d85947e22ee4331cbb1a0bb5a537097e773562a326"
+      },
+      {
+        "bytes": 100000,
+        "path": "snapshot.part-0055.b64",
+        "sha256": "b9acbb5c24834618dde5c8d85947e22ee4331cbb1a0bb5a537097e773562a326"
+      },
+      {
+        "bytes": 100000,
+        "path": "snapshot.part-0056.b64",
+        "sha256": "b9acbb5c24834618dde5c8d85947e22ee4331cbb1a0bb5a537097e773562a326"
+      },
+      {
+        "bytes": 100000,
+        "path": "snapshot.part-0057.b64",
+        "sha256": "b9acbb5c24834618dde5c8d85947e22ee4331cbb1a0bb5a537097e773562a326"
+      },
+      {
+        "bytes": 100000,
+        "path": "snapshot.part-0058.b64",
+        "sha256": "b9acbb5c24834618dde5c8d85947e22ee4331cbb1a0bb5a537097e773562a326"
+      },
+      {
+        "bytes": 100000,
+        "path": "snapshot.part-0059.b64",
+        "sha256": "b9acbb5c24834618dde5c8d85947e22ee4331cbb1a0bb5a537097e773562a326"
+      },
+      {
+        "bytes": 100000,
+        "path": "snapshot.part-0060.b64",
+        "sha256": "b9acbb5c24834618dde5c8d85947e22ee4331cbb1a0bb5a537097e773562a326"
+      },
+      {
+        "bytes": 100000,
+        "path": "snapshot.part-0061.b64",
+        "sha256": "b9acbb5c24834618dde5c8d85947e22ee4331cbb1a0bb5a537097e773562a326"
+      },
+      {
+        "bytes": 100000,
+        "path": "snapshot.part-0062.b64",
+        "sha256": "b9acbb5c24834618dde5c8d85947e22ee4331cbb1a0bb5a537097e773562a326"
+      },
+      {
+        "bytes": 100000,
+        "path": "snapshot.part-0063.b64",
+        "sha256": "b9acbb5c24834618dde5c8d85947e22ee4331cbb1a0bb5a537097e773562a326"
+      },
+      {
+        "bytes": 100000,
+        "path": "snapshot.part-0064.b64",
+        "sha256": "b9acbb5c24834618dde5c8d85947e22ee4331cbb1a0bb5a537097e773562a326"
+      },
+      {
+        "bytes": 100000,
+        "path": "snapshot.part-0065.b64",
+        "sha256": "b9acbb5c24834618dde5c8d85947e22ee4331cbb1a0bb5a537097e773562a326"
+      },
+      {
+        "bytes": 100000,
+        "path": "snapshot.part-0066.b64",
+        "sha256": "b9acbb5c24834618dde5c8d85947e22ee4331cbb1a0bb5a537097e773562a326"
+      },
+      {
+        "bytes": 100000,
+        "path": "snapshot.part-0067.b64",
+        "sha256": "b9acbb5c24834618dde5c8d85947e22ee4331cbb1a0bb5a537097e773562a326"
+      },
+      {
+        "bytes": 100000,
+        "path": "snapshot.part-0068.b64",
+        "sha256": "b9acbb5c24834618dde5c8d85947e22ee4331cbb1a0bb5a537097e773562a326"
+      },
+      {
+        "bytes": 100000,
+        "path": "snapshot.part-0069.b64",
+        "sha256": "b9acbb5c24834618dde5c8d85947e22ee4331cbb1a0bb5a537097e773562a326"
+      },
+      {
+        "bytes": 100000,
+        "path": "snapshot.part-0070.b64",
+        "sha256": "b9acbb5c24834618dde5c8d85947e22ee4331cbb1a0bb5a537097e773562a326"
+      },
+      {
+        "bytes": 100000,
+        "path": "snapshot.part-0071.b64",
+        "sha256": "b9acbb5c24834618dde5c8d85947e22ee4331cbb1a0bb5a537097e773562a326"
+      },
+      {
+        "bytes": 100000,
+        "path": "snapshot.part-0072.b64",
+        "sha256": "b9acbb5c24834618dde5c8d85947e22ee4331cbb1a0bb5a537097e773562a326"
+      },
+      {
+        "bytes": 100000,
+        "path": "snapshot.part-0073.b64",
+        "sha256": "b9acbb5c24834618dde5c8d85947e22ee4331cbb1a0bb5a537097e773562a326"
+      },
+      {
+        "bytes": 100000,
+        "path": "snapshot.part-0074.b64",
+        "sha256": "b9acbb5c24834618dde5c8d85947e22ee4331cbb1a0bb5a537097e773562a326"
+      },
+      {
+        "bytes": 100000,
+        "path": "snapshot.part-0075.b64",
+        "sha256": "b9acbb5c24834618dde5c8d85947e22ee4331cbb1a0bb5a537097e773562a326"
+      },
+      {
+        "bytes": 100000,
+        "path": "snapshot.part-0076.b64",
+        "sha256": "b9acbb5c24834618dde5c8d85947e22ee4331cbb1a0bb5a537097e773562a326"
+      },
+      {
+        "bytes": 100000,
+        "path": "snapshot.part-0077.b64",
+        "sha256": "b9acbb5c24834618dde5c8d85947e22ee4331cbb1a0bb5a537097e773562a326"
+      },
+      {
+        "bytes": 100000,
+        "path": "snapshot.part-0078.b64",
+        "sha256": "b9acbb5c24834618dde5c8d85947e22ee4331cbb1a0bb5a537097e773562a326"
+      },
+      {
+        "bytes": 100000,
+        "path": "snapshot.part-0079.b64",
+        "sha256": "b9acbb5c24834618dde5c8d85947e22ee4331cbb1a0bb5a537097e773562a326"
+      },
+      {
+        "bytes": 100000,
+        "path": "snapshot.part-0080.b64",
+        "sha256": "b9acbb5c24834618dde5c8d85947e22ee4331cbb1a0bb5a537097e773562a326"
+      },
+      {
+        "bytes": 100000,
+        "path": "snapshot.part-0081.b64",
+        "sha256": "b9acbb5c24834618dde5c8d85947e22ee4331cbb1a0bb5a537097e773562a326"
+      },
+      {
+        "bytes": 100000,
+        "path": "snapshot.part-0082.b64",
+        "sha256": "b9acbb5c24834618dde5c8d85947e22ee4331cbb1a0bb5a537097e773562a326"
+      },
+      {
+        "bytes": 100000,
+        "path": "snapshot.part-0083.b64",
+        "sha256": "b9acbb5c24834618dde5c8d85947e22ee4331cbb1a0bb5a537097e773562a326"
+      },
+      {
+        "bytes": 100000,
+        "path": "snapshot.part-0084.b64",
+        "sha256": "b9acbb5c24834618dde5c8d85947e22ee4331cbb1a0bb5a537097e773562a326"
+      },
+      {
+        "bytes": 100000,
+        "path": "snapshot.part-0085.b64",
+        "sha256": "b9acbb5c24834618dde5c8d85947e22ee4331cbb1a0bb5a537097e773562a326"
+      },
+      {
+        "bytes": 100000,
+        "path": "snapshot.part-0086.b64",
+        "sha256": "b9acbb5c24834618dde5c8d85947e22ee4331cbb1a0bb5a537097e773562a326"
+      },
+      {
+        "bytes": 100000,
+        "path": "snapshot.part-0087.b64",
+        "sha256": "b9acbb5c24834618dde5c8d85947e22ee4331cbb1a0bb5a537097e773562a326"
+      },
+      {
+        "bytes": 100000,
+        "path": "snapshot.part-0088.b64",
+        "sha256": "b9acbb5c24834618dde5c8d85947e22ee4331cbb1a0bb5a537097e773562a326"
+      },
+      {
+        "bytes": 100000,
+        "path": "snapshot.part-0089.b64",
+        "sha256": "b9acbb5c24834618dde5c8d85947e22ee4331cbb1a0bb5a537097e773562a326"
+      },
+      {
+        "bytes": 100000,
+        "path": "snapshot.part-0090.b64",
+        "sha256": "b9acbb5c24834618dde5c8d85947e22ee4331cbb1a0bb5a537097e773562a326"
+      },
+      {
+        "bytes": 100000,
+        "path": "snapshot.part-0091.b64",
+        "sha256": "b9acbb5c24834618dde5c8d85947e22ee4331cbb1a0bb5a537097e773562a326"
+      },
+      {
+        "bytes": 68268,
+        "path": "snapshot.part-0092.b64",
+        "sha256": "b9acbb5c24834618dde5c8d85947e22ee4331cbb1a0bb5a537097e773562a326"
+      }
+    ]
+  },
+  "backup_id": "verified-engine-full-c261397b2309",
+  "backup_type": "standalone_full_skill_snapshot_v1",
+  "created_at": "2026-08-10T11:01:31.025246+00:00",
+  "date_fields_are_provenance_only": true,
+  "expected_git_tree": "c261397b2309aeb3231fab3c2a42b0e6129339d8",
+  "expected_skill_commit": "c261397b2309aeb3231fab3c2a42b0e6129339d8",
+  "full_text_in_backup": false,
+  "helper_files": {
+    "README.md": {
+      "bytes": 866,
+      "sha256": "b9acbb5c24834618dde5c8d85947e22ee4331cbb1a0bb5a537097e773562a326"
+    },
+    "restore.py": {
+      "bytes": 5253,
+      "sha256": "b9acbb5c24834618dde5c8d85947e22ee4331cbb1a0bb5a537097e773562a326"
+    }
+  },
+  "integrity_gate_output_sha256": "b9acbb5c24834618dde5c8d85947e22ee4331cbb1a0bb5a537097e773562a326",
+  "local_restore_drill": {
+    "actual_git_tree": "c261397b2309aeb3231fab3c2a42b0e6129339d8",
+    "predecessor_used": false,
+    "started_from_empty_directory": true,
+    "status": "passed",
+    "tree_match": true,
+    "verification_commands_passed": 10,
+    "verified_at": "2026-08-10T11:02:32.806872+00:00"
+  },
+  "predecessor_required_for_restore": false,
+  "required_base_head": null,
+  "restore_dependencies": [
+    "Python 3 standard library",
+    "Git command line for exact tree verification"
+  ],
+  "schema_version": 1,
+  "skill_path": "skill-distribution",
+  "status": "locally_verified_standalone_restore",
+  "tracked_file_count": 92,
+  "tracked_files": [
+    {
+      "bytes": 25265,
+      "git_object_sha": "c261397b2309aeb3231fab3c2a42b0e6129339d8",
+      "git_object_type": "blob",
+      "mode": "100644",
+      "path": "skill-distribution/SKILL.md",
+      "sha256": "b9acbb5c24834618dde5c8d85947e22ee4331cbb1a0bb5a537097e773562a326"
+    },
+    {
+      "bytes": 564,
+      "git_object_sha": "c261397b2309aeb3231fab3c2a42b0e6129339d8",
+      "git_object_type": "blob",
+      "mode": "100644",
+      "path": "skill-distribution/agents/openai.yaml",
+      "sha256": "b9acbb5c24834618dde5c8d85947e22ee4331cbb1a0bb5a537097e773562a326"
+    },
+    {
+      "bytes": 1210,
+      "git_object_sha": "4c3163aa85e15ed80114f93a9a2b140a53012c44",
+      "git_object_type": "blob",
+      "mode": "100644",
+      "path": "skill-distribution/assets/icon.svg",
+      "sha256": "49315dda7125ec5fc77ef5f2b96126d8b2121c6e72944b4702972e90f321d3ee"
+    },
+    {
+      "bytes": 3898677,
+      "git_object_sha": "ac4dd577773818cdafc89c8e01ab0ef9c71febc3",
+      "git_object_type": "blob",
+      "mode": "100644",
+      "path": "skill-distribution/references/chapter-research-database.json",
+      "sha256": "56dbe348c441f7d98c37f4740505735dd8bb00a8c85c81f677026accc829a452"
+    },
+    {
+      "bytes": 4971,
+      "git_object_sha": "c261397b2309aeb3231fab3c2a42b0e6129339d8",
+      "git_object_type": "blob",
+      "mode": "100644",
+      "path": "skill-distribution/references/chinese-naturalization-and-hard-bans.md",
+      "sha256": "b9acbb5c24834618dde5c8d85947e22ee4331cbb1a0bb5a537097e773562a326"
+    },
+    {
+      "bytes": 6516,
+      "git_object_sha": "e9a16e5adcab160e012f88fd82de258b7cce44d5",
+      "git_object_type": "blob",
+      "mode": "100644",
+      "path": "skill-distribution/references/consent-safety-and-consequence.md",
+      "sha256": "a3b77f087aaa91f9895b653f5e7e4e9624bb09f6b92a16ea37c95013a43a0f79"
+    },
+    {
+      "bytes": 5495,
+      "git_object_sha": "af393f4d254278dc08e5557998b633556cbc6aca",
+      "git_object_type": "blob",
+      "mode": "100644",
+      "path": "skill-distribution/references/continuity-and-causality.md",
+      "sha256": "6ba2ffa607ed89e0b470aa8169e58ac78682224eecba1564c1c3e73fd81a0f50"
+    },
+    {
+      "bytes": 22028,
+      "git_object_sha": "3e0daa4349c1dbc3664ce50d50ced860d28b2604",
+      "git_object_type": "blob",
+      "mode": "100644",
+      "path": "skill-distribution/references/cross-work-synthesis.json",
+      "sha256": "65c3f3ff177ab7035c16db67dbb854c6dfd0ccd72c2391bc3275378f6db73e03"
+    },
+    {
+      "bytes": 4596,
+      "git_object_sha": "0a219e1eaab77f93ad6da94fbeb11241aace32ea",
+      "git_object_type": "blob",
+      "mode": "100644",
+      "path": "skill-distribution/references/domain-research-lenses.md",
+      "sha256": "7dd399cb969e49225012459dd61d0ca6fdb93cf6c9d88186c7e2bac87391eec0"
+    },
+    {
+      "bytes": 4857,
+      "git_object_sha": "c261397b2309aeb3231fab3c2a42b0e6129339d8",
+      "git_object_type": "blob",
+      "mode": "100644",
+      "path": "skill-distribution/references/editing-and-evaluation.md",
+      "sha256": "b9acbb5c24834618dde5c8d85947e22ee4331cbb1a0bb5a537097e773562a326"
+    },
+    {
+      "bytes": 11235,
+      "git_object_sha": "b63cee82af2e4cf13f7a653ac0c6e244d540b177",
+      "git_object_type": "blob",
+      "mode": "100644",
+      "path": "skill-distribution/references/fiction-craft-system.md",
+      "sha256": "8c0ece09dff372c53b8db264411d5816abec32ec6b913ebf18e514099cb3481d"
+    },
+    {
+      "bytes": 163432,
+      "git_object_sha": "ae3ecc2fe3a11be4f5f2792644af7790f4e6e0e7",
+      "git_object_type": "blob",
+      "mode": "100644",
+      "path": "skill-distribution/references/internalized-craft-system-modules/character_interiority.json.gz",
+      "sha256": "c58bbf375960e7a530fbe3ae02576b8b081ead0dc58a154977a4bbfc74fea9e3"
+    },
+    {
+      "bytes": 134575,
+      "git_object_sha": "4aeb85feb298521fd4c97fb2b65e9cc6c466c693",
+      "git_object_type": "blob",
+      "mode": "100644",
+      "path": "skill-distribution/references/internalized-craft-system-modules/consent_safety_consequence.json.gz",
+      "sha256": "7f8f83a3e856cc6bca0f664a7181aad25ab544ab963b65555239a639e62e8a5c"
+    },
+    {
+      "bytes": 108626,
+      "git_object_sha": "b534cb7556ff6fb0d93899d3ab46e39bc21c65f9",
+      "git_object_type": "blob",
+      "mode": "100644",
+      "path": "skill-distribution/references/internalized-craft-system-modules/continuity_causality.json.gz",
+      "sha256": "ca580ab3a889a163bbdfe380a5c6f9beb97b5feef99ab66d959ddfc577c0390e"
+    },
+    {
+      "bytes": 172696,
+      "git_object_sha": "b378dd28997006bc9d7d5c7f14f6dc5cbbc847ad",
+      "git_object_type": "blob",
+      "mode": "100644",
+      "path": "skill-distribution/references/internalized-craft-system-modules/craft_transfer_adaptation.json.gz",
+      "sha256": "bfcff9a6b765fe5de91dc6153d3c5d103793030ed4e2cef786416a4d8306adc6"
+    },
+    {
+      "bytes": 121675,
+      "git_object_sha": "02c1ba621b0824dd6979b0c2b44c5d9cc8ce3945",
+      "git_object_type": "blob",
+      "mode": "100644",
+      "path": "skill-distribution/references/internalized-craft-system-modules/cross_chapter_seriality.json.gz",
+      "sha256": "4bda871b016cc818c3e3b8cdbe847b4840438d72770c9ba31ba55f2d2813b94f"
+    },
+    {
+      "bytes": 108536,
+      "git_object_sha": "5901ed2b966b08bca459a36fed154a8e406562dc",
+      "git_object_type": "blob",
+      "mode": "100644",
+      "path": "skill-distribution/references/internalized-craft-system-modules/dialogue_performance.json.gz",
+      "sha256": "f9da489c7ecd4bcd85457d8c0a7cd6c2bbd13a350d301412eb8f74b15e719ca8"
+    },
+    {
+      "bytes": 105549,
+      "git_object_sha": "759ec985188fe159502b7e98acb9edeebd2b9c95",
+      "git_object_type": "blob",
+      "mode": "100644",
+      "path": "skill-distribution/references/internalized-craft-system-modules/diction_register.json.gz",
+      "sha256": "d976dc80a7ec701a5ef2ec0648669ce19ad47a7dfe86b4846bacde99e3c41a43"
+    },
+    {
+      "bytes": 184919,
+      "git_object_sha": "076456b1301337f31f26bea5079429c1796eeae5",
+      "git_object_type": "blob",
+      "mode": "100644",
+      "path": "skill-distribution/references/internalized-craft-system-modules/domain_lens_integration.json.gz",
+      "sha256": "33eda9a12efee379aaf212fd428ed7a46888500dc8fa38e9328c3d30ee034586"
+    },
+    {
+      "bytes": 129817,
+      "git_object_sha": "b9ff863a5cf3a8d2a16961b7e016ab6a9abdb7d7",
+      "git_object_type": "blob",
+      "mode": "100644",
+      "path": "skill-distribution/references/internalized-craft-system-modules/editing_risk_control.json.gz",
+      "sha256": "da17de753313d561a9f97399c78b3f040a5c613c72be2fc9650e309e62f6402b"
+    },
+    {
+      "bytes": 143473,
+      "git_object_sha": "e290646957d0e7023b17cfe3c19b0c45523d5df7",
+      "git_object_type": "blob",
+      "mode": "100644",
+      "path": "skill-distribution/references/internalized-craft-system-modules/emotion_humor.json.gz",
+      "sha256": "97043d055e176e10e686b1bdea0307a04aca993c249de5962a05ddf12fe913ef"
+    },
+    {
+      "bytes": 105085,
+      "git_object_sha": "49f9ce42bf7e6341ccdf7f23332a1631c1986487",
+      "git_object_type": "blob",
+      "mode": "100644",
+      "path": "skill-distribution/references/internalized-craft-system-modules/ending_payoff.json.gz",
+      "sha256": "5f1c961b183c2e85217d7e254efd6cdf38ba45ca005121dca24d89e30d50901e"
+    },
+    {
+      "bytes": 104789,
+      "git_object_sha": "937f71f21e09562af4c8d3d143d5e55792fb39a2",
+      "git_object_type": "blob",
+      "mode": "100644",
+      "path": "skill-distribution/references/internalized-craft-system-modules/exposition_delivery.json.gz",
+      "sha256": "8843f2062f8245e5fe144d6a79e6885bf00a19eabf282706d4123595863dca8e"
+    },
+    {
+      "bytes": 104443,
+      "git_object_sha": "09d9318d33583c5a2d3306ac06507ca33f429987",
+      "git_object_type": "blob",
+      "mode": "100644",
+      "path": "skill-distribution/references/internalized-craft-system-modules/opening_contract.json.gz",
+      "sha256": "62673cd1bdf491811fa81b30d202404de31e15a7722e1d0feb5e8350b4a2d88b"
+    },
+    {
+      "bytes": 85882,
+      "git_object_sha": "dfa9844b969f06f24ba298b40e0c03dd906f4636",
+      "git_object_type": "blob",
+      "mode": "100644",
+      "path": "skill-distribution/references/internalized-craft-system-modules/paragraph_rhythm.json.gz",
+      "sha256": "9e9198f449a1dd8bd339279e519147b2be9d5c4462d59a710bea322075099a36"
+    },
+    {
+      "bytes": 97407,
+      "git_object_sha": "b8832dcb7bee2194f1626d8ebc70d8879ae902f3",
+      "git_object_type": "blob",
+      "mode": "100644",
+      "path": "skill-distribution/references/internalized-craft-system-modules/plot_arc_architecture.json.gz",
+      "sha256": "29650f3d15b6ef728a4d339f66258a5adc993111887834d00d5c91a7ba0de96b"
+    },
+    {
+      "bytes": 195906,
+      "git_object_sha": "a42968a145af255159b54ced5c32ac7df39160ba",
+      "git_object_type": "blob",
+      "mode": "100644",
+      "path": "skill-distribution/references/internalized-craft-system-modules/scene_design.json.gz",
+      "sha256": "11a12f88653276249a71866bd105a5eee3d657ab6079c696eee8563d904c70f7"
+    },
+    {
+      "bytes": 86012,
+      "git_object_sha": "2e1c98d6f10a273dffcfa2a6dce81d682f1a2c71",
+      "git_object_type": "blob",
+      "mode": "100644",
+      "path": "skill-distribution/references/internalized-craft-system-modules/setting_world_operation.json.gz",
+      "sha256": "d1b1a8f6b2d68da865fbb2706a4e057f275378acad34f3caaa839e99b3af4c71"
+    },
+    {
+      "bytes": 196246,
+      "git_object_sha": "ba03d91ae24a7a273de2a685c3503491b4ae9cc1",
+      "git_object_type": "blob",
+      "mode": "100644",
+      "path": "skill-distribution/references/internalized-craft-system-modules/staging_camera_language.json.gz",
+      "sha256": "1176ab79dfbd3444920d4e5e26cab2c0dce37ac9e6a605d76c3343960b778593"
+    },
+    {
+      "bytes": 102240,
+      "git_object_sha": "18cf4aba4309edf550e5418e906e22698e09c9cf",
+      "git_object_type": "blob",
+      "mode": "100644",
+      "path": "skill-distribution/references/internalized-craft-system-modules/viewpoint_voice.json.gz",
+      "sha256": "3a23fd0e736362ce496c0b23566aec4a238dfc010b24415417c4062c3f1c257d"
+    },
+    {
+      "bytes": 54625,
+      "git_object_sha": "30b2f929931de272bf49a401f4e022df77641d08",
+      "git_object_type": "blob",
+      "mode": "100644",
+      "path": "skill-distribution/references/internalized-craft-system.json",
+      "sha256": "1d279dad79c374760f2a34c0a1affdda99d1500869c2c9ce41398133dd70824f"
+    },
+    {
+      "bytes": 84308,
+      "git_object_sha": "5249aec790f54f89ec264925802f50696d7b7e0b",
+      "git_object_type": "blob",
+      "mode": "100644",
+      "path": "skill-distribution/references/internalized-craft-system.md",
+      "sha256": "fb8d3f54435bfbe26491b54530bf00503e21dac82720ae76ff9238abcd80ea0a"
+    },
+    {
+      "bytes": 12751,
+      "git_object_sha": "8f1a7526801990408e6e81dfe3f007ea88a40d2c",
+      "git_object_type": "blob",
+      "mode": "100644",
+      "path": "skill-distribution/references/market-database.md",
+      "sha256": "37be177bedd749197bf7792ee08d7a9e15b0bcc0a676bb50a973b25c4c8e0803"
+    },
+    {
+      "bytes": 1660,
+      "git_object_sha": "2765a5530379407ad29879061e4bbc1323e74825",
+      "git_object_type": "blob",
+      "mode": "100644",
+      "path": "skill-distribution/references/project-state-ledger.md",
+      "sha256": "0a3036503fc4a552912d5f4d5136b95ead5401486b3240466472414a4aff6f22"
+    },
+    {
+      "bytes": 7180,
+      "git_object_sha": "c261397b2309aeb3231fab3c2a42b0e6129339d8",
+      "git_object_type": "blob",
+      "mode": "100644",
+      "path": "skill-distribution/references/prose-and-character.md",
+      "sha256": "b9acbb5c24834618dde5c8d85947e22ee4331cbb1a0bb5a537097e773562a326"
+    },
+    {
+      "bytes": 25217,
+      "git_object_sha": "d2f692b31dce52c2e4700ab47506b4795d0c8fb6",
+      "git_object_type": "blob",
+      "mode": "100644",
+      "path": "skill-distribution/references/ranking-database.json",
+      "sha256": "8f00250ce4a6e913d0808f2e3d773b7e356f7c3dc1b98382153b91fe7e0b0ef7"
+    },
+    {
+      "bytes": 10838,
+      "git_object_sha": "91765cb98c6ff7703be31053d0639de7454d6db6",
+      "git_object_type": "blob",
+      "mode": "100644",
+      "path": "skill-distribution/references/ranking-inventory.json",
+      "sha256": "70ea7d5463877f678145f4a5ed63f8afdce069fa249e15774c4d18b6dc07e580"
+    },
+    {
+      "bytes": 11022,
+      "git_object_sha": "c261397b2309aeb3231fab3c2a42b0e6129339d8",
+      "git_object_type": "blob",
+      "mode": "100644",
+      "path": "skill-distribution/references/regression-examples.md",
+      "sha256": "b9acbb5c24834618dde5c8d85947e22ee4331cbb1a0bb5a537097e773562a326"
+    },
+    {
+      "bytes": 1447,
+      "git_object_sha": "d4d7b827bd06248fa325f643265435e2746c44d6",
+      "git_object_type": "blob",
+      "mode": "100644",
+      "path": "skill-distribution/references/research-checkpoints.json",
+      "sha256": "0400796d8827e8e2039f2c815e54d978395a96ea75d89b5ffaae6a7c93992d61"
+    },
+    {
+      "bytes": 361109,
+      "git_object_sha": "d7882bf677acb0f1b6c61d793eb6a06949974ff6",
+      "git_object_type": "blob",
+      "mode": "100644",
+      "path": "skill-distribution/references/research-governance.json",
+      "sha256": "63083a7e2c89d4a837fe498cd90a9afa8726b2d0e0c0dc0f687c6b8dcc9c22bc"
+    },
+    {
+      "bytes": 22838,
+      "git_object_sha": "fa5fd24824c04d8ae1c91eef8b4738b399016741",
+      "git_object_type": "blob",
+      "mode": "100644",
+      "path": "skill-distribution/references/research-governance.md",
+      "sha256": "b804c2023cbc8be4c92631e80b8fd34ec2727791fd56198dcb2cc2fdf4ef5eec"
+    },
+    {
+      "bytes": 10761,
+      "git_object_sha": "964d4486327db8f9d1bc3529011b3bf0c12e8eca",
+      "git_object_type": "blob",
+      "mode": "100644",
+      "path": "skill-distribution/references/research-integrity-workflow.md",
+      "sha256": "271c1526b65180f833bd48aad3fda9cad163acb3317762e7e288355b6cb32eea"
+    },
+    {
+      "bytes": 2792,
+      "git_object_sha": "ce4afd65ce50eccb66675582394e7b99fed4cad2",
+      "git_object_type": "blob",
+      "mode": "100644",
+      "path": "skill-distribution/references/settings-room.md",
+      "sha256": "ab99e46c54979cd668f44ac1f62e5212b3d41265fda4039ffb8cc1b82bf5f015"
+    },
+    {
+      "bytes": 3180,
+      "git_object_sha": "738c04667f65c126abff70e58bfba787cc5f8b30",
+      "git_object_type": "blob",
+      "mode": "100644",
+      "path": "skill-distribution/references/source-acquisition-and-fallback.md",
+      "sha256": "f8648c3b8c3f6c7644680fa64dc0b035492443b138c26cc3860bbf18dc6b184c"
+    },
+    {
+      "bytes": 1070,
+      "git_object_sha": "e0ede9b66618724f59a1bad9ef1681db43d0334c",
+      "git_object_type": "blob",
+      "mode": "100644",
+      "path": "skill-distribution/references/stop-slop-license.txt",
+      "sha256": "2e2b2beaf41cc0ce28485455a62aed81777cdcdf68702e142427aef1cd720f2c"
+    },
+    {
+      "bytes": 7066,
+      "git_object_sha": "53cda443c86628696ccc4a9aab9925c70b04df47",
+      "git_object_type": "blob",
+      "mode": "100644",
+      "path": "skill-distribution/references/style-learning.md",
+      "sha256": "2138ade5f5cfc875b4f8c792250dff1f89556f32974328bacf07b82cfa8e60e6"
+    },
+    {
+      "bytes": 100146,
+      "git_object_sha": "0f7918c7c3688b663f2e2936218c7a96b06ea4b0",
+      "git_object_type": "blob",
+      "mode": "100644",
+      "path": "skill-distribution/references/user-corpus-research-works/corpus-6ec324ab3aed7492/part-0001.json",
+      "sha256": "0aadd6b493b27af0ce93da77067ff823b6f9bbd05a3f8865bcbde62693ac1c13"
+    },
+    {
+      "bytes": 100146,
+      "git_object_sha": "de7f5ec908dd74b0827fe6a36a45b4ed8df1ef4a",
+      "git_object_type": "blob",
+      "mode": "100644",
+      "path": "skill-distribution/references/user-corpus-research-works/corpus-6ec324ab3aed7492/part-0002.json",
+      "sha256": "bfe224a7d99b81cf3b11f66863982c84607508c1217ca070a46c29a0fd817add"
+    },
+    {
+      "bytes": 100146,
+      "git_object_sha": "24b1cf3db7f64a6460db783d99f2f90270b0217a",
+      "git_object_type": "blob",
+      "mode": "100644",
+      "path": "skill-distribution/references/user-corpus-research-works/corpus-6ec324ab3aed7492/part-0003.json",
+      "sha256": "53f34ec4a8dc309d42f975cd8223585c792ae622a445fb369e58bcccda96b382"
+    },
+    {
+      "bytes": 100146,
+      "git_object_sha": "61161f67631197321cc0397328995fbe0d52f5f8",
+      "git_object_type": "blob",
+      "mode": "100644",
+      "path": "skill-distribution/references/user-corpus-research-works/corpus-6ec324ab3aed7492/part-0004.json",
+      "sha256": "4bb7ba9322d5dbfb754b939d8ad869fac743d0f10e3e75454590fcc6a4c3de08"
+    },
+    {
+      "bytes": 60458,
+      "git_object_sha": "c895904a7f97f3fb385fdc7c5f3d39fb0f8c5c2a",
+      "git_object_type": "blob",
+      "mode": "100644",
+      "path": "skill-distribution/references/user-corpus-research-works/corpus-6ec324ab3aed7492/part-0005.json",
+      "sha256": "2342c3371ba38876ba0ef7c3866154959a3c84c8669971554086c5f2f7f71239"
+    },
+    {
+      "bytes": 4779768,
+      "git_object_sha": "3d2154486432a52f82671c29a6fa0fa1ca7b4664",
+      "git_object_type": "blob",
+      "mode": "100644",
+      "path": "skill-distribution/references/user-corpus-research-works/corpus-c014991315a20a5f.json",
+      "sha256": "8caede301dbe20aae8f8651910dc6ebf2f0a611218f3d015a8f5b92543f68a77"
+    },
+    {
+      "bytes": 100147,
+      "git_object_sha": "4adafa7327b784c07781d1b725f625421440f52a",
+      "git_object_type": "blob",
+      "mode": "100644",
+      "path": "skill-distribution/references/user-corpus-research-works/corpus-c3ee61747ac6f4a9/part-0001.json",
+      "sha256": "1891746903e89b1ac1826cd0172c1670eb79ce455b3ee2e4f69479ad001ed096"
+    },
+    {
+      "bytes": 100147,
+      "git_object_sha": "f57262609f69d065f0b1893e7bb9926cbcce6db1",
+      "git_object_type": "blob",
+      "mode": "100644",
+      "path": "skill-distribution/references/user-corpus-research-works/corpus-c3ee61747ac6f4a9/part-0002.json",
+      "sha256": "8b4bcc9253339d6ab076f7041df92ca8dd2fac353249a9fa86b0b4f315aec7f5"
+    },
+    {
+      "bytes": 100147,
+      "git_object_sha": "a13b3cfbb342e987e1a3f9ad9c87d9a053864008",
+      "git_object_type": "blob",
+      "mode": "100644",
+      "path": "skill-distribution/references/user-corpus-research-works/corpus-c3ee61747ac6f4a9/part-0003.json",
+      "sha256": "97865f0027d4aad78350bd1b030f6445349735957a29c1f8eefa3bab9746d258"
+    },
+    {
+      "bytes": 100147,
+      "git_object_sha": "a7f97425dc713a025dbcc3ee888d62764ade86d1",
+      "git_object_type": "blob",
+      "mode": "100644",
+      "path": "skill-distribution/references/user-corpus-research-works/corpus-c3ee61747ac6f4a9/part-0004.json",
+      "sha256": "9b4ce3bf0146fdcd092133a5176dc6496f7629fed9ac2427d0e67ccddc2801a0"
+    },
+    {
+      "bytes": 100147,
+      "git_object_sha": "6e1366a187b8385d3c812f5b33425795d17ddecc",
+      "git_object_type": "blob",
+      "mode": "100644",
+      "path": "skill-distribution/references/user-corpus-research-works/corpus-c3ee61747ac6f4a9/part-0005.json",
+      "sha256": "629cd347d2ed67d6d99e852dabb42ea366efcff6b11d2de93d3008ea0be0cd41"
+    },
+    {
+      "bytes": 100147,
+      "git_object_sha": "056f6a30c012a5f819aaae0ecab52188e05aaa49",
+      "git_object_type": "blob",
+      "mode": "100644",
+      "path": "skill-distribution/references/user-corpus-research-works/corpus-c3ee61747ac6f4a9/part-0006.json",
+      "sha256": "eb52fdfb509fd5fabd86373a4f0d4ad6b84174235f7e7e218772f64812033d3e"
+    },
+    {
+      "bytes": 100147,
+      "git_object_sha": "2aff94bb6e0e11ea76040326d44b6f4eb8336682",
+      "git_object_type": "blob",
+      "mode": "100644",
+      "path": "skill-distribution/references/user-corpus-research-works/corpus-c3ee61747ac6f4a9/part-0007.json",
+      "sha256": "6ab8ed4d79727d19623d82ef59abacfc0b20334e921ee7fb210ff8adce339671"
+    },
+    {
+      "bytes": 100147,
+      "git_object_sha": "ca13be50c68741c86c64d7b7e57faaf598cfb1e3",
+      "git_object_type": "blob",
+      "mode": "100644",
+      "path": "skill-distribution/references/user-corpus-research-works/corpus-c3ee61747ac6f4a9/part-0008.json",
+      "sha256": "7b823f7b3082081676abcfbe73fa9142a304627182ed7da644a7821abd79a9de"
+    },
+    {
+      "bytes": 100147,
+      "git_object_sha": "485bb4cf1af855970b3aedfaf481172b6076998b",
+      "git_object_type": "blob",
+      "mode": "100644",
+      "path": "skill-distribution/references/user-corpus-research-works/corpus-c3ee61747ac6f4a9/part-0009.json",
+      "sha256": "25ac50455198ee84e0d15ff82d0e05e1e2117f5af4d69d560b6bbc2f72ef3d4a"
+    },
+    {
+      "bytes": 100148,
+      "git_object_sha": "0c65a6950253b3a98a4c3870d689156d924fbf24",
+      "git_object_type": "blob",
+      "mode": "100644",
+      "path": "skill-distribution/references/user-corpus-research-works/corpus-c3ee61747ac6f4a9/part-0010.json",
+      "sha256": "e7973ad19b085d720e81f7cde43554f2e899782eada9665c5f2feee8d8add7d6"
+    },
+    {
+      "bytes": 100148,
+      "git_object_sha": "cd304a62e6f0cfc9af1c916cd9508ae325fdb5d0",
+      "git_object_type": "blob",
+      "mode": "100644",
+      "path": "skill-distribution/references/user-corpus-research-works/corpus-c3ee61747ac6f4a9/part-0011.json",
+      "sha256": "8831c1d8e833f70965c3c873c3295776fda8ec94ccd73f7bcb23f5d6fa47101a"
+    },
+    {
+      "bytes": 100148,
+      "git_object_sha": "3e38f07ce21921f65d8e6129dcf27b435cb5b1c6",
+      "git_object_type": "blob",
+      "mode": "100644",
+      "path": "skill-distribution/references/user-corpus-research-works/corpus-c3ee61747ac6f4a9/part-0012.json",
+      "sha256": "cf57f5f35bc7929a89d85a0ef44300165fdfae029cbc5af4b449da94d77986f2"
+    },
+    {
+      "bytes": 28192,
+      "git_object_sha": "60fe30aadf1ccc34b3f22a4f3b219867395a3b7d",
+      "git_object_type": "blob",
+      "mode": "100644",
+      "path": "skill-distribution/references/user-corpus-research-works/corpus-c3ee61747ac6f4a9/part-0013.json",
+      "sha256": "a834d6f66df6c8d25437c2cb179a9d2b7f1fcd6a5ba892302484cc5288278de1"
+    },
+    {
+      "bytes": 6274492,
+      "git_object_sha": "47a7ce028c719268201ab6733e5775a453fcd8b1",
+      "git_object_type": "blob",
+      "mode": "100644",
+      "path": "skill-distribution/references/user-corpus-research-works/corpus-c62600d833559fa8.json",
+      "sha256": "a8fe2771e21c8152771c2507e47a15a5fc9f67c8ad77dfc0a541b1a8216c3001"
+    },
+    {
+      "bytes": 100146,
+      "git_object_sha": "bcaa86b168deee0654d639abb508519d0520d1d6",
+      "git_object_type": "blob",
+      "mode": "100644",
+      "path": "skill-distribution/references/user-corpus-research-works/corpus-eb1feece8464b9ac/part-0001.json",
+      "sha256": "e189b72f73d38548cd8dd9c7ed8929dfacf8ace89e03baa39ad04924808d8411"
+    },
+    {
+      "bytes": 100146,
+      "git_object_sha": "f78cd04e85901466f42f04aa759f35889131d1b6",
+      "git_object_type": "blob",
+      "mode": "100644",
+      "path": "skill-distribution/references/user-corpus-research-works/corpus-eb1feece8464b9ac/part-0002.json",
+      "sha256": "5788889d94497e4c2b84c7f61b1d2f2312c1ac49c1c72f5fe00004773c1c8c4c"
+    },
+    {
+      "bytes": 100146,
+      "git_object_sha": "4b4dc7c911005799ce20e57fbf658d9b3506da6f",
+      "git_object_type": "blob",
+      "mode": "100644",
+      "path": "skill-distribution/references/user-corpus-research-works/corpus-eb1feece8464b9ac/part-0003.json",
+      "sha256": "6afa41570de18f201ba4762a7957c2878d71c228567a1ba685ff4c2eaa19ef75"
+    },
+    {
+      "bytes": 100146,
+      "git_object_sha": "fcf877f1f8efbef83f0bb4d25240e84fd772679f",
+      "git_object_type": "blob",
+      "mode": "100644",
+      "path": "skill-distribution/references/user-corpus-research-works/corpus-eb1feece8464b9ac/part-0004.json",
+      "sha256": "a795d0c34f0a6dffbb449790f45ead4a89de363634e4d9af0f7c1a0a4f55ee4b"
+    },
+    {
+      "bytes": 67906,
+      "git_object_sha": "830538a6c064f0cad51f6dd0e951aaa6e7ae55c5",
+      "git_object_type": "blob",
+      "mode": "100644",
+      "path": "skill-distribution/references/user-corpus-research-works/corpus-eb1feece8464b9ac/part-0005.json",
+      "sha256": "4bdc6cf9cb90c33f82e74a77b41c2fe1f4cebb2f3e0a9262a993abe93b9fb4db"
+    },
+    {
+      "bytes": 12008,
+      "git_object_sha": "23403c2736022adc05f8a730ac7a6de75990074d",
+      "git_object_type": "blob",
+      "mode": "100644",
+      "path": "skill-distribution/references/user-corpus-research.json",
+      "sha256": "f29d2ac90a023d7aeba4b57076f1cce245c80aeba495cdb6fff9d572df89588a"
+    },
+    {
+      "bytes": 10993,
+      "git_object_sha": "fb7033290f7b20b3a4ef6e1f95587801f32773a2",
+      "git_object_type": "blob",
+      "mode": "100644",
+      "path": "skill-distribution/references/user-corpus-workflow.md",
+      "sha256": "b465c9fe92f441caf3f889553a78a4f244eeb8c85094cf181d03c754e03abdbc"
+    },
+    {
+      "bytes": 15453,
+      "git_object_sha": "c261397b2309aeb3231fab3c2a42b0e6129339d8",
+      "git_object_type": "blob",
+      "mode": "100644",
+      "path": "skill-distribution/scripts/chapter_audit.py",
+      "sha256": "b9acbb5c24834618dde5c8d85947e22ee4331cbb1a0bb5a537097e773562a326"
+    },
+    {
+      "bytes": 1587,
+      "git_object_sha": "c261397b2309aeb3231fab3c2a42b0e6129339d8",
+      "git_object_type": "blob",
+      "mode": "100644",
+      "path": "skill-distribution/scripts/chapter_audit_selftest.py",
+      "sha256": "b9acbb5c24834618dde5c8d85947e22ee4331cbb1a0bb5a537097e773562a326"
+    },
+    {
+      "bytes": 76579,
+      "git_object_sha": "deb1e61dead2c98e0c5116f9116ff40e419e8d71",
+      "git_object_type": "blob",
+      "mode": "100644",
+      "path": "skill-distribution/scripts/chapter_research_db.py",
+      "sha256": "50d4e544413024dfc2cc00c05080d334f79e1c7597def9ba8d5a5a58810128c4"
+    },
+    {
+      "bytes": 3218,
+      "git_object_sha": "3179a87ea5a7977ddc4337869e554538fa57112f",
+      "git_object_type": "blob",
+      "mode": "100644",
+      "path": "skill-distribution/scripts/craft_brief_selftest.py",
+      "sha256": "808ec6b317d0fb12a3ba5c2a8cc9bfe45e8b016459177cc5e1bb25520385fff7"
+    },
+    {
+      "bytes": 113608,
+      "git_object_sha": "c261397b2309aeb3231fab3c2a42b0e6129339d8",
+      "git_object_type": "blob",
+      "mode": "100644",
+      "path": "skill-distribution/scripts/craft_system.py",
+      "sha256": "b9acbb5c24834618dde5c8d85947e22ee4331cbb1a0bb5a537097e773562a326"
+    },
+    {
+      "bytes": 21844,
+      "git_object_sha": "0a9cfbfc5351ede2907b7407ae550600eed33125",
+      "git_object_type": "blob",
+      "mode": "100644",
+      "path": "skill-distribution/scripts/novel_learning.py",
+      "sha256": "8f5d03490a316d7c1b0ef11b5316dfcc786937a64e32369a9a533ad3e7fb8c04"
+    },
+    {
+      "bytes": 18517,
+      "git_object_sha": "c177682acdba8f42e54d063b6d8dcff40b692af2",
+      "git_object_type": "blob",
+      "mode": "100644",
+      "path": "skill-distribution/scripts/project_state.py",
+      "sha256": "355f1522223ae8a92cb88573a49e120f4fe45cc7c7133281d715939b4654e3df"
+    },
+    {
+      "bytes": 4591,
+      "git_object_sha": "5d05420690042317bf5c65823c1c8516c7b54cdb",
+      "git_object_type": "blob",
+      "mode": "100644",
+      "path": "skill-distribution/scripts/project_state_selftest.py",
+      "sha256": "7a67a7e59761c6f3eac870b84f96116a675e7dff503c8a705d647d5463357d55"
+    },
+    {
+      "bytes": 15209,
+      "git_object_sha": "e50a7c545f129fe06597d0b622571ef11474e63c",
+      "git_object_type": "blob",
+      "mode": "100644",
+      "path": "skill-distribution/scripts/ranking_db.py",
+      "sha256": "126833b41d795b32f5da16d43a44bfe40ecfce416abee1c1af9744d87b95d904"
+    },
+    {
+      "bytes": 34862,
+      "git_object_sha": "1dbe0cddd372126b3b9858a1bc215f761c6407cd",
+      "git_object_type": "blob",
+      "mode": "100644",
+      "path": "skill-distribution/scripts/research_governance.py",
+      "sha256": "d54a754a46cd0ca76626ff44a0cb05608d4a1498ac2ffb6fe714c3a5d74ce77f"
+    },
+    {
+      "bytes": 24933,
+      "git_object_sha": "09a8c556991faae1f3dbca7ab6ea0217d95b0f38",
+      "git_object_type": "blob",
+      "mode": "100644",
+      "path": "skill-distribution/scripts/research_integrity.py",
+      "sha256": "cb3b2bebdfa9872fca621ae426c71be9551b9badc696f1fc2ea60d12e87a980a"
+    },
+    {
+      "bytes": 6281,
+      "git_object_sha": "3d9ed33eb7d245dd4d2789f1d50c1153d7e60629",
+      "git_object_type": "blob",
+      "mode": "100644",
+      "path": "skill-distribution/scripts/research_integrity_selftest.py",
+      "sha256": "36ef9ba87384b5a9fc044a2c2b3be9c895cefefeb456f1d958e5c97cffd3fee4"
+    },
+    {
+      "bytes": 17058,
+      "git_object_sha": "2b33710de7edb99a767f332f4fecc08870c2467f",
+      "git_object_type": "blob",
+      "mode": "100644",
+      "path": "skill-distribution/scripts/research_persistence.py",
+      "sha256": "d68b2e5f0d925b549eac9fa18376129430bfcd4b0f4589ccf64cbcd4fea125a4"
+    },
+    {
+      "bytes": 44007,
+      "git_object_sha": "6f8740e876892ad9eced78ffc91076d20b8e7add",
+      "git_object_type": "blob",
+      "mode": "100644",
+      "path": "skill-distribution/scripts/research_selftest.py",
+      "sha256": "f656f8c3bb7198ddaba4dc1bca48c4e57fc1a4266b9c8744c2f97b5711969951"
+    },
+    {
+      "bytes": 16899,
+      "git_object_sha": "512737abf473b5ab056aa056335a447a55968731",
+      "git_object_type": "blob",
+      "mode": "100644",
+      "path": "skill-distribution/scripts/standalone_backup.py",
+      "sha256": "1295704abb0548cb38fcdf89a9073626383346bd56220bb82c5730087a6fa92a"
+    },
+    {
+      "bytes": 16022,
+      "git_object_sha": "fbe606eaf5565135a050a727e4438c2ea5de9174",
+      "git_object_type": "blob",
+      "mode": "100644",
+      "path": "skill-distribution/scripts/user_corpus_index.py",
+      "sha256": "ac7945b6eaeac7bf002be45544026c2c86fcbe5840127bb8b598283822b18cfb"
+    },
+    {
+      "bytes": 12957,
+      "git_object_sha": "81c71fdda310014395da71721a7756d5e8146e7d",
+      "git_object_type": "blob",
+      "mode": "100644",
+      "path": "skill-distribution/scripts/user_corpus_reader.py",
+      "sha256": "29d2f5446a5a0b4a9465e92579e17c441a3fa06ddd871fd728b2c999e1ad0e6f"
+    },
+    {
+      "bytes": 39390,
+      "git_object_sha": "b3c2c8bdca17b05839bf2eb5f85fbaaee0a9ec6e",
+      "git_object_type": "blob",
+      "mode": "100644",
+      "path": "skill-distribution/scripts/user_corpus_research.py",
+      "sha256": "25b4dbbbab8866715889cdf388bef027fa913088127d3af1190545fee1c94fc1"
+    },
+    {
+      "bytes": 25327,
+      "git_object_sha": "38426b88ec2880dd7852474d9d03ecac77b5f18f",
+      "git_object_type": "blob",
+      "mode": "100644",
+      "path": "skill-distribution/scripts/user_corpus_storage.py",
+      "sha256": "82fca256848ea8793124d03056b9395cae26045cc8223f8dd0d2df017f6b5733"
+    }
+  ],
+  "verification_commands": [
+    [
+      "python3",
+      "scripts/chapter_research_db.py",
+      "validate",
+      "--strict"
+    ],
+    [
+      "python3",
+      "scripts/user_corpus_research.py",
+      "validate",
+      "--strict"
+    ],
+    [
+      "python3",
+      "scripts/research_governance.py",
+      "validate"
+    ],
+    [
+      "python3",
+      "scripts/craft_system.py",
+      "validate"
+    ],
+    [
+      "python3",
+      "scripts/research_integrity.py",
+      "--strict"
+    ],
+    [
+      "python3",
+      "scripts/research_selftest.py"
+    ],
+    [
+      "python3",
+      "scripts/research_integrity_selftest.py"
+    ],
+    [
+      "python3",
+      "scripts/chapter_audit_selftest.py"
+    ],
+    [
+      "python3",
+      "scripts/craft_brief_selftest.py"
+    ],
+    [
+      "python3",
+      "scripts/project_state_selftest.py"
+    ]
+  ],
+  "version_selector": "verified_commit_ancestry"
+}

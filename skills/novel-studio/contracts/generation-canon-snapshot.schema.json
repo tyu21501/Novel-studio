@@ -1,0 +1,44 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "state_sha256",
+    "state_version",
+    "facts"
+  ],
+  "properties": {
+    "state_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "state_version": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "facts": {
+      "type": "array",
+      "minItems": 0,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "domain",
+          "key",
+          "value"
+        ],
+        "properties": {
+          "domain": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "key": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "value": {}
+        }
+      }
+    }
+  }
+}

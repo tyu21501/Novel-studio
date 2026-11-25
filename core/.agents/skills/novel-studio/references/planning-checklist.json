@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "authority": "discussion-prompts-not-universal-writing-rules",
+  "items": [
+    {
+      "key": "positioning",
+      "label": "作品定位",
+      "question": "想寫給誰、用什麼形式呈現？自娛或尚未定位也可以明說。"
+    },
+    {
+      "key": "genre",
+      "label": "類型與混合方式",
+      "question": "有哪些類型期待要採用、混合或避開？也可暫不分類。"
+    },
+    {
+      "key": "core_appeal",
+      "label": "核心吸引力",
+      "question": "最希望讀者持續關心的問題或閱讀感受是什麼？"
+    },
+    {
+      "key": "protagonist",
+      "label": "主角欲望與代價",
+      "question": "跟隨誰？他目前想要什麼、怕失去什麼？"
+    },
+    {
+      "key": "relationships",
+      "label": "關係與聲音",
+      "question": "重要關係的利益、態度與說話差異有哪些？"
+    },
+    {
+      "key": "conflict",
+      "label": "衝突與選擇",
+      "question": "什麼阻力迫使角色選擇？選擇會留下什麼後果？"
+    },
+    {
+      "key": "world",
+      "label": "世界觀與生活條件",
+      "question": "目前事件需要哪些時間、場所、制度與日常條件？"
+    },
+    {
+      "key": "resources",
+      "label": "力量或資源體系（選用）",
+      "question": "若情節需要：能力或資源的取得、限制、代價與未知範圍是什麼？不適用可延後。"
+    },
+    {
+      "key": "viewpoint",
+      "label": "視角與知識邊界",
+      "question": "誰看見與知道什麼？敘述人稱、距離及轉換規則如何？"
+    },
+    {
+      "key": "style",
+      "label": "文風與語言",
+      "question": "偏好的語言、語域、敘事密度及對白方式是什麼？"
+    },
+    {
+      "key": "boundaries",
+      "label": "禁忌與硬限制",
+      "question": "明確不寫什麼？哪些內容、設定或形式不可擅自更動？沒有額外禁區也須明說。"
+    },
+    {
+      "key": "scope",
+      "label": "篇幅與交付尺度",
+      "question": "這次交付企劃、短篇或長篇的哪個階段？精確字數若未要求可暫緩。"
+    },
+    {
+      "key": "main_arc",
+      "label": "主線與因果",
+      "question": "核心問題、主要選擇與可能終點有哪些？遠期可只留方向。"
+    },
+    {
+      "key": "foreshadowing",
+      "label": "伏筆與揭露",
+      "question": "哪些資訊需先埋設、何時可揭露、何種回收才有作用？不要求先編滿全書。"
+    },
+    {
+      "key": "rhythm",
+      "label": "節奏與重複風險",
+      "question": "哪些段落需要推進、停留或情緒餘波？哪些手法應避免重複？"
+    },
+    {
+      "key": "near_goal",
+      "label": "近期場景／階段目標",
+      "question": "下一場的作用、預期變化與結尾效果是什麼？"
+    },
+    {
+      "key": "hard_settings",
+      "label": "硬設定",
+      "question": "哪些規則已明確核准且不可任意改動？"
+    },
+    {
+      "key": "dynamic_settings",
+      "label": "動態設定",
+      "question": "哪些關係、資源、態度可以發展？變動條件與回報方式為何？"
+    },
+    {
+      "key": "deferred",
+      "label": "可延後決策",
+      "question": "哪些問題不影響下一步？何時必須回來決定？"
+    }
+  ]
+}

@@ -1,0 +1,273 @@
+{
+  "schema_version": 1,
+  "catalog_version": "2.9.0",
+  "authority": "workflow-candidate-only",
+  "recipes": [
+    {
+      "recipe_id": "project-planning",
+      "title_zh_tw": "小說企劃",
+      "purpose_zh_tw": "把使用者目標整理為可決策的核心提案、範圍、風險與開放問題。",
+      "primary_mode": "setting-room",
+      "inputs": [
+        {"input_id": "user-instruction", "required": true, "authority": "user-instruction", "description_zh_tw": "本次企劃目標與明確限制的對話或任務參照。"},
+        {"input_id": "project-brief", "required": false, "authority": "project-canon", "description_zh_tw": "既有專案摘要修訂版；新專案可省略。"},
+        {"input_id": "style-contract", "required": false, "authority": "style-contract", "description_zh_tw": "已確認文風契約修訂版。"},
+        {"input_id": "prior-contract", "required": false, "authority": "task-contract", "description_zh_tw": "重新規劃時引用的舊任務契約（project:.studio-work/<舊任務>/<契約檔>）；作者保留紀錄只在同種契約之間帶入。"}
+      ],
+      "permissions": {"read_project": true, "external_research": false, "create_prose": false, "modify_prose": false, "propose_canon": true, "commit_canon": false, "finalize": false},
+      "assigned_roles": ["director", "canon-steward", "story-architect"],
+      "deliverables": [
+        {"path_template": ".studio-work/{task_id}/canon-snapshot.json", "kind": "canon-snapshot", "owner_role": "canon-steward", "required": true},
+        {"path_template": ".studio-work/{task_id}/planning-contract.json", "kind": "planning-contract", "owner_role": "story-architect", "required": true},
+        {"path_template": ".studio-work/{task_id}/planning-report.md", "kind": "other", "owner_role": "story-architect", "required": true}
+      ],
+      "acceptance_criteria": ["區分已確認、候選與未決資訊。", "列出至少一個可行方案的取捨與後果。", "所有硬性限制都能回溯至輸入參照。"],
+      "hard_constraints": ["不得把模板預設升格為正式設定。", "不得套用固定篇幅或固定章法。", "待作者決定的欄位只寫「作者保留」或「作者保留：說明」，不得由 AI 代為填入。"],
+      "optional_capabilities": ["evidence-research", "quantitative-reasoning"],
+      "recovery": {"checkpoint_required": true, "snapshot_required": false}
+    },
+    {
+      "recipe_id": "title-and-blurb",
+      "title_zh_tw": "書名與簡介",
+      "purpose_zh_tw": "依作品核心、受眾與已確認內容產生可比較的書名及簡介候選。",
+      "primary_mode": "drafting",
+      "inputs": [
+        {"input_id": "user-instruction", "required": true, "authority": "user-instruction", "description_zh_tw": "用途、語氣、媒介與禁區參照。"},
+        {"input_id": "project-brief", "required": true, "authority": "project-canon", "description_zh_tw": "核心提案與作品識別修訂版。"},
+        {"input_id": "canon-snapshot", "required": true, "authority": "project-canon", "description_zh_tw": "可揭露的正式設定切片。"},
+        {"input_id": "accepted-prose", "required": false, "authority": "accepted-prose", "description_zh_tw": "可用來校準作品聲音的已接受正文參照。"},
+        {"input_id": "prior-contract", "required": false, "authority": "task-contract", "description_zh_tw": "重新規劃時引用的舊任務契約（project:.studio-work/<舊任務>/<契約檔>）；作者保留紀錄只在同種契約之間帶入。"}
+      ],
+      "permissions": {"read_project": true, "external_research": false, "create_prose": true, "modify_prose": false, "propose_canon": false, "commit_canon": false, "finalize": false},
+      "assigned_roles": ["director", "canon-steward", "story-architect", "scene-writer", "editor"],
+      "deliverables": [
+        {"path_template": ".studio-work/{task_id}/canon-snapshot.json", "kind": "canon-snapshot", "owner_role": "canon-steward", "required": true},
+        {"path_template": ".studio-work/{task_id}/spoiler-boundary.json", "kind": "spoiler-boundary", "owner_role": "story-architect", "required": true},
+        {"path_template": ".studio-work/{task_id}/title-and-blurb.md", "kind": "draft", "owner_role": "scene-writer", "required": true},
+        {"path_template": ".studio-work/{task_id}/editorial-report.json", "kind": "editorial-report", "owner_role": "editor", "required": true}
+      ],
+      "acceptance_criteria": ["每個候選都符合劇透邊界的允許揭露範圍。", "書名與簡介不虛構作品中不存在的承諾。", "候選差異及適用情境可明確比較。"],
+      "hard_constraints": ["不得以市場慣例覆蓋作品契約。", "不得揭露任務禁止的資訊。", "劇透邊界中未經作者決定的揭露範圍寫「作者保留」，不得自行決定揭露範圍。"],
+      "optional_capabilities": ["evidence-research"],
+      "recovery": {"checkpoint_required": true, "snapshot_required": false}
+    },
+    {
+      "recipe_id": "outline-design",
+      "title_zh_tw": "大綱設計",
+      "purpose_zh_tw": "建立可調整、具狀態變化與因果依賴的全書、單元、章節或場景大綱。",
+      "primary_mode": "setting-room",
+      "inputs": [
+        {"input_id": "user-instruction", "required": true, "authority": "user-instruction", "description_zh_tw": "大綱層級、目標與限制參照。"},
+        {"input_id": "project-brief", "required": true, "authority": "project-canon", "description_zh_tw": "核心提案與創作意圖修訂版。"},
+        {"input_id": "canon-snapshot", "required": true, "authority": "project-canon", "description_zh_tw": "相關人物、世界與伏筆狀態切片。"},
+        {"input_id": "approved-outline", "required": false, "authority": "approved-outline", "description_zh_tw": "需延續或局部修訂的既有核准大綱。"},
+        {"input_id": "prior-contract", "required": false, "authority": "task-contract", "description_zh_tw": "重新規劃時引用的舊任務契約（project:.studio-work/<舊任務>/<契約檔>）；作者保留紀錄只在同種契約之間帶入。"}
+      ],
+      "permissions": {"read_project": true, "external_research": false, "create_prose": false, "modify_prose": false, "propose_canon": true, "commit_canon": false, "finalize": false},
+      "assigned_roles": ["director", "canon-steward", "story-architect"],
+      "deliverables": [
+        {"path_template": ".studio-work/{task_id}/canon-snapshot.json", "kind": "canon-snapshot", "owner_role": "canon-steward", "required": true},
+        {"path_template": ".studio-work/{task_id}/planning-contract.json", "kind": "planning-contract", "owner_role": "story-architect", "required": true},
+        {"path_template": ".studio-work/{task_id}/outline-plan.md", "kind": "other", "owner_role": "story-architect", "required": true}
+      ],
+      "acceptance_criteria": ["每個主要單元都有起始狀態、角色選擇、實質變化與結束效果。", "揭露、伏筆與正式設定依賴可追蹤。", "未確認節點保持候選狀態。"],
+      "hard_constraints": ["不得預設固定單元數或節奏公式。", "不得自動核准候選設定。", "待作者決定的欄位只寫「作者保留」或「作者保留：說明」，不得由 AI 代為填入。"],
+      "optional_capabilities": ["evidence-research", "quantitative-reasoning"],
+      "recovery": {"checkpoint_required": true, "snapshot_required": false}
+    },
+    {
+      "recipe_id": "scene-drafting",
+      "title_zh_tw": "場景寫作",
+      "purpose_zh_tw": "在故事契約與正式設定邊界內創作具實質變化的乾淨場景正文。",
+      "primary_mode": "drafting",
+      "inputs": [
+        {"input_id": "user-instruction", "required": true, "authority": "user-instruction", "description_zh_tw": "本次創作授權、範圍與交付參照。"},
+        {"input_id": "canon-snapshot", "required": true, "authority": "project-canon", "description_zh_tw": "場景所需正式設定與狀態切片。"},
+        {"input_id": "approved-outline", "required": true, "authority": "approved-outline", "description_zh_tw": "核准的大綱或場景目標修訂版。"},
+        {"input_id": "style-contract", "required": true, "authority": "style-contract", "description_zh_tw": "作品文風與文字限制修訂版。"},
+        {"input_id": "accepted-prose", "required": false, "authority": "accepted-prose", "description_zh_tw": "相鄰已接受正文與聲音參照。"},
+        {"input_id": "prior-contract", "required": false, "authority": "task-contract", "description_zh_tw": "重新規劃時引用的舊任務契約（project:.studio-work/<舊任務>/<契約檔>）；作者保留紀錄只在同種契約之間帶入。"}
+      ],
+      "permissions": {"read_project": true, "external_research": false, "create_prose": true, "modify_prose": false, "propose_canon": true, "commit_canon": false, "finalize": false},
+      "assigned_roles": ["director", "canon-steward", "story-architect", "scene-writer"],
+      "deliverables": [
+        {"path_template": ".studio-work/{task_id}/canon-snapshot.json", "kind": "canon-snapshot", "owner_role": "canon-steward", "required": true},
+        {"path_template": ".studio-work/{task_id}/story-contract.json", "kind": "story-contract", "owner_role": "story-architect", "required": true},
+        {"path_template": ".studio-work/{task_id}/draft.md", "kind": "draft", "owner_role": "scene-writer", "required": true},
+        {"path_template": ".studio-work/{task_id}/canon-delta.json", "kind": "canon-delta", "owner_role": "canon-steward", "required": false}
+      ],
+      "acceptance_criteria": ["視角、角色知識與允許揭露符合故事契約。", "場景產生任務要求的實質變化與結尾效果。", "正文保持乾淨，候選設定另列。"],
+      "hard_constraints": ["不得改寫已接受正文。", "不得把候選設定默認為正式設定。"],
+      "optional_capabilities": ["evidence-research", "quantitative-reasoning"],
+      "recovery": {"checkpoint_required": true, "snapshot_required": false}
+    },
+    {
+      "recipe_id": "continuation",
+      "title_zh_tw": "續寫",
+      "purpose_zh_tw": "從已接受正文與目前狀態的精確邊界繼續創作，不重置聲音或連續性。",
+      "primary_mode": "drafting",
+      "inputs": [
+        {"input_id": "user-instruction", "required": true, "authority": "user-instruction", "description_zh_tw": "續寫範圍、授權與停止點參照。"},
+        {"input_id": "accepted-prose", "required": true, "authority": "accepted-prose", "description_zh_tw": "目前接受正文的精確修訂版與結尾定位。"},
+        {"input_id": "canon-snapshot", "required": true, "authority": "project-canon", "description_zh_tw": "續寫起點的正式設定與角色狀態。"},
+        {"input_id": "approved-outline", "required": true, "authority": "approved-outline", "description_zh_tw": "續寫方向與允許變化。"},
+        {"input_id": "style-contract", "required": true, "authority": "style-contract", "description_zh_tw": "目前有效文風契約。"},
+        {"input_id": "prior-contract", "required": false, "authority": "task-contract", "description_zh_tw": "重新規劃時引用的舊任務契約（project:.studio-work/<舊任務>/<契約檔>）；作者保留紀錄只在同種契約之間帶入。"}
+      ],
+      "permissions": {"read_project": true, "external_research": false, "create_prose": true, "modify_prose": false, "propose_canon": true, "commit_canon": false, "finalize": false},
+      "assigned_roles": ["director", "canon-steward", "story-architect", "scene-writer"],
+      "deliverables": [
+        {"path_template": ".studio-work/{task_id}/canon-snapshot.json", "kind": "canon-snapshot", "owner_role": "canon-steward", "required": true},
+        {"path_template": ".studio-work/{task_id}/story-contract.json", "kind": "story-contract", "owner_role": "story-architect", "required": true},
+        {"path_template": ".studio-work/{task_id}/draft.md", "kind": "draft", "owner_role": "scene-writer", "required": true},
+        {"path_template": ".studio-work/{task_id}/canon-delta.json", "kind": "canon-delta", "owner_role": "canon-steward", "required": false}
+      ],
+      "acceptance_criteria": ["首段可由接受正文的結尾狀態直接銜接。", "人物知識、位置、時間、資源與未解伏筆沒有無證跳變。", "新增正文不回寫或覆蓋輸入正文。"],
+      "hard_constraints": ["不得依對話記憶猜測續寫起點。", "不得靜默修補既有正文。"],
+      "optional_capabilities": ["evidence-research", "quantitative-reasoning"],
+      "recovery": {"checkpoint_required": true, "snapshot_required": false}
+    },
+    {
+      "recipe_id": "developmental-review",
+      "title_zh_tw": "發展審稿",
+      "purpose_zh_tw": "以原因、證據與最小修復診斷結構、人物、因果、節奏及研究問題，不直接改稿。",
+      "primary_mode": "developmental-review",
+      "inputs": [
+        {"input_id": "user-instruction", "required": true, "authority": "user-instruction", "description_zh_tw": "審稿範圍、關注面與只審不改授權參照。"},
+        {"input_id": "candidate-prose", "required": true, "authority": "task-contract", "description_zh_tw": "候選稿路徑、修訂版與雜湊參照。"},
+        {"input_id": "canon-snapshot", "required": true, "authority": "project-canon", "description_zh_tw": "相關正式設定與狀態切片。"},
+        {"input_id": "approved-outline", "required": false, "authority": "approved-outline", "description_zh_tw": "用於比對創作意圖的核准大綱。"}
+      ],
+      "permissions": {"read_project": true, "external_research": false, "create_prose": false, "modify_prose": false, "propose_canon": false, "commit_canon": false, "finalize": false},
+      "assigned_roles": ["director", "canon-steward", "editor"],
+      "deliverables": [
+        {"path_template": ".studio-work/{task_id}/canon-snapshot.json", "kind": "canon-snapshot", "owner_role": "canon-steward", "required": true},
+        {"path_template": ".studio-work/{task_id}/editorial-report.json", "kind": "editorial-report", "owner_role": "editor", "required": true}
+      ],
+      "acceptance_criteria": ["每項實質問題都有症狀、原因、證據、最小修復與重跑範圍。", "優先級與阻塞狀態可機器驗證。", "沒有正文位元組被修改。"],
+      "hard_constraints": ["developmental-review 不得授權或執行改稿。", "模型自評不得冒充真人讀者測試。"],
+      "optional_capabilities": ["evidence-research"],
+      "recovery": {"checkpoint_required": true, "snapshot_required": false}
+    },
+    {
+      "recipe_id": "zh-tw-proofreading",
+      "title_zh_tw": "繁中校對與文字編修",
+      "purpose_zh_tw": "在明確改寫授權內修正臺灣繁體中文、標點、用詞與局部文字問題。",
+      "primary_mode": "line-copy-edit",
+      "inputs": [
+        {"input_id": "user-instruction", "required": true, "authority": "user-instruction", "description_zh_tw": "可修改範圍、保留項與交付要求參照。"},
+        {"input_id": "candidate-prose", "required": true, "authority": "task-contract", "description_zh_tw": "候選稿路徑、修訂版與雜湊參照。"},
+        {"input_id": "style-contract", "required": true, "authority": "style-contract", "description_zh_tw": "文字、標點與作品聲音的有效契約。"},
+        {"input_id": "canon-snapshot", "required": true, "authority": "project-canon", "description_zh_tw": "名詞、人物與狀態切片。"}
+      ],
+      "permissions": {"read_project": true, "external_research": false, "create_prose": false, "modify_prose": true, "propose_canon": false, "commit_canon": false, "finalize": false},
+      "assigned_roles": ["director", "canon-steward", "editor"],
+      "deliverables": [
+        {"path_template": ".studio-work/{task_id}/canon-snapshot.json", "kind": "canon-snapshot", "owner_role": "canon-steward", "required": true},
+        {"path_template": ".studio-work/{task_id}/draft.md", "kind": "draft", "owner_role": "editor", "required": true},
+        {"path_template": ".studio-work/{task_id}/editorial-report.json", "kind": "editorial-report", "owner_role": "editor", "required": true}
+      ],
+      "acceptance_criteria": ["所有修改都在授權範圍內且保留作品聲音。", "專案名詞與臺灣繁體中文用法一致。", "編輯報告綁定輸出稿的修訂版與雜湊。"],
+      "hard_constraints": ["不得以全域禁詞或固定句法取代專案文風契約。", "不得改變未授權的情節或正式設定。"],
+      "optional_capabilities": [],
+      "recovery": {"checkpoint_required": true, "snapshot_required": false}
+    },
+    {
+      "recipe_id": "continuity-audit",
+      "title_zh_tw": "連續性稽核",
+      "purpose_zh_tw": "核對時間、地點、人物知識、關係、資源、世界規則與伏筆狀態，不直接改稿。",
+      "primary_mode": "developmental-review",
+      "inputs": [
+        {"input_id": "user-instruction", "required": true, "authority": "user-instruction", "description_zh_tw": "稽核範圍與優先問題參照。"},
+        {"input_id": "candidate-prose", "required": true, "authority": "task-contract", "description_zh_tw": "待稽核稿件的路徑、修訂版與雜湊。"},
+        {"input_id": "canon-snapshot", "required": true, "authority": "project-canon", "description_zh_tw": "稽核範圍所需正式設定與狀態切片。"},
+        {"input_id": "approved-outline", "required": false, "authority": "approved-outline", "description_zh_tw": "用於核對預定狀態變化的核准大綱。"}
+      ],
+      "permissions": {"read_project": true, "external_research": false, "create_prose": false, "modify_prose": false, "propose_canon": false, "commit_canon": false, "finalize": false},
+      "assigned_roles": ["director", "canon-steward", "editor"],
+      "deliverables": [
+        {"path_template": ".studio-work/{task_id}/canon-snapshot.json", "kind": "canon-snapshot", "owner_role": "canon-steward", "required": true},
+        {"path_template": ".studio-work/{task_id}/editorial-report.json", "kind": "editorial-report", "owner_role": "editor", "required": true}
+      ],
+      "acceptance_criteria": ["每項矛盾都指出兩個以上可定位的衝突證據。", "區分真正矛盾、尚未揭露與可接受的不確定性。", "修復建議不自行更改正文或正式設定。"],
+      "hard_constraints": ["不得依未登錄的對話記憶補完設定。", "不得將候選設定當成矛盾判定基準。"],
+      "optional_capabilities": ["quantitative-reasoning"],
+      "recovery": {"checkpoint_required": true, "snapshot_required": false}
+    },
+    {
+      "recipe_id": "finalization",
+      "title_zh_tw": "定稿",
+      "purpose_zh_tw": "對精確候選稿完成編輯、連續性、獨立讀者與恢復門檻，形成可交付定稿。",
+      "primary_mode": "finalization",
+      "inputs": [
+        {"input_id": "user-instruction", "required": true, "authority": "user-instruction", "description_zh_tw": "明確定稿授權、交付範圍與目的地參照。"},
+        {"input_id": "candidate-prose", "required": true, "authority": "task-contract", "description_zh_tw": "定稿候選的路徑、修訂版與雜湊。"},
+        {"input_id": "canon-snapshot", "required": true, "authority": "project-canon", "description_zh_tw": "最終連續性核對所需正式設定切片。"},
+        {"input_id": "style-contract", "required": true, "authority": "style-contract", "description_zh_tw": "最終有效文風與文字契約。"},
+        {"input_id": "editorial-report", "required": true, "authority": "task-contract", "description_zh_tw": "綁定同一候選稿的編輯報告修訂版。"}
+      ],
+      "permissions": {"read_project": true, "external_research": false, "create_prose": false, "modify_prose": false, "propose_canon": false, "commit_canon": false, "finalize": true},
+      "assigned_roles": ["director", "canon-steward", "editor", "reader-qa"],
+      "deliverables": [
+        {"path_template": ".studio-work/{task_id}/canon-snapshot.json", "kind": "canon-snapshot", "owner_role": "canon-steward", "required": true},
+        {"path_template": ".studio-work/{task_id}/editorial-report.json", "kind": "editorial-report", "owner_role": "editor", "required": true},
+        {"path_template": ".studio-work/{task_id}/release-gate.json", "kind": "release-gate", "owner_role": "reader-qa", "required": true},
+        {"path_template": ".studio-work/{task_id}/recovery-manifest.json", "kind": "recovery-manifest", "owner_role": "director", "required": true}
+      ],
+      "acceptance_criteria": ["編輯報告與發布門檻綁定目前候選稿。", "獨立讀者脈絡可由宿主驗證且沒有未解阻塞項。", "最終恢復 manifest 與工作區位元組完全一致。"],
+      "hard_constraints": ["不得以 CLI flag 自行宣稱獨立讀者通過。", "不得在恢復 manifest 嵌入正文。"],
+      "optional_capabilities": [],
+      "recovery": {"checkpoint_required": true, "snapshot_required": true}
+    },
+    {
+      "recipe_id": "submission-summary",
+      "title_zh_tw": "投稿摘要",
+      "purpose_zh_tw": "依已核准作品內容與投稿要求產生可提交的梗概、作者說明或企劃摘要。",
+      "primary_mode": "drafting",
+      "inputs": [
+        {"input_id": "user-instruction", "required": true, "authority": "user-instruction", "description_zh_tw": "投稿目的與允許交付範圍參照。"},
+        {"input_id": "approved-manuscript", "required": true, "authority": "accepted-prose", "description_zh_tw": "可據以摘要的已核准稿件修訂版。"},
+        {"input_id": "project-brief", "required": true, "authority": "project-canon", "description_zh_tw": "作品識別、核心提案與創作意圖。"},
+        {"input_id": "submission-requirements", "required": true, "authority": "external-requirement", "description_zh_tw": "投稿方欄位、篇幅與格式要求的來源參照。"},
+        {"input_id": "prior-contract", "required": false, "authority": "task-contract", "description_zh_tw": "重新規劃時引用的舊任務契約（project:.studio-work/<舊任務>/<契約檔>）；作者保留紀錄只在同種契約之間帶入。"}
+      ],
+      "permissions": {"read_project": true, "external_research": false, "create_prose": true, "modify_prose": false, "propose_canon": false, "commit_canon": false, "finalize": false},
+      "assigned_roles": ["director", "canon-steward", "story-architect", "scene-writer", "editor"],
+      "deliverables": [
+        {"path_template": ".studio-work/{task_id}/canon-snapshot.json", "kind": "canon-snapshot", "owner_role": "canon-steward", "required": true},
+        {"path_template": ".studio-work/{task_id}/spoiler-boundary.json", "kind": "spoiler-boundary", "owner_role": "story-architect", "required": true},
+        {"path_template": ".studio-work/{task_id}/submission-summary.md", "kind": "draft", "owner_role": "scene-writer", "required": true},
+        {"path_template": ".studio-work/{task_id}/editorial-report.json", "kind": "editorial-report", "owner_role": "editor", "required": true}
+      ],
+      "acceptance_criteria": ["內容只陳述已核准作品可支持的資訊。", "欄位、篇幅與格式符合投稿要求參照。", "重要結局揭露程度符合使用者指示。"],
+      "hard_constraints": ["不得捏造獎項、數據、經歷或市場表現。", "不得把投稿方要求轉成全域專案規則。", "劇透邊界中未經作者決定的揭露範圍寫「作者保留」，不得自行決定揭露範圍。"],
+      "optional_capabilities": ["evidence-research"],
+      "recovery": {"checkpoint_required": true, "snapshot_required": false}
+    },
+    {
+      "recipe_id": "promotional-copy",
+      "title_zh_tw": "宣傳文案",
+      "purpose_zh_tw": "從已核准內容製作平台適用的宣傳候選，不改寫作品正式內容。",
+      "primary_mode": "drafting",
+      "inputs": [
+        {"input_id": "user-instruction", "required": true, "authority": "user-instruction", "description_zh_tw": "宣傳目的、受眾、平台與授權參照。"},
+        {"input_id": "approved-manuscript", "required": true, "authority": "accepted-prose", "description_zh_tw": "可引用事實的已核准稿件修訂版。"},
+        {"input_id": "project-brief", "required": true, "authority": "project-canon", "description_zh_tw": "核心提案與作品定位。"},
+        {"input_id": "platform-brief", "required": true, "authority": "external-requirement", "description_zh_tw": "目標平台格式、長度與素材規格來源參照。"},
+        {"input_id": "prior-contract", "required": false, "authority": "task-contract", "description_zh_tw": "重新規劃時引用的舊任務契約（project:.studio-work/<舊任務>/<契約檔>）；作者保留紀錄只在同種契約之間帶入。"}
+      ],
+      "permissions": {"read_project": true, "external_research": false, "create_prose": true, "modify_prose": false, "propose_canon": false, "commit_canon": false, "finalize": false},
+      "assigned_roles": ["director", "canon-steward", "story-architect", "scene-writer", "editor"],
+      "deliverables": [
+        {"path_template": ".studio-work/{task_id}/canon-snapshot.json", "kind": "canon-snapshot", "owner_role": "canon-steward", "required": true},
+        {"path_template": ".studio-work/{task_id}/spoiler-boundary.json", "kind": "spoiler-boundary", "owner_role": "story-architect", "required": true},
+        {"path_template": ".studio-work/{task_id}/promotional-copy.md", "kind": "draft", "owner_role": "scene-writer", "required": true},
+        {"path_template": ".studio-work/{task_id}/editorial-report.json", "kind": "editorial-report", "owner_role": "editor", "required": true}
+      ],
+      "acceptance_criteria": ["每項宣傳主張可由已核准輸入支持。", "格式與字數只依平台需求參照，不形成全域公式。", "劇透、語氣與行動呼籲符合使用者指示。"],
+      "hard_constraints": ["不得虛構評價、銷量、排名或讀者回饋。", "外部視覺或發布服務不得成為作品權威。", "劇透邊界中未經作者決定的揭露範圍寫「作者保留」，不得自行決定揭露範圍。"],
+      "optional_capabilities": ["visual-assets", "evidence-research"],
+      "recovery": {"checkpoint_required": true, "snapshot_required": false}
+    }
+  ]
+}

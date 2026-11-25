@@ -1,0 +1,37 @@
+{
+  "name": "novel-ai-agents",
+  "version": "2.9.0",
+  "private": true,
+  "description": "跨 AI 平台、本機優先、專案隔離且證據驅動的小說 Agents 工作室",
+  "main": ".agents/skills/novel-studio/scripts/novel_agents.py",
+  "scripts": {
+    "agents": "python -B .agents/skills/novel-studio/scripts/novel_agents.py",
+    "init": "python -B .agents/skills/novel-studio/scripts/novel_agents.py init",
+    "status": "python -B .agents/skills/novel-studio/scripts/novel_agents.py status",
+    "stats": "python -B .agents/skills/novel-studio/scripts/novel_agents.py stats",
+    "studio": "python -B runtime/studio/main.py",
+    "studio:recipes": "python -B runtime/studio/main.py --zh-tw list-recipes",
+    "studio:adapters": "python -B runtime/studio/main.py --zh-tw adapter-status",
+    "mcp": "python -B runtime/mcp/server.py",
+    "portable:install": "python -B scripts/install_novel_agents.py install",
+    "portable:doctor": "python -B scripts/install_novel_agents.py doctor",
+    "portable:bundle": "python -B scripts/build_portable_release.py --json",
+    "portable:validate": "python -B scripts/validate_portable_skill.py --mode source",
+    "system:check": "python -B .agents/skills/novel-studio/scripts/novel_agents.py system-check",
+    "engine:check": "python -B .agents/skills/novel-studio/scripts/novel_agents.py engine-check"
+  },
+  "keywords": [
+    "novel-agent",
+    "traditional-chinese",
+    "creative-writing",
+    "agent-skills",
+    "mcp",
+    "claude-code",
+    "codex",
+    "antigravity",
+    "unified-novel-engine"
+  ],
+  "author": "Rex蕭",
+  "license": "Apache-2.0",
+  "bundle_profile": "LOCAL_PROVIDER_NEUTRAL_CORE_WITHOUT_RESEARCH_PACK"
+}

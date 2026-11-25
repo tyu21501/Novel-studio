@@ -1,0 +1,574 @@
+{
+  "schema_version": "1.1",
+  "database_name": "網路小說排行榜與技法研究庫",
+  "updated_at": "2026-07-16",
+  "timezone": "Asia/Taipei",
+  "scope_note": "保存有日期的排行榜快照、實際取樣範圍與原創技法分析。起點、番茄、黃金屋與小說狂人均依使用者指示列為信任並指定收錄的研究來源；使用者信任、內容核實與全文另存權分別記錄。",
+  "coverage_policy": {
+    "target_chapters_per_title": 50,
+    "default_unprofiled_grade": "D",
+    "declared_purpose": "非營利的小說教育、閱讀研究、編輯比較與寫作訓練",
+    "public_distribution_of_chapter_text": false,
+    "full_text_storage_requires": [
+      "public_domain",
+      "explicit_license",
+      "user_owned_or_authorized",
+      "documented_applicable_legal_exception"
+    ],
+    "use_assessment_fields": [
+      "purpose_and_commerciality",
+      "nature_of_work",
+      "amount_and_proportion",
+      "market_or_substitution_effect",
+      "public_distribution_status",
+      "permission_or_exception_evidence"
+    ],
+    "user_trusted_sources": ["qidian", "fanqie", "hjw", "czbooks"],
+    "trust_effect": "使用者指定來源不得因官方／第三方分類而被靜默排除；可納入排行、目錄、評論與技法研究。",
+    "trust_boundary": "使用者信任不自動證明個別主張正確，也不等於取得站內小說的全文重製或另存授權。",
+    "reference_only_workflow": "使用者提供、購買、訂閱或以其他合法方式取得但持久另存權未確認的正文，可供當前專案完整閱讀；長期庫保存逐章研究、統計、文風指紋與來源定位，不保存正文副本。",
+    "public_sources": "全部可作發現線索並保留；僅需標示已核實、未核實、過期或有爭議及相應風險。"
+  },
+  "field_labels": {
+    "prose_style": "文風",
+    "writing_methods": "寫作風格與方式",
+    "diction": "寫作用語",
+    "internet_language": "網路用語",
+    "dialogue_script": "對白台詞劇本",
+    "paragraph_line_rhythm": "每段每行的安排節奏",
+    "chapter_openings": "章首寫法",
+    "chapter_endings": "章尾寫法",
+    "cross_chapter_transition": "承先啟後與下一章開啟方式"
+  },
+  "platforms": [
+    {
+      "id": "qidian",
+      "display_name": "起點中文網",
+      "status": "官方平台",
+      "user_trust": true,
+      "trust_basis": "使用者指定信任並要求收錄",
+      "full_text_storage_rights": "not_established_by_source_trust",
+      "base_url": "https://www.qidian.com/rank/"
+    },
+    {
+      "id": "fanqie",
+      "display_name": "番茄小說",
+      "status": "官方平台",
+      "user_trust": true,
+      "trust_basis": "使用者指定信任並要求收錄",
+      "full_text_storage_rights": "not_established_by_source_trust",
+      "base_url": "https://fanqienovel.com/rank"
+    },
+    {
+      "id": "hjw",
+      "display_name": "黃金屋中文",
+      "status": "第三方聚合／推薦站",
+      "user_trust": true,
+      "trust_basis": "使用者指定信任並要求收錄",
+      "full_text_storage_rights": "not_established_by_source_trust",
+      "base_url": "withheld:source-pointer"
+    },
+    {
+      "id": "czbooks",
+      "display_name": "小說狂人",
+      "status": "第三方聚合／推薦站",
+      "user_trust": true,
+      "trust_basis": "使用者指定信任並要求收錄",
+      "full_text_storage_rights": "not_established_by_source_trust",
+      "base_url": "withheld:source-pointer"
+    }
+  ],
+  "title_aliases": {
+    "我花开后百花杀（百花杀）": "我花开后百花杀",
+    "沒錢修什麼仙？": "没钱修什么仙？",
+    "誰讓這個悍匪修仙的！": "谁让这个悍匪修仙的！",
+    "誰讓他修仙的！": "谁让他修仙的！"
+  },
+  "snapshots": [
+    {
+      "id": "qidian-2026-07-16-monthly-xuanhuan",
+      "platform": "qidian",
+      "chart": "月票榜",
+      "category": "玄幻",
+      "snapshot_date": "2026-07-16",
+      "source_type": "官方排行榜",
+      "official_status": "official",
+      "source_url": "https://www.qidian.com/rank/yuepiao/chn21/",
+      "entries": [
+        {"rank": 1, "title": "夜无疆"},
+        {"rank": 2, "title": "青山"},
+        {"rank": 3, "title": "剑烛大荒"},
+        {"rank": 4, "title": "星河之主"},
+        {"rank": 5, "title": "苟在武道世界成圣"},
+        {"rank": 6, "title": "诡秘之主"},
+        {"rank": 7, "title": "让仙门再次伟大"},
+        {"rank": 8, "title": "我在永夜打造庇护所"},
+        {"rank": 9, "title": "万生痴魔"},
+        {"rank": 10, "title": "从水猴子开始成神"}
+      ]
+    },
+    {
+      "id": "qidian-2026-07-16-monthly-xianxia",
+      "platform": "qidian",
+      "chart": "月票榜",
+      "category": "仙俠",
+      "snapshot_date": "2026-07-16",
+      "source_type": "官方排行榜",
+      "official_status": "official",
+      "source_url": "https://www.qidian.com/rank/yuepiao/chn22/",
+      "entries": [
+        {"rank": 1, "title": "玄鉴仙族"},
+        {"rank": 2, "title": "没钱修什么仙？"},
+        {"rank": 3, "title": "仙道尽头"},
+        {"rank": 4, "title": "清光宝鉴"},
+        {"rank": 5, "title": "今天他飞升了吗"},
+        {"rank": 6, "title": "苟在两界修仙"},
+        {"rank": 7, "title": "御兽仙朝：我能设计进化形态"},
+        {"rank": 8, "title": "临圣"},
+        {"rank": 9, "title": "赤心巡天"},
+        {"rank": 10, "title": "蜀山镇世地仙"}
+      ]
+    },
+    {
+      "id": "qidian-2026-07-16-monthly-fantasy",
+      "platform": "qidian",
+      "chart": "月票榜",
+      "category": "奇幻",
+      "snapshot_date": "2026-07-16",
+      "source_type": "官方排行榜",
+      "official_status": "official",
+      "source_url": "https://www.qidian.com/rank/yuepiao/chn1/",
+      "entries": [
+        {"rank": 1, "title": "我加载了神秘学面板"},
+        {"rank": 2, "title": "我的魔法没有上限！"},
+        {"rank": 3, "title": "谁把遗言落这了？"},
+        {"rank": 4, "title": "哥布林重度依赖"},
+        {"rank": 5, "title": "主人说抽到的词条不能浪费"},
+        {"rank": 6, "title": "这个地下城长蘑菇了"},
+        {"rank": 7, "title": "修仙的我却来到了巫师世界"},
+        {"rank": 8, "title": "冒牌领主"},
+        {"rank": 9, "title": "我的设定在你之上！"},
+        {"rank": 10, "title": "绝夜之旅"}
+      ]
+    },
+    {
+      "id": "qidian-2026-07-16-monthly-overall",
+      "platform": "qidian",
+      "chart": "月票榜",
+      "category": "全站",
+      "snapshot_date": "2026-07-16",
+      "source_type": "官方排行榜",
+      "official_status": "official",
+      "source_url": "https://www.qidian.com/rank/yuepiao/",
+      "entries": [
+        {"rank": 1, "title": "玄鉴仙族"},
+        {"rank": 2, "title": "夜无疆"},
+        {"rank": 3, "title": "青山"},
+        {"rank": 4, "title": "捞尸人"},
+        {"rank": 5, "title": "剑烛大荒"},
+        {"rank": 6, "title": "没钱修什么仙？"},
+        {"rank": 7, "title": "以神通之名"},
+        {"rank": 8, "title": "星河之主"},
+        {"rank": 9, "title": "我正经学生，每天只吃九种魔药"},
+        {"rank": 10, "title": "1984：从破产川菜馆开始"}
+      ]
+    },
+    {
+      "id": "qidian-2026-07-16-sales-overall",
+      "platform": "qidian",
+      "chart": "暢銷榜",
+      "category": "全站",
+      "snapshot_date": "2026-07-16",
+      "source_type": "官方排行榜",
+      "official_status": "official",
+      "source_url": "https://www.qidian.com/rank/hotsales/",
+      "entries": [
+        {"rank": 1, "title": "玄鉴仙族"},
+        {"rank": 2, "title": "青山"},
+        {"rank": 3, "title": "捞尸人"},
+        {"rank": 4, "title": "诡秘之主"},
+        {"rank": 5, "title": "没钱修什么仙？"},
+        {"rank": 6, "title": "夜无疆"},
+        {"rank": 7, "title": "1984：从破产川菜馆开始"},
+        {"rank": 8, "title": "以神通之名"},
+        {"rank": 9, "title": "元始法则"},
+        {"rank": 10, "title": "我正经学生，每天只吃九种魔药"}
+      ]
+    },
+    {
+      "id": "qidian-2026-07-16-reading-overall",
+      "platform": "qidian",
+      "chart": "閱讀指數榜",
+      "category": "全站",
+      "snapshot_date": "2026-07-16",
+      "source_type": "官方排行榜",
+      "official_status": "official",
+      "source_url": "https://www.qidian.com/rank/readindex/",
+      "entries": [
+        {"rank": 1, "title": "玄鉴仙族"},
+        {"rank": 2, "title": "剑烛大荒"},
+        {"rank": 3, "title": "诡秘之主"},
+        {"rank": 4, "title": "没钱修什么仙？"},
+        {"rank": 5, "title": "夜无疆"},
+        {"rank": 6, "title": "青山"},
+        {"rank": 7, "title": "廓晋"},
+        {"rank": 8, "title": "我正经学生，每天只吃九种魔药"},
+        {"rank": 9, "title": "捞尸人"},
+        {"rank": 10, "title": "姐姐，我也要一起当女仆吗？"}
+      ]
+    },
+    {
+      "id": "qidian-2026-07-16-recommendation-overall",
+      "platform": "qidian",
+      "chart": "推薦票榜",
+      "category": "全站",
+      "snapshot_date": "2026-07-16",
+      "source_type": "官方排行榜",
+      "official_status": "official",
+      "source_url": "https://www.qidian.com/rank/recom/",
+      "entries": [
+        {"rank": 1, "title": "夜无疆"},
+        {"rank": 2, "title": "剑烛大荒"},
+        {"rank": 3, "title": "玄鉴仙族"},
+        {"rank": 4, "title": "青山"},
+        {"rank": 5, "title": "捞尸人"},
+        {"rank": 6, "title": "诡秘之主"},
+        {"rank": 7, "title": "异度旅社"},
+        {"rank": 8, "title": "没钱修什么仙？"},
+        {"rank": 9, "title": "元始法则"},
+        {"rank": 10, "title": "临圣"}
+      ]
+    },
+    {
+      "id": "qidian-2026-07-16-collection-overall",
+      "platform": "qidian",
+      "chart": "收藏榜",
+      "category": "全站",
+      "snapshot_date": "2026-07-16",
+      "source_type": "官方排行榜",
+      "official_status": "official",
+      "source_url": "https://www.qidian.com/rank/collect/",
+      "entries": [
+        {"rank": 1, "title": "诡秘之主"},
+        {"rank": 2, "title": "灵境行者"},
+        {"rank": 3, "title": "斗破苍穹"},
+        {"rank": 4, "title": "圣墟"},
+        {"rank": 5, "title": "遮天"},
+        {"rank": 6, "title": "绍宋"},
+        {"rank": 7, "title": "玄鉴仙族"},
+        {"rank": 8, "title": "捞尸人"},
+        {"rank": 9, "title": "大奉打更人"},
+        {"rank": 10, "title": "修真聊天群"}
+      ]
+    },
+    {
+      "id": "fanqie-2026-07-15-eastern-xianxia",
+      "platform": "fanqie",
+      "chart": "分類閱讀榜",
+      "category": "東方仙俠",
+      "snapshot_date": "2026-07-15",
+      "source_type": "官方排行榜",
+      "official_status": "official",
+      "source_url": "https://fanqienovel.com/rank",
+      "entries": [
+        {"rank": 1, "title": "同学们选武侠仙侠，我选洪荒世界"},
+        {"rank": 2, "title": "凡骨"},
+        {"rank": 3, "title": "聚宝仙盆"},
+        {"rank": 4, "title": "穿越庶长兄：嫡弟竟是仙帝转世！"},
+        {"rank": 5, "title": "别人修仙我闲逛，游历三界终长生"},
+        {"rank": 6, "title": "野狗真人"},
+        {"rank": 7, "title": "我真不想修仙啊！"},
+        {"rank": 8, "title": "这！这是谁把杨婵放我府上的？"},
+        {"rank": 9, "title": "谁让这个悍匪修仙的！"},
+        {"rank": 10, "title": "长生：仙庭关系户下界摸鱼"}
+      ]
+    },
+    {
+      "id": "fanqie-2026-07-15-traditional-fantasy",
+      "platform": "fanqie",
+      "chart": "分類閱讀榜",
+      "category": "傳統玄幻",
+      "snapshot_date": "2026-07-15",
+      "source_type": "官方排行榜",
+      "official_status": "official",
+      "source_url": "https://fanqienovel.com/rank",
+      "entries": [
+        {"rank": 1, "title": "惊鸿"},
+        {"rank": 2, "title": "天渊"},
+        {"rank": 3, "title": "力量每天增加百分之一我徒手爆星"},
+        {"rank": 4, "title": "灵墟，剑棺，瞎剑客"},
+        {"rank": 5, "title": "开局长生不死，谁都以为我无敌"},
+        {"rank": 6, "title": "一剑霸天"},
+        {"rank": 7, "title": "武道长生，不死的我终将无敌"},
+        {"rank": 8, "title": "万古第一废材"},
+        {"rank": 9, "title": "吞天妖帝"},
+        {"rank": 10, "title": "全员恶仙！！！"}
+      ]
+    },
+    {
+      "id": "fanqie-2026-07-15-fantasy-brainstorm",
+      "platform": "fanqie",
+      "chart": "分類閱讀榜",
+      "category": "玄幻腦洞",
+      "snapshot_date": "2026-07-15",
+      "source_type": "官方排行榜",
+      "official_status": "official",
+      "source_url": "https://fanqienovel.com/rank",
+      "entries": [
+        {"rank": 1, "title": "这个游戏不对劲，我挖矿成神！"},
+        {"rank": 2, "title": "系统赋我长生，我熬死了所有人"},
+        {"rank": 3, "title": "开局长生万古，苟到天荒地老"},
+        {"rank": 4, "title": "无人知晓的百年，我成了大帝"},
+        {"rank": 5, "title": "一年抽取一词条，模拟的也可以？"},
+        {"rank": 6, "title": "我都大罗金仙了，你们怎么才武圣"},
+        {"rank": 7, "title": "凡人修仙：我百世轮回成道祖"},
+        {"rank": 8, "title": "从变身少女开始斩妖除魔"},
+        {"rank": 9, "title": "谁把我仙侠游戏退出键扣了？"},
+        {"rank": 10, "title": "反派：我的弟弟是天选之子"}
+      ]
+    },
+    {
+      "id": "fanqie-2026-07-15-western-fantasy",
+      "platform": "fanqie",
+      "chart": "分類閱讀榜",
+      "category": "西方奇幻",
+      "snapshot_date": "2026-07-15",
+      "source_type": "官方排行榜",
+      "official_status": "official",
+      "source_url": "https://fanqienovel.com/rank",
+      "entries": [
+        {"rank": 1, "title": "领主：我在苦痛世界，养成少女"},
+        {"rank": 2, "title": "必死反派的学院地下城生存指南"},
+        {"rank": 3, "title": "灰雾之上"},
+        {"rank": 4, "title": "我在西幻世界独断万古"},
+        {"rank": 5, "title": "异世界：我的人生开了挂！"},
+        {"rank": 6, "title": "早知道不这么玩了！"},
+        {"rank": 7, "title": "巫师：让你学知识，你杀穿万界？"},
+        {"rank": 8, "title": "西幻：我有一本冒险者指南"},
+        {"rank": 9, "title": "满级后，我在异世界当房东"},
+        {"rank": 10, "title": "穿越异世界，我能看见经验条"}
+      ]
+    },
+    {
+      "id": "hjw-2026-07-16-recommended",
+      "platform": "hjw",
+      "chart": "全站推薦",
+      "category": "綜合",
+      "snapshot_date": "2026-07-16",
+      "source_type": "第三方首頁推薦",
+      "official_status": "third_party",
+      "source_url": "withheld:source-pointer",
+      "entries": [
+        {"rank": 1, "title": "造化之王"},
+        {"rank": 2, "title": "仙逆"},
+        {"rank": 3, "title": "万相之王"},
+        {"rank": 4, "title": "苟在女魔头身边偷偷修炼"},
+        {"rank": 5, "title": "恐怖修仙世界"},
+        {"rank": 6, "title": "长青仙尊"},
+        {"rank": 7, "title": "阵问长生"},
+        {"rank": 8, "title": "黄昏分界"},
+        {"rank": 9, "title": "只想躺尸的我被迫修仙"},
+        {"rank": 10, "title": "制皮百年，我成了魔门巨头"}
+      ]
+    },
+    {
+      "id": "czbooks-2026-07-16-featured",
+      "platform": "czbooks",
+      "chart": "精選熱門排行",
+      "category": "綜合",
+      "snapshot_date": "2026-07-16",
+      "source_type": "第三方首頁排行",
+      "official_status": "third_party",
+      "source_url": "withheld:source-pointer",
+      "entries": [
+        {"rank": 1, "title": "我花开后百花杀"},
+        {"rank": 2, "title": "野狗骨头"},
+        {"rank": 3, "title": "谢家的短命鬼长命百岁了"},
+        {"rank": 4, "title": "谁让他修仙的！"},
+        {"rank": 5, "title": "逐玉（侯夫人与杀猪刀）"},
+        {"rank": 6, "title": "和闺蜜嫁进侯府吃瓜看戏"},
+        {"rank": 7, "title": "囚她"},
+        {"rank": 8, "title": "坠落（炽夏）"},
+        {"rank": 9, "title": "阵问长生"},
+        {"rank": 10, "title": "我花开后百花杀（百花杀）"}
+      ]
+    }
+  ],
+  "profiles": [
+    {
+      "title": "没钱修什么仙？",
+      "aliases": ["沒錢修什麼仙？"],
+      "platform": "qidian",
+      "source_work_id": "1042256511",
+      "work_url": "https://www.qidian.com/book/1042256511/",
+      "evidence_grade": "B",
+      "evidence_note": "已取得前五十章範圍與聚合統計，但逐章分析、逐章來源定位與章節筆記尚未寫入持久研究庫，因此不得標為A級。",
+      "access": {
+        "requested": 50,
+        "complete_text_read": 50,
+        "partial_preview": 0,
+        "catalog_titles": 50,
+        "storage": "analysis_only",
+        "authorization_basis": "官方可讀頁面"
+      },
+      "metrics": {
+        "body_characters_nonspace": 174069,
+        "paragraphs": 5216,
+        "dialogue_paragraphs": 1119,
+        "average_characters_per_chapter": 3481,
+        "average_paragraphs_per_chapter": 104,
+        "average_characters_per_paragraph": 33.4,
+        "dialogue_paragraph_ratio": 0.215,
+        "short_paragraph_ratio_le_10": 0.082,
+        "long_paragraph_ratio_ge_60": 0.082
+      },
+      "craft": {
+        "prose_style": ["事件導向", "制度與日常語彙並置", "以具體反應承接荒誕設定"],
+        "writing_methods": ["先讓人物處理眼前麻煩，再沿麻煩釋出世界規則", "將契約、考核、任務與資源限制串成連續推力"],
+        "diction": ["現代口語與制度名詞並用", "少用裝飾性景物，重視行動結果"],
+        "internet_language": ["以梗與反差提高親近感，但集中在人物聲口與情境，不宜無差別移植"],
+        "dialogue_script": ["對話常兼具試探、議價、誤解與信息交換", "短回合後以動作或新條件改變談話權力"],
+        "paragraph_line_rhythm": ["中等段落占主體，短段與長段比例各約百分之八", "不是全篇一句一段；短段主要用於落點、轉折與笑點"],
+        "chapter_openings": ["直接承接上一章問題", "現場對話切入", "聲音或動作切入", "精確時間／地點迅速定位"],
+        "chapter_endings": ["加入具體新變數", "提出契約或邀約", "把考核推到眼前", "揭示對手行動", "以進度、決定或轉場建立下一章"],
+        "cross_chapter_transition": ["章尾先形成可執行的新問題，下一章直接寫後果", "多章承諾與回報相扣，避免每章重新起步"],
+        "strengths": ["事件密度高", "荒誕與物質反應結合", "連載鉤子多由人物選擇自然生長"],
+        "weaknesses": ["首章偏長且信息密", "迷因與粗俗用語對部分題材不合", "少數章尾推力較弱"],
+        "transferable_mechanisms": ["制度語言與荒誕前提反差", "中段持續提供新條件", "用人物的實際得失替代作者評語"]
+      },
+      "reviewed_at": "2026-07-16",
+      "provenance": [
+        {"source_type": "官方正文與目錄", "url": "https://www.qidian.com/book/1042256511/", "range": "第1至50章"}
+      ]
+    },
+    {
+      "title": "穿越庶长兄：嫡弟竟是仙帝转世！",
+      "aliases": [],
+      "platform": "fanqie",
+      "evidence_grade": "B",
+      "access": {
+        "requested": 50,
+        "complete_text_read": 1,
+        "partial_preview": 9,
+        "catalog_titles": 50,
+        "storage": "analysis_only",
+        "authorization_basis": "官方正文、預覽與目錄"
+      },
+      "craft": {
+        "prose_style": ["高情緒、高反應密度", "以身份落差與旁觀者震動強化爽點"],
+        "writing_methods": ["第一章先用高位結果作前閃，再回溯建立起點", "用群體反應替主角成就提供社會證明"],
+        "diction": ["直接、強調式形容較多"],
+        "internet_language": null,
+        "dialogue_script": ["以身份判斷、質疑與驚訝推動信息"],
+        "paragraph_line_rhythm": ["僅可對已讀範圍下結論；整體五十章段落節奏待補"],
+        "chapter_openings": ["前閃展示未來聲望或衝突，再回到事件起點"],
+        "chapter_endings": null,
+        "cross_chapter_transition": ["目錄可見成長與身份揭示節點，但未讀正文不得推論細部技法"],
+        "strengths": ["開局承諾明確", "爽點有旁觀者驗證"],
+        "weaknesses": ["形容詞與震驚反應過密時容易疲勞"],
+        "transferable_mechanisms": ["結果前置", "社會性驗證"]
+      },
+      "reviewed_at": "2026-07-16",
+      "provenance": [
+        {"source_type": "官方正文、預覽與目錄", "url": "https://fanqienovel.com/", "range": "正文第1章；第2至10章預覽；目錄第1至50章"}
+      ]
+    },
+    {
+      "title": "我真不想修仙啊！",
+      "aliases": [],
+      "platform": "fanqie",
+      "evidence_grade": "B",
+      "access": {
+        "requested": 50,
+        "complete_text_read": 1,
+        "partial_preview": 0,
+        "catalog_titles": 50,
+        "storage": "analysis_only",
+        "authorization_basis": "官方正文與目錄"
+      },
+      "craft": {
+        "prose_style": ["輕快喜劇", "以拒絕修仙對撞類型期待"],
+        "writing_methods": ["兩行景物定位後迅速進誤解式對話", "拒絕、生活理由、被迫出發、宗門考核形成連續場景梯"],
+        "diction": ["現代口語，反應直接"],
+        "internet_language": ["可見迷因化語氣與標點傾向；移植時需依人物與作品調性節制"],
+        "dialogue_script": ["靠誤解與反預期回答製造笑點並推進"],
+        "paragraph_line_rhythm": ["已讀首章切換快；五十章分布待補"],
+        "chapter_openings": ["極短景物後立刻進人物衝突"],
+        "chapter_endings": ["以被迫進入下一流程保持推力；其餘章待補"],
+        "cross_chapter_transition": null,
+        "strengths": ["開局快", "人物立場清楚", "笑點服務行動"],
+        "weaknesses": ["迷因標點與語氣若過量，會壓縮角色層次"],
+        "transferable_mechanisms": ["類型期待反轉", "誤解對話", "被迫行動鏈"]
+      },
+      "reviewed_at": "2026-07-16",
+      "provenance": [
+        {"source_type": "官方正文與目錄", "url": "https://fanqienovel.com/", "range": "正文第1章；目錄第1至50章"}
+      ]
+    },
+    {
+      "title": "谁让这个悍匪修仙的！",
+      "aliases": ["誰讓這個悍匪修仙的！"],
+      "platform": "fanqie",
+      "evidence_grade": "B",
+      "access": {
+        "requested": 50,
+        "complete_text_read": 1,
+        "partial_preview": 0,
+        "catalog_titles": 50,
+        "storage": "analysis_only",
+        "authorization_basis": "官方正文與目錄"
+      },
+      "craft": {
+        "prose_style": null,
+        "writing_methods": null,
+        "diction": null,
+        "internet_language": null,
+        "dialogue_script": null,
+        "paragraph_line_rhythm": null,
+        "chapter_openings": null,
+        "chapter_endings": null,
+        "cross_chapter_transition": null,
+        "strengths": null,
+        "weaknesses": null,
+        "transferable_mechanisms": null,
+        "evidence_note": "目前取樣不足，只能確認首章與目錄已取得，不對五十章文風下結論。"
+      },
+      "reviewed_at": "2026-07-16",
+      "provenance": [
+        {"source_type": "官方正文與目錄", "url": "https://fanqienovel.com/", "range": "正文第1章；目錄第1至50章"}
+      ]
+    },
+    {
+      "title": "同学们选武侠仙侠，我选洪荒世界",
+      "aliases": [],
+      "platform": "fanqie",
+      "evidence_grade": "C",
+      "access": {
+        "requested": 50,
+        "complete_text_read": 0,
+        "partial_preview": 0,
+        "catalog_titles": 50,
+        "storage": "metadata_only",
+        "authorization_basis": "官方目錄"
+      },
+      "craft": {
+        "prose_style": null,
+        "writing_methods": ["章名呈現極快的等級與事件進展；這只是目錄信號，不能據此判定正文品質"],
+        "diction": null,
+        "internet_language": null,
+        "dialogue_script": null,
+        "paragraph_line_rhythm": null,
+        "chapter_openings": null,
+        "chapter_endings": null,
+        "cross_chapter_transition": ["第3章地仙、第11章天仙、第22章殺伐、第50章高位節點，顯示進度承諾密集"],
+        "strengths": ["目錄層面的升級信號清楚"],
+        "weaknesses": ["正文未讀，不能判斷升級是否有足夠過程與情緒承載"],
+        "transferable_mechanisms": ["用章名持續提醒近期進度與回報"]
+      },
+      "reviewed_at": "2026-07-16",
+      "provenance": [
+        {"source_type": "官方目錄", "url": "https://fanqienovel.com/", "range": "目錄第1至50章"}
+      ]
+    }
+  ]
+}

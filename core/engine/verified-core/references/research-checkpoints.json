@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.0",
+  "checkpoint_type": "monotonic_research_floor",
+  "description": "These are minimum verified floors. Normal additions may raise counts and endpoints without editing tests; regressions below a floor fail.",
+  "global": {
+    "minimum_analyzed_chapters": 1382,
+    "minimum_immutable_chapter_revisions": 1802,
+    "minimum_eligible_learning_works": 8,
+    "required_leaf_modules": 19
+  },
+  "works": [
+    {
+      "work_id": "corpus-c3ee61747ac6f4a9",
+      "title": "神墓",
+      "minimum_analyzed_chapters": 500,
+      "minimum_continuous_prefix": 500,
+      "minimum_active_aggregate_chapter_end": 500
+    },
+    {
+      "work_id": "corpus-c62600d833559fa8",
+      "title": "诡秘之主",
+      "minimum_analyzed_chapters": 500,
+      "minimum_continuous_prefix": 500,
+      "minimum_active_aggregate_chapter_end": 500
+    },
+    {
+      "work_id": "corpus-c014991315a20a5f",
+      "title": "斗破苍穹",
+      "minimum_analyzed_chapters": 282,
+      "minimum_continuous_prefix": 94,
+      "minimum_active_aggregate_analyzed_chapters": 50,
+      "coverage_mode": "sparse"
+    },
+    {
+      "work_id": "work-5c1e883a5543",
+      "title": "一剑霸天",
+      "minimum_analyzed_chapters": 50,
+      "minimum_continuous_prefix": 50
+    },
+    {
+      "work_id": "work-8fc2d75f36c7",
+      "title": "没钱修什么仙？",
+      "minimum_analyzed_chapters": 50,
+      "minimum_continuous_prefix": 50
+    }
+  ]
+}

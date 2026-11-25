@@ -1,0 +1,17 @@
+{
+  "author": {
+    "name": "Rex蕭"
+  },
+  "description": "統籌不預設類型的小說、novel 與 fiction 企劃、世界觀、設定、人物角色、大綱、章節與場景寫作、續寫、伏筆、審稿與定稿，依使用者要求處理短篇、長篇及超長篇；亦處理小說資料庫、Drive 小說分析、跨領域敘事研究及技法學習覆核。不處理 email、履歷、行政文件或程式碼等非小說工作。",
+  "displayName": "小說工作室",
+  "homepage": "https://github.com/tyu21501/Novel-studio",
+  "license": "Apache-2.0",
+  "name": "novel-studio",
+  "repository": "https://github.com/tyu21501/Novel-studio",
+  "suggestedPrompts": [
+    "我想寫小說",
+    "接入我的小說資料夾",
+    "使用 novel-studio 協調必要角色，規劃、創作、審校並定稿我的小說。"
+  ],
+  "version": "2.9.0-build.h7c921605"
+}

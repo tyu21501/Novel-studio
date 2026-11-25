@@ -1,0 +1,198 @@
+{
+  "schema_version": 1,
+  "rules": [
+    {
+      "rule_id": "generic-craft.growth",
+      "revision": "1",
+      "supersedes_sha256": null,
+      "change_reason": "首次將 format_version=1 候選資料映射至既有規則 schema；不授予研究驗證地位",
+      "evidence_kind": "UNVERIFIED_CANDIDATE",
+      "sources": [
+        {
+          "source_id": "generic-craft.candidate",
+          "locator": "candidate.json#/methods/0",
+          "sha256": "c3e56c1a830f9a20dbf4ea5e19e0702d1da7c18b0e0e0c98b69a137d1f94a3c2"
+        }
+      ],
+      "observation": "參照作品呈現了局部能力成功、合作失誤及工作完成後仍有困惑等不同結果。",
+      "effect_inference": "把不同面向分開，可使人物變化保留層次；此閱讀作用尚未測量。",
+      "scenes": [
+        "growth"
+      ],
+      "prerequisites": [
+        "同一人物跨越可比較的工作或挑戰。"
+      ],
+      "failure_conditions": [
+        "把服從當成熟",
+        "把自評當外部驗收",
+        "把特殊資源全歸努力"
+      ],
+      "variants": [
+        "內在修行以有限感知呈現進展",
+        "共同工作以搭檔回應與現場限制呈現進展"
+      ],
+      "guidance": "分開能力、協作與投入感\n人物做成一件事，究竟改變了哪個面向？\n選定一個可做之事，追蹤它在新限制下如何使用；另記合作方式、投入感與價值選擇。\n未知：跨更長時段的穩定技能遷移；後續是否主動改變策略\n候選所引作品：神墓章序418；我的光影年代章序7,13,21,22,23,24\n章序依研究所用來源檔之章標題出現順序；不同版本可能不同。此包只保留作品及章序，不含原檔、私人定位或可獨立驗證的全文。\n作者指示及有效作品契約優先；可忽略任何建議。\n原始證據未隨包提供；獨立驗證未執行。"
+    },
+    {
+      "rule_id": "generic-craft.delivery",
+      "revision": "1",
+      "supersedes_sha256": null,
+      "change_reason": "首次將 format_version=1 候選資料映射至既有規則 schema；不授予研究驗證地位",
+      "evidence_kind": "UNVERIFIED_CANDIDATE",
+      "sources": [
+        {
+          "source_id": "generic-craft.candidate",
+          "locator": "candidate.json#/methods/1",
+          "sha256": "c3e56c1a830f9a20dbf4ea5e19e0702d1da7c18b0e0e0c98b69a137d1f94a3c2"
+        }
+      ],
+      "observation": "參照作品中，合作可由實物到場收束，也可由文件交付、付費及按條款行動收束。",
+      "effect_inference": "讓交付物進入下一個決定，可使合作價值具體可見；不保證所有讀者具有相同反應。",
+      "scenes": [
+        "delivery"
+      ],
+      "prerequisites": [
+        "交付成果有後續用途。"
+      ],
+      "failure_conditions": [
+        "只用稱讚代替接受者核對",
+        "把定價與日期當履約完成",
+        "交付物此後毫無作用"
+      ],
+      "variants": [
+        "物件到場改變工作可行性",
+        "文件條款改變付款安排"
+      ],
+      "guidance": "追到交付物被使用\n承諾交付之後，成果是否影響下一步？\n追蹤需求、交付、接收與一次使用結果；略去不影響選擇的例行步驟。\n未知：後續履約與最終收益\n候選所引作品：我的光影年代章序3,5；詭秘之主章序227,231,235\n章序依研究所用來源檔之章標題出現順序；不同版本可能不同。此包只保留作品及章序，不含原檔、私人定位或可獨立驗證的全文。\n作者指示及有效作品契約優先；可忽略任何建議。\n原始證據未隨包提供；獨立驗證未執行。"
+    },
+    {
+      "rule_id": "generic-craft.refusal",
+      "revision": "1",
+      "supersedes_sha256": null,
+      "change_reason": "首次將 format_version=1 候選資料映射至既有規則 schema；不授予研究驗證地位",
+      "evidence_kind": "UNVERIFIED_CANDIDATE",
+      "sources": [
+        {
+          "source_id": "generic-craft.candidate",
+          "locator": "candidate.json#/methods/2",
+          "sha256": "c3e56c1a830f9a20dbf4ea5e19e0702d1da7c18b0e0e0c98b69a137d1f94a3c2"
+        }
+      ],
+      "observation": "參照作品同時包含可拒任務的口頭約定，以及另一組人物實際拒接並使委託者轉尋管道的場景。",
+      "effect_inference": "拒絕具有後果時，配角意志能在事件中顯現；不代表整體關係已公平。",
+      "scenes": [
+        "refusal"
+      ],
+      "prerequisites": [
+        "人物掌握服務、資源或准入權。"
+      ],
+      "failure_conditions": [
+        "把口頭公平宣稱當成事實",
+        "用其他人物的拒絕替本案背書",
+        "拒絕立即被無代價抹去"
+      ],
+      "variants": [
+        "接受者提出拒任務條件",
+        "供方評估危險後拒接"
+      ],
+      "guidance": "分開拒絕權與拒絕行為\n角色真正拒絕時，對方是否改變路徑？\n分別追蹤權利約定、實際拒絕、對方反應及後續改路；未發生的環節保持未知。\n未知：口頭拒絕權是否會被實際尊重；拒絕後的長期關係\n候選所引作品：神墓章序418；詭秘之主章序232,233\n章序依研究所用來源檔之章標題出現順序；不同版本可能不同。此包只保留作品及章序，不含原檔、私人定位或可獨立驗證的全文。\n作者指示及有效作品契約優先；可忽略任何建議。\n原始證據未隨包提供；獨立驗證未執行。"
+    },
+    {
+      "rule_id": "generic-craft.consequences",
+      "revision": "1",
+      "supersedes_sha256": null,
+      "change_reason": "首次將 format_version=1 候選資料映射至既有規則 schema；不授予研究驗證地位",
+      "evidence_kind": "UNVERIFIED_CANDIDATE",
+      "sources": [
+        {
+          "source_id": "generic-craft.candidate",
+          "locator": "candidate.json#/methods/3",
+          "sha256": "c3e56c1a830f9a20dbf4ea5e19e0702d1da7c18b0e0e0c98b69a137d1f94a3c2"
+        }
+      ],
+      "observation": "參照作品中的有限服務雖已交付，仍出現追索、程序成本與修復支出。",
+      "effect_inference": "工作範圍與外部後果分開，有助保留因果延續；不必因此否定局部收束。",
+      "scenes": [
+        "consequences"
+      ],
+      "prerequisites": [
+        "已有可追溯的外部行為者或殘餘損失。"
+      ],
+      "failure_conditions": [
+        "每件小事都擴成陰謀",
+        "把預期賠償列為已收",
+        "增加成本卻不影響任何後續選擇"
+      ],
+      "variants": [
+        "合作帶來後續照應",
+        "保密選擇帶來後續負擔"
+      ],
+      "guidance": "追蹤工作終點以外的成本\n局部工作已完成，哪些後果仍需承擔？\n分開已交付、已支出、待回收與外部風險，讓早先選擇在後場產生有依據的影響。\n未知：退款與賠償到帳；未履行義務的後續處理\n候選所引作品：詭秘之主章序225,227,228,229,231,232；我的光影年代章序19,20\n章序依研究所用來源檔之章標題出現順序；不同版本可能不同。此包只保留作品及章序，不含原檔、私人定位或可獨立驗證的全文。\n作者指示及有效作品契約優先；可忽略任何建議。\n原始證據未隨包提供；獨立驗證未執行。"
+    },
+    {
+      "rule_id": "generic-craft.disagreement",
+      "revision": "1",
+      "supersedes_sha256": null,
+      "change_reason": "首次將 format_version=1 候選資料映射至既有規則 schema；不授予研究驗證地位",
+      "evidence_kind": "UNVERIFIED_CANDIDATE",
+      "sources": [
+        {
+          "source_id": "generic-craft.candidate",
+          "locator": "candidate.json#/methods/4",
+          "sha256": "c3e56c1a830f9a20dbf4ea5e19e0702d1da7c18b0e0e0c98b69a137d1f94a3c2"
+        }
+      ],
+      "observation": "參照作品中，分歧後仍可共同活動或保留特定工作；完工後也仍可藉朋友對話承認困惑。",
+      "effect_inference": "共同活動與界線可表現關係續存，無須先解決全部價值衝突。",
+      "scenes": [
+        "disagreement"
+      ],
+      "prerequisites": [
+        "感情或部分合作仍有成立基礎。"
+      ],
+      "failure_conditions": [
+        "把道歉當作已被接受",
+        "把合作當思想一致",
+        "用玩笑抹去未處理傷害"
+      ],
+      "variants": [
+        "共同創作物件後告別",
+        "保留工作關係但拒絕組織歸屬",
+        "向朋友承認未解困惑"
+      ],
+      "guidance": "以仍願意做的事呈現關係\n意見不同時，哪些合作或感情仍然成立？\n寫清楚人物仍願做什麼、拒絕什麼；允許拒絕具體方案卻承認自己需要協助。\n未知：道歉是否被接受；專業協助的聘用與照料交接\n候選所引作品：神墓章序411；我的光影年代章序16,18,23,24\n章序依研究所用來源檔之章標題出現順序；不同版本可能不同。此包只保留作品及章序，不含原檔、私人定位或可獨立驗證的全文。\n作者指示及有效作品契約優先；可忽略任何建議。\n原始證據未隨包提供；獨立驗證未執行。"
+    },
+    {
+      "rule_id": "generic-craft.knowledge",
+      "revision": "1",
+      "supersedes_sha256": null,
+      "change_reason": "首次將 format_version=1 候選資料映射至既有規則 schema；不授予研究驗證地位",
+      "evidence_kind": "UNVERIFIED_CANDIDATE",
+      "sources": [
+        {
+          "source_id": "generic-craft.candidate",
+          "locator": "candidate.json#/methods/5",
+          "sha256": "c3e56c1a830f9a20dbf4ea5e19e0702d1da7c18b0e0e0c98b69a137d1f94a3c2"
+        }
+      ],
+      "observation": "參照作品呈現了求助後的安心與未解除的聯繫，以及對朋友淡化痛苦而私下仍承受發作的差異。",
+      "effect_inference": "資訊差可使人物行動產生不同於本意的代價，並改變讀者對早先語句的理解。",
+      "scenes": [
+        "knowledge"
+      ],
+      "prerequisites": [
+        "前後有可追溯的說法與不同證據，人物具有自身需求。"
+      ],
+      "failure_conditions": [
+        "把讀者知情當成角色知情",
+        "把誤判一律當愚笨",
+        "每次安慰都套用反轉"
+      ],
+      "variants": [
+        "求助產生意外後果",
+        "為安慰朋友而隱去自身痛苦"
+      ],
+      "guidance": "區分安心、知情與客觀效果\n人物相信的結果，與實際發生的結果有何差別？\n分開人物知道、相信、選擇與實際後果，讓後場證據回應前場說法；不強迫當場揭穿。\n未知：真相公開後的協商；知情同意與關係修復\n候選所引作品：詭秘之主章序226,230,231,233,234\n章序依研究所用來源檔之章標題出現順序；不同版本可能不同。此包只保留作品及章序，不含原檔、私人定位或可獨立驗證的全文。\n作者指示及有效作品契約優先；可忽略任何建議。\n原始證據未隨包提供；獨立驗證未執行。"
+    }
+  ]
+}

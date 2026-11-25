@@ -1,0 +1,18 @@
+{
+  "format_version": 1,
+  "files": {
+    "README.txt": {
+      "bytes": 445,
+      "sha256": "33c036a612a1da4a029e1e44fdaa49fcf89dfa9eb0d6fa22ae010c78c02ac8e1"
+    },
+    "candidate.json": {
+      "bytes": 8731,
+      "sha256": "c3e56c1a830f9a20dbf4ea5e19e0702d1da7c18b0e0e0c98b69a137d1f94a3c2"
+    },
+    "summary.txt": {
+      "bytes": 5579,
+      "sha256": "d01b211f973df0c939acfa7f132770056770a36d688fd2836d538899454f7970"
+    }
+  },
+  "excludes_self": true
+}

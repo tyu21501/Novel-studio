@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://novel-studio.local/contracts/recovery-manifest.schema.json",
+  "title": "Studio Recovery Manifest",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "studio_core_version", "task_id", "workspace", "private_content_embedded", "artifact_count", "artifacts"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "studio_core_version": {"type": "string", "minLength": 1},
+    "task_id": {"type": "string", "minLength": 1},
+    "workspace": {"type": "string", "minLength": 1},
+    "private_content_embedded": {"const": false},
+    "artifact_count": {"type": "integer", "minimum": 0},
+    "artifacts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["path", "kind", "size_bytes", "sha256"],
+        "properties": {
+          "path": {"type": "string", "minLength": 1},
+          "kind": {"enum": ["task-brief", "project-contract", "task-contract", "style-contract", "accepted-prose", "canon-snapshot", "story-contract", "planning-contract", "spoiler-boundary", "research-brief", "draft", "canon-delta", "editorial-report", "narrative-evidence", "release-gate", "handoff", "task-state", "recovery-manifest", "tool-report", "other"]},
+          "size_bytes": {"type": "integer", "minimum": 0},
+          "sha256": {"type": "string", "pattern": "^[0-9a-fA-F]{64}$"}
+        }
+      }
+    }
+  }
+}

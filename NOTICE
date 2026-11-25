@@ -1,0 +1,31 @@
+小說工作室（Novel Studio）
+Copyright 2026 Rex蕭
+
+This product includes concepts adapted from Sepia, Copyright (c) 2026 Nanako Tsai,
+under the MIT License. The complete third-party notice is in LICENSES.md.
+
+Source novels referenced by the research data are not distributed with this software. Copyright in
+those works remains with their respective authors and publishers.
+
+The verified engine carries the MIT license text of a third-party project,
+Copyright (c) 2025 Hardik Pandya, at
+engine/verified-core/references/stop-slop-license.txt; see LICENSES.md.
+
+The integration adapters described below are kept only in the maintainer's
+full repository. They are not part of the host package, the core bundle or the
+portable skill.
+
+The source-only integration adapters reference these external projects:
+- Hermes Agent, commit c7fe8502a8d8a71e6e8050e1baaad9321f7cca41:
+  root LICENSE is MIT, Copyright (c) 2025 Nous Research.
+- ainovel-cli, commit 1c4fd8b3f9f2ade663b238cb2bf1ea7ac7d43bcf:
+  root LICENSE contains Apache License 2.0, while README labels it MIT.
+  This upstream inconsistency remains unresolved. This notice records the
+  discrepancy without changing or replacing upstream statements or inferring
+  a new grant, copyright holder, or dual license.
+
+These adapters do not distribute upstream Hermes or ainovel source, binaries,
+dependency packages, or the Go toolchain. A future bridge binary distribution
+needs the original applicable licenses, attribution and notices for its actual
+upstream and linked dependencies, including the Go runtime and standard library.
+See LICENSES.md for the pinned-source findings and dependency inventory.

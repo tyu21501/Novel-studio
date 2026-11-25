@@ -1,0 +1,343 @@
+{
+  "schemaVersion": 1,
+  "authority": "candidate-only",
+  "mode": "sanitized-derivatives",
+  "source": {
+    "repository": "private-upstream:resource-library-source",
+    "commit": "c261397b2309aeb3231fab3c2a42b0e6129339d8",
+    "tree": "c261397b2309aeb3231fab3c2a42b0e6129339d8",
+    "trackedFileCount": 47,
+    "fetchedAt": "2026-08-12"
+  },
+  "classification": {
+    "directCopies": 0,
+    "sanitizedInputs": 36,
+    "superseded": 3,
+    "isolated": 8,
+    "projectFilesExcluded": 7,
+    "parallelInstructionFilesNotActivated": 7
+  },
+  "sourceBreakdown": {
+    "knowledge": 16,
+    "legacyInstructionFiles": 7,
+    "projectFiles": 7,
+    "genericTemplates": 6,
+    "scripts": 8,
+    "rootAndReleaseMetadata": 3
+  },
+  "sanitizedSourceBlobs": [
+    {
+      "id": "knowledge-00",
+      "blobSha1": "c261397b2309aeb3231fab3c2a42b0e6129339d8"
+    },
+    {
+      "id": "knowledge-01",
+      "blobSha1": "c261397b2309aeb3231fab3c2a42b0e6129339d8"
+    },
+    {
+      "id": "knowledge-02",
+      "blobSha1": "c261397b2309aeb3231fab3c2a42b0e6129339d8"
+    },
+    {
+      "id": "knowledge-03",
+      "blobSha1": "c261397b2309aeb3231fab3c2a42b0e6129339d8"
+    },
+    {
+      "id": "knowledge-04",
+      "blobSha1": "c261397b2309aeb3231fab3c2a42b0e6129339d8"
+    },
+    {
+      "id": "knowledge-05",
+      "blobSha1": "c261397b2309aeb3231fab3c2a42b0e6129339d8"
+    },
+    {
+      "id": "knowledge-06",
+      "blobSha1": "c261397b2309aeb3231fab3c2a42b0e6129339d8"
+    },
+    {
+      "id": "knowledge-07",
+      "blobSha1": "c261397b2309aeb3231fab3c2a42b0e6129339d8"
+    },
+    {
+      "id": "knowledge-08",
+      "blobSha1": "c261397b2309aeb3231fab3c2a42b0e6129339d8"
+    },
+    {
+      "id": "knowledge-09",
+      "blobSha1": "c261397b2309aeb3231fab3c2a42b0e6129339d8"
+    },
+    {
+      "id": "knowledge-10",
+      "blobSha1": "c261397b2309aeb3231fab3c2a42b0e6129339d8"
+    },
+    {
+      "id": "knowledge-11",
+      "blobSha1": "c261397b2309aeb3231fab3c2a42b0e6129339d8"
+    },
+    {
+      "id": "knowledge-12",
+      "blobSha1": "c261397b2309aeb3231fab3c2a42b0e6129339d8"
+    },
+    {
+      "id": "knowledge-13",
+      "blobSha1": "c261397b2309aeb3231fab3c2a42b0e6129339d8"
+    },
+    {
+      "id": "knowledge-14",
+      "blobSha1": "c261397b2309aeb3231fab3c2a42b0e6129339d8"
+    },
+    {
+      "id": "knowledge-15",
+      "blobSha1": "c261397b2309aeb3231fab3c2a42b0e6129339d8"
+    },
+    {
+      "id": "skill-architect",
+      "blobSha1": "c261397b2309aeb3231fab3c2a42b0e6129339d8"
+    },
+    {
+      "id": "skill-editor",
+      "blobSha1": "c261397b2309aeb3231fab3c2a42b0e6129339d8"
+    },
+    {
+      "id": "skill-lore",
+      "blobSha1": "c261397b2309aeb3231fab3c2a42b0e6129339d8"
+    },
+    {
+      "id": "skill-proofreader",
+      "blobSha1": "c261397b2309aeb3231fab3c2a42b0e6129339d8"
+    },
+    {
+      "id": "skill-reader",
+      "blobSha1": "c261397b2309aeb3231fab3c2a42b0e6129339d8"
+    },
+    {
+      "id": "skill-writer",
+      "blobSha1": "c261397b2309aeb3231fab3c2a42b0e6129339d8"
+    },
+    {
+      "id": "template-project",
+      "blobSha1": "c261397b2309aeb3231fab3c2a42b0e6129339d8"
+    },
+    {
+      "id": "template-world",
+      "blobSha1": "c261397b2309aeb3231fab3c2a42b0e6129339d8"
+    },
+    {
+      "id": "template-character",
+      "blobSha1": "c261397b2309aeb3231fab3c2a42b0e6129339d8"
+    },
+    {
+      "id": "template-foreshadowing",
+      "blobSha1": "c261397b2309aeb3231fab3c2a42b0e6129339d8"
+    },
+    {
+      "id": "template-series",
+      "blobSha1": "c261397b2309aeb3231fab3c2a42b0e6129339d8"
+    },
+    {
+      "id": "template-unit",
+      "blobSha1": "c261397b2309aeb3231fab3c2a42b0e6129339d8"
+    },
+    {
+      "id": "script-analyze",
+      "blobSha1": "c261397b2309aeb3231fab3c2a42b0e6129339d8"
+    },
+    {
+      "id": "script-check",
+      "blobSha1": "c261397b2309aeb3231fab3c2a42b0e6129339d8"
+    },
+    {
+      "id": "script-export",
+      "blobSha1": "c261397b2309aeb3231fab3c2a42b0e6129339d8"
+    },
+    {
+      "id": "script-catalog",
+      "blobSha1": "c261397b2309aeb3231fab3c2a42b0e6129339d8"
+    },
+    {
+      "id": "script-stats",
+      "blobSha1": "c261397b2309aeb3231fab3c2a42b0e6129339d8"
+    },
+    {
+      "id": "script-scaffold",
+      "blobSha1": "c261397b2309aeb3231fab3c2a42b0e6129339d8"
+    },
+    {
+      "id": "script-lore",
+      "blobSha1": "c261397b2309aeb3231fab3c2a42b0e6129339d8"
+    },
+    {
+      "id": "source-readme",
+      "blobSha1": "c261397b2309aeb3231fab3c2a42b0e6129339d8"
+    }
+  ],
+  "outputs": [
+    {
+      "path": ".agents/skills/novel-studio/references/source-derived/reader-feedback-and-serial-planning.md",
+      "sha256": "014db4b0a34b03f6c4cae13613e997deffadfc31aea9e9bf5c9b00cd8854e0be",
+      "derivedFrom": [
+        "knowledge-00",
+        "knowledge-03",
+        "knowledge-04",
+        "knowledge-05",
+        "knowledge-07",
+        "skill-editor",
+        "skill-reader",
+        "skill-writer",
+        "source-readme"
+      ],
+      "reason": "Retains reader-friction and long-form planning questions while removing universal formulas and fabricated audience metrics."
+    },
+    {
+      "path": ".agents/skills/novel-studio/references/source-derived/market-and-platform-lenses.md",
+      "sha256": "e130fb7059be9981ecf788198c948e6af795b02377ce4f3c572293947f30a9d5",
+      "derivedFrom": [
+        "knowledge-01",
+        "knowledge-02",
+        "knowledge-06",
+        "script-catalog"
+      ],
+      "reason": "Converts stale ranking claims into dated research questions and routes factual work to the verified engine."
+    },
+    {
+      "path": ".agents/skills/novel-studio/references/source-derived/character-psychology-and-relationships.md",
+      "sha256": "47d5cc994f8f9320610b5b357e313223b55845930597e64e2dc896880f78eba9",
+      "derivedFrom": [
+        "knowledge-08",
+        "knowledge-14",
+        "knowledge-15",
+        "skill-reader"
+      ],
+      "reason": "Keeps fictional characterization lenses while rejecting diagnosis, fake precision, stereotyping, and actionable real-world coercion."
+    },
+    {
+      "path": ".agents/skills/novel-studio/references/source-derived/myth-occult-and-strategy-lenses.md",
+      "sha256": "bd4b066e262ca0be4570b0410ad3452d82ec5b13de445963ed92719c5d4edb4c",
+      "derivedFrom": [
+        "knowledge-09",
+        "knowledge-10",
+        "knowledge-11"
+      ],
+      "reason": "Treats symbolic traditions as contextual cultural or fictional material and marks real-world claims for verification."
+    },
+    {
+      "path": ".agents/skills/novel-studio/references/source-derived/action-and-progression-systems.md",
+      "sha256": "617c4bab2bd7bdca2182ea8e065354da78c83675be7fe4478d91677f467da646",
+      "derivedFrom": [
+        "knowledge-12",
+        "knowledge-13",
+        "skill-architect",
+        "skill-writer"
+      ],
+      "reason": "Generalizes action causality, spatial continuity, ability costs, and progression without genre or numeric defaults."
+    },
+    {
+      "path": ".agents/skills/novel-studio/assets/project-template/canon/PROJECT_BRIEF.md",
+      "sha256": "004fb6ed3c368878e65fc93597aae3d80fe75683a0213ab08e3bcf4025f05c2c",
+      "derivedFrom": [
+        "template-project",
+        "skill-architect"
+      ],
+      "reason": "Replaces platform and story-specific assumptions with sourced status and revision fields."
+    },
+    {
+      "path": ".agents/skills/novel-studio/assets/project-template/canon/WORLD_SYSTEM.md",
+      "sha256": "8b5af747452229e9c4a1d1b3488df134582f11868de3f5cf6597ebb8c432aeb7",
+      "derivedFrom": [
+        "template-world",
+        "skill-lore"
+      ],
+      "reason": "Makes special mechanics optional and records limits, costs, knowledge, and continuity."
+    },
+    {
+      "path": ".agents/skills/novel-studio/assets/project-template/canon/CHARACTERS.md",
+      "sha256": "f0c1297399690128c810e111adcbca53a0f9d0dd1f5ec3508bb9a4bca1381e57",
+      "derivedFrom": [
+        "template-character",
+        "skill-proofreader",
+        "skill-lore"
+      ],
+      "reason": "Removes demographic and genre assumptions while retaining goals, voice, state, and knowledge boundaries."
+    },
+    {
+      "path": ".agents/skills/novel-studio/assets/project-template/canon/FORESHADOWING.md",
+      "sha256": "89ed8c804b9ea7df2a37da883e866984fe4c062101f27b3397cff6ddbd6ff80e",
+      "derivedFrom": [
+        "template-foreshadowing",
+        "script-lore"
+      ],
+      "reason": "Adds explicit lifecycle states and machine-readable hook and resolve identifiers."
+    },
+    {
+      "path": ".agents/skills/novel-studio/assets/project-template/outlines/SERIES_ARC.md",
+      "sha256": "68eb3658713e988cfdb503703b262f958ffd875165c3ba2d7a558d5780968b8c",
+      "derivedFrom": [
+        "template-series",
+        "knowledge-05"
+      ],
+      "reason": "Supports variable-length narrative units without a fixed unit count, genre arc, or ending."
+    },
+    {
+      "path": ".agents/skills/novel-studio/assets/project-template/outlines/VOLUME_PLAN.md",
+      "sha256": "8420cdea2d93501af65d2c70e7321c73afe13463e871791afb9bca04c3c81356",
+      "derivedFrom": [
+        "template-unit",
+        "script-analyze",
+        "script-check",
+        "script-export",
+        "script-stats",
+        "script-scaffold"
+      ],
+      "reason": "Generalizes long-form unit planning and records state changes without fixed chapter shape or length."
+    }
+  ],
+  "toolingTransformation": {
+    "targetPath": ".agents/skills/novel-studio/scripts/novel_agents.py",
+    "materializedSha256": "02156d79ac3bc97c331ef4831901228d77d0464d74008b631b280a6832557caf",
+    "derivedFrom": [
+      "script-analyze",
+      "script-check",
+      "script-export",
+      "script-stats",
+      "script-scaffold",
+      "script-lore"
+    ],
+    "retainedMechanisms": [
+      "objective-text-signals",
+      "hook-resolve-validation",
+      "natural-order-export",
+      "external-project-initialization"
+    ],
+    "removedMechanisms": [
+      "predictive-reader-percentages",
+      "fixed-title",
+      "fixed-author",
+      "absolute-user-paths",
+      "unverified-health-score"
+    ]
+  },
+  "isolation": {
+    "projectContentMaterialized": false,
+    "legacySkillsActivated": false,
+    "historicalRankingClaimsTrusted": false,
+    "realWorldPsychologyOrMedicalClaimsTrusted": false
+  },
+  "licenseStatus": "unresolved-repository-wide",
+  "distributionProjection": {
+    "schema": "novel-studio-distribution-projection/1",
+    "distribution_projection": true,
+    "availability": "MAINTAINER_ONLY_NOT_BUNDLED",
+    "withheldTopLevelKeyCount": 0,
+    "withheldHistoryEntryCount": 0,
+    "rewrittenFields": [
+      "source.repository",
+      "source.pins",
+      "sanitizedSourceBlobs[].blobSha1"
+    ],
+    "resolve": [
+      "本檔是分發投影：維護倉庫的上游位址以中性代稱取代，維護歷史與只供維護倉庫使用的清單不隨包散布。",
+      "紀錄裡互相指向的雜湊，依本安裝包實際附帶的位元組重算；目前分發位元組以 INSTALL-MANIFEST.json 為準。",
+      "原始紀錄由維護者保管；本包不提供存取權，也不能據此重新核對維護倉庫的歷史。"
+    ]
+  }
+}

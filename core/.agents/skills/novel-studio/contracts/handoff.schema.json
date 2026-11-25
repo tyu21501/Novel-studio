@@ -1,0 +1,327 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://novel-studio.local/contracts/handoff.schema.json",
+  "title": "Novel Studio 角色交接契約",
+  "description": "記錄角色間可追溯、具 revision 且不會暗中升格 canon 的交接。",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "handoff_id",
+    "task_id",
+    "from_role",
+    "to_role",
+    "primary_mode",
+    "status",
+    "contract_revisions",
+    "inputs",
+    "outputs",
+    "canon_delta",
+    "checks",
+    "blockers",
+    "next_action"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "handoff_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "task_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "from_role": {
+      "$ref": "#/$defs/role"
+    },
+    "to_role": {
+      "oneOf": [
+        {
+          "$ref": "#/$defs/role"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "primary_mode": {
+      "enum": [
+        "setting-room",
+        "drafting",
+        "developmental-review",
+        "line-copy-edit",
+        "finalization"
+      ]
+    },
+    "status": {
+      "enum": [
+        "ready",
+        "needs-decision",
+        "blocked",
+        "completed"
+      ]
+    },
+    "contract_revisions": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "project",
+        "task"
+      ],
+      "properties": {
+        "project": {
+          "$ref": "#/$defs/nullableRevision"
+        },
+        "task": {
+          "$ref": "#/$defs/revision"
+        },
+        "story": {
+          "$ref": "#/$defs/nullableRevision"
+        },
+        "canon_snapshot": {
+          "$ref": "#/$defs/nullableRevision"
+        }
+      }
+    },
+    "inputs": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/artifact"
+      }
+    },
+    "outputs": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/artifact"
+      }
+    },
+    "canon_delta": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/canonDelta"
+      }
+    },
+    "checks": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/check"
+      }
+    },
+    "blockers": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/blocker"
+      }
+    },
+    "next_action": {
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "$defs": {
+    "projectRelativePath": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^(?![A-Za-z]:)(?![/\\\\])(?![Ff][Ii][Ll][Ee]:)(?!.*(?:^|[/\\\\])\\.\\.(?:[/\\\\]|$)).+$"
+    },
+    "role": {
+      "enum": [
+        "canon-steward",
+        "corpus-curator",
+        "craft-synthesizer",
+        "director",
+        "editor",
+        "evidence-reviewer",
+        "novel-analyst",
+        "reader-qa",
+        "research-analyst",
+        "scene-writer",
+        "story-architect"
+      ]
+    },
+    "revision": {
+      "type": "string",
+      "minLength": 1
+    },
+    "nullableRevision": {
+      "oneOf": [
+        {
+          "$ref": "#/$defs/revision"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "artifact": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "path",
+        "kind",
+        "revision",
+        "authority",
+        "required"
+      ],
+      "properties": {
+        "path": {
+          "$ref": "#/$defs/projectRelativePath"
+        },
+        "kind": {
+          "enum": [
+            "task-brief",
+            "project-contract",
+            "task-contract",
+            "style-contract",
+            "accepted-prose",
+            "canon-snapshot",
+            "story-contract",
+            "planning-contract",
+            "spoiler-boundary",
+            "research-brief",
+            "draft",
+            "canon-delta",
+            "editorial-report",
+            "narrative-evidence",
+            "release-gate",
+            "handoff",
+            "tool-report",
+            "other"
+          ]
+        },
+        "revision": {
+          "$ref": "#/$defs/nullableRevision"
+        },
+        "authority": {
+          "enum": [
+            "user-explicit",
+            "frozen-text",
+            "project-hard",
+            "approved-plan",
+            "soft-candidate",
+            "generic-method",
+            "research-evidence",
+            "generated-output"
+          ]
+        },
+        "required": {
+          "type": "boolean"
+        }
+      }
+    },
+    "canonDelta": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "delta_id",
+        "operation",
+        "target",
+        "summary",
+        "status",
+        "authority_refs",
+        "requires_user_decision"
+      ],
+      "properties": {
+        "delta_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "operation": {
+          "enum": [
+            "add",
+            "update",
+            "retcon",
+            "remove"
+          ]
+        },
+        "target": {
+          "type": "string",
+          "minLength": 1
+        },
+        "summary": {
+          "type": "string",
+          "minLength": 1
+        },
+        "status": {
+          "enum": [
+            "proposed",
+            "accepted",
+            "rejected",
+            "needs-decision"
+          ]
+        },
+        "authority_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "requires_user_decision": {
+          "type": "boolean"
+        }
+      }
+    },
+    "check": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "gate_id",
+        "status",
+        "evidence_refs"
+      ],
+      "properties": {
+        "gate_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "status": {
+          "enum": [
+            "pass",
+            "fail",
+            "not-applicable",
+            "not-run"
+          ]
+        },
+        "evidence_refs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "notes": {
+          "type": "string"
+        }
+      }
+    },
+    "blocker": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "code",
+        "summary",
+        "owner",
+        "requires_user_input"
+      ],
+      "properties": {
+        "code": {
+          "type": "string",
+          "minLength": 1
+        },
+        "summary": {
+          "type": "string",
+          "minLength": 1
+        },
+        "owner": {
+          "$ref": "#/$defs/role"
+        },
+        "requires_user_input": {
+          "type": "boolean"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "projectId": "replace-me",
+  "title": "Untitled novel",
+  "author": null,
+  "language": "zh-Hant-TW",
+  "paths": {
+    "canon": "canon",
+    "outlines": "outlines",
+    "chapters": "chapters",
+    "reviews": "reviews",
+    "exports": "exports",
+    "foreshadowingLedger": "canon/FORESHADOWING.md",
+    "stateLedger": ".studio/PROJECT_STATE.json",
+    "styleContract": "STYLE_CONTRACT.md"
+  },
+  "writingContract": {
+    "status": "provisional",
+    "source": "system-default-until-user-confirmed",
+    "chapterLength": {
+      "mode": "adaptive",
+      "targetCharacters": null,
+      "minimumCharacters": null,
+      "minimumIsHardGate": false
+    },
+    "structure": {
+      "mode": "adaptive",
+      "threeWaveAvailable": true,
+      "threeWaveRequired": false
+    },
+    "punctuation": {
+      "dialogueQuotes": "corner-brackets",
+      "emDash": "project-defined",
+      "ellipsis": "fullwidth-six-dot"
+    },
+    "marketLens": "on-demand",
+    "hardRules": []
+  },
+  "statePolicy": {
+    "foreshadowingRegistry": "foreshadowingLedger",
+    "stateLedgerForeshadowing": "derived-only-after-canon-steward-approval"
+  }
+}

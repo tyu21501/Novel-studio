@@ -1,0 +1,26 @@
+{
+  "positive": [
+    "幫我寫一部修仙小說",
+    "設計這部小說的世界觀與限制",
+    "續寫上一章並維持角色個性",
+    "規劃前三十章大綱",
+    "重做主角的角色弧",
+    "替這一章埋下可回收伏筆",
+    "檢查五章的連續性和時間線",
+    "審稿這段小說的節奏與因果",
+    "把這段改成自然的臺灣繁中小說文字",
+    "設計網路小說的連載節奏",
+    "Help me outline a fantasy novel",
+    "Continue this fiction chapter without breaking canon"
+  ],
+  "negative": [
+    "幫我寫一封請假 Email",
+    "幫我修改履歷",
+    "整理行政會議紀錄",
+    "寫一個 Python 爬蟲程式碼",
+    "分析這份 Excel",
+    "幫我做一般商品文案",
+    "幫我寫公司公告",
+    "Explain this JavaScript error"
+  ]
+}

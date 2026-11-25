@@ -1,0 +1,347 @@
+{
+  "schemaVersion": 1,
+  "authority": "candidate-only",
+  "mode": "clean-room-mechanism-adaptation",
+  "source": {
+    "repository": "https://github.com/Nanako0129/sepia.git",
+    "sourceStatus": "merged-pull-request-head",
+    "pullRequest": "https://github.com/Nanako0129/sepia/pull/7",
+    "commit": "b5a70677e8cd2ef6eaff828d12ad5ade9eaedc68",
+    "tree": "384b6c3f9367d8973a837e8a00668cc5f9e8a5a1",
+    "baseMainCommit": "1910b80f131292de5e232bebd5fbd77844d5a90e",
+    "baseMainTree": "0e648880d353acc3f8d95c0c5ee5821126c8c65a",
+    "mergeCommit": "fbeaa77fe79d295a5288cfe9b91aa8bcc296b1da",
+    "mergedAt": "2026-08-30T08:29:53Z",
+    "currentMainCommitAtReview": "4c8d782f89a6518c0da6c24d5a466733db5ef7ab",
+    "currentMainTreeAtReview": "5381a098f364bf7e35d99c07f1ffc84996364312",
+    "license": {
+      "spdx": "MIT",
+      "copyright": "Copyright (c) 2026 Nanako Tsai",
+      "blobSha": "8168a989db907a10605f36aff7a70b6f45c75a0c",
+      "sha256": "7d3d6cf8de8f5ffe1b161b86c35e7286cfacf7f55d17b2a5c52efdad21a79df3",
+      "notice": "LICENSES.md section 4"
+    },
+    "fetchedAt": "2026-08-30",
+    "reviewedAt": "2026-08-30T15:43:00Z"
+  },
+  "upstreamReview": {
+    "evidenceIntegrityPullRequest": {
+      "url": "https://github.com/Nanako0129/sepia/pull/7",
+      "headCommit": "b5a70677e8cd2ef6eaff828d12ad5ade9eaedc68",
+      "headTree": "384b6c3f9367d8973a837e8a00668cc5f9e8a5a1",
+      "stateAtReview": "closed",
+      "mergedAtReview": true,
+      "mergeCommit": "fbeaa77fe79d295a5288cfe9b91aa8bcc296b1da",
+      "mergedAt": "2026-08-30T08:29:53Z",
+      "updatedAt": "2026-08-30T10:48:45Z"
+    },
+    "boundedEvaluationPullRequest": {
+      "url": "https://github.com/Nanako0129/sepia/pull/8",
+      "headCommit": "4b110a638febb5b0ef0b6520d42254ab185c08e8",
+      "headTree": "e3c526920da22b0c2a06aca8c5683717d44813fc",
+      "stateAtReview": "closed",
+      "mergedAtReview": false,
+      "updatedAt": "2026-08-30T10:48:45Z",
+      "roleAtReview": "historical-evaluation-reference-excluded-from-active-stack"
+    },
+    "operationEntryPullRequest": {
+      "url": "https://github.com/Nanako0129/sepia/pull/10",
+      "headCommit": "206f765adae5cb8907f9bcd619c5c3ba2c95c07a",
+      "headTree": "2fb02093436c78f09ea21bfddc1469b6db193ea3",
+      "stateAtReview": "closed",
+      "mergedAtReview": true,
+      "mergeCommit": "367da8b9114987069f6efc442b293d7a9afed83d",
+      "mergedAt": "2026-08-30T08:30:45Z",
+      "updatedAt": "2026-08-30T10:48:44Z",
+      "integrationDecision": "inspected-not-imported-operation-wrappers-map-to-existing-novel-studio-modes"
+    },
+    "githubCheckRunsObservedByPullRequest": {
+      "7": 0,
+      "8": 0,
+      "10": 0
+    },
+    "currentMainAtReview": {
+      "commit": "4c8d782f89a6518c0da6c24d5a466733db5ef7ab",
+      "tree": "5381a098f364bf7e35d99c07f1ffc84996364312",
+      "openPullRequestsObserved": 0
+    },
+    "upstreamStackStatus": "pr-7-and-pr-10-merged-pr-8-and-pr-9-closed-unmerged-no-open-pull-requests-at-review"
+  },
+  "latestUpstreamReview": {
+    "reviewedAt": "2026-08-31T15:51:00Z",
+    "currentMainCommit": "361e82e220c324017b34aa9bb80933ca383b934d",
+    "currentMainTree": "03469712428d340d85eb303a797e7e0b86d13c84",
+    "releaseTag": "v0.4.0",
+    "releaseCommit": "94f6dc2fc1eaff50570e735f2ae397eedbd49782",
+    "releaseTree": "03bdbff8016f97681cbe92718bacf5d1cf667b7e",
+    "releasePublishedAt": "2026-08-31T06:55:11Z",
+    "voiceCompositionPullRequest": "https://github.com/Nanako0129/sepia/pull/15",
+    "voiceCompositionMergedAt": "2026-08-31T06:45:59Z",
+    "installDocsPullRequest": "https://github.com/Nanako0129/sepia/pull/18",
+    "installDocsMergedAt": "2026-08-31T12:36:37Z",
+    "openPullRequestAtReview": "https://github.com/Nanako0129/sepia/pull/19",
+    "openPullRequestScope": "documentation-only-simplified-chinese-readme",
+    "sourceCoreReferenceBlobsCompared": 10,
+    "sourceCoreReferenceBlobsUnchanged": 10,
+    "sourceCoreReferenceBlobsChanged": false,
+    "sourceEntrySkillChangedAfterPinnedSource": true,
+    "activationMetadataImported": false,
+    "githubActionsRunsObserved": 0,
+    "integrationDecision": "retain-pinned-clean-room-mechanisms; do-not-import-experimental-voice-skill-or-installation-entrypoints"
+  },
+  "classification": {
+    "directCopies": 0,
+    "activatedSkills": 0,
+    "activatedWorkflows": 0,
+    "cleanRoomOutputs": 3
+  },
+  "integrationWiringMaintenance": [],
+  "retainedMechanisms": [
+    "diagnose-deepest-layer-first",
+    "paragraph-lead-evidence-packet",
+    "question-under-discussion-review",
+    "middle-section-texture-observation",
+    "quote-backed-findings",
+    "not-applicable-and-overcorrection-handling",
+    "false-positive-whitelist",
+    "four-operations-mapped-to-existing-novel-studio-modes",
+    "typed-narrative-evidence-lifecycle-artifact",
+    "trusted-task-contract-hash-policy-binding"
+  ],
+  "excludedMechanisms": [
+    "second-skill-entry",
+    "separate-operation-wrapper-skills",
+    "implicit-invocation",
+    "plugin-and-workflow-activation",
+    "authorship-detection-claims",
+    "aggregate-drift-score",
+    "fixed-revision-thresholds",
+    "model-fingerprint-rules",
+    "english-vocabulary-ban-list",
+    "mandatory-human-leaning-moves",
+    "professional-prose-domain-routes",
+    "experimental-voice-skill-composition-interface",
+    "generic-agent-installation-entrypoints"
+  ],
+  "outputs": [
+    {
+      "path": ".agents/skills/novel-studio/references/narrative-naturalness.md",
+      "sha256": "e8e793b155fd8ccc55fc5d29743c2ef8f0622008559cbf6cbf2681e786a12c61",
+      "reason": "Contract-neutral editorial protocol using bounded evidence and manual semantic review."
+    },
+    {
+      "path": "scripts/anti_ai_style_validator.py",
+      "sha256": "bf0b3d43318e53d35107c40849bb2d64d5ee66eb4f9745004554973dd5429924",
+      "reason": "Adds a non-predictive structural-discourse evidence packet while preserving the existing API."
+    },
+    {
+      "path": ".agents/skills/novel-studio/contracts/narrative-evidence.schema.json",
+      "sha256": "83d8cd7588160a3a2970a876cda9bd7b571034cc398cebdb6a7ab6e42d52c308",
+      "reason": "Defines a closed, source-text-free lifecycle artifact with candidate, context and trusted task-contract bindings."
+    }
+  ],
+  "integrationWiring": [
+    {
+      "path": "runtime/studio/reader_trust.py",
+      "sha256": "9a178a48f52738f2c06d1b70a6e00ee41f18cd3d2b2c397c9ae9460c74689807"
+    },
+    {
+      "path": "runtime/studio/final_export.py",
+      "sha256": "31645cfd589dbeaa93b0d0b8f260cb98a363e43e881bff73ec8eb0ae0bcc3d3c"
+    },
+    {
+      "path": ".agents/skills/novel-studio/contracts/release-gate.schema.json",
+      "sha256": "b2bbb3d21f64040657dac13c64cdf40f6ffec73322a3c80c372007334bd08e09"
+    },
+    {
+      "path": ".agents/skills/novel-studio/references/reader-finalization.md",
+      "sha256": "2122c9fd82cb8522369a34f37b5374f42795ed96a59f5699dde3d4eee70df374"
+    },
+    {
+      "path": ".agents/skills/novel-studio/references/roles/reader-qa.md",
+      "sha256": "2e607826fc5840c54c84c85e57121750826e3321bcefaeaf0c49401a9e3abfeb"
+    },
+    {
+      "path": "scripts/portable_package.py",
+      "sha256": "a50348e7d4432689c5d40f234bd12fd0913692a529589c273b547bcbb937b3de"
+    },
+    {
+      "path": "tests/test_reader_final_export_v3.py",
+      "sha256": "96cf0ec46d3d1bd262faeec8f1cf0c6f32b7b90addd458a3cd340d6d749f31a4"
+    },
+    {
+      "path": "runtime/studio/tests/test_task_lifecycle_v280.py",
+      "sha256": "345c34a9a6d9ca47f2b76837f8f07c138e3c01fe1cf8abe4d8d98716104a4244"
+    },
+    {
+      "path": "runtime/mcp/server.py",
+      "sha256": "c00bd7e172d5be3613eff388d064660cd0e699053698b555eef36e4c0c589cf4"
+    },
+    {
+      "path": "runtime/studio/file_exchange.py",
+      "sha256": "2c7264ad2e73c660a5b40b4fd3a9608e01d6442348346ae62264253cc50a6bcc"
+    },
+    {
+      "path": "runtime/studio/task_lock.py",
+      "sha256": "63d529a63b064ab48881e48634ca3affe47139f855b110e333602e708d4dc83c"
+    },
+    {
+      "path": ".agents/skills/novel-studio/contracts/file-exchange.schema.json",
+      "sha256": "d50e57687a6742918d2b2af9b99362f75942811448e5152eadc6d7a676364ea2"
+    },
+    {
+      "path": ".agents/skills/novel-studio/contracts/task-state.schema.json",
+      "sha256": "961551efd90ce0d1f8c4a136d7403317579d626e41ddae092daceb8acd226a4b"
+    },
+    {
+      "path": "tests/test_file_exchange_v3.py",
+      "sha256": "a5d358076218507eeca6d6b162d3cdc4118b60dae8ecd1cad9a13b62db88ba89"
+    },
+    {
+      "path": "SKILL.md",
+      "sha256": "660bd6c63ac0a7cfb567fbbc7d830c7dfbf4a9b71e35129e54756a43d0e8d519"
+    },
+    {
+      "path": ".agents/skills/novel-studio/references/routing.md",
+      "sha256": "2187bd85067835b87ebdb4aa5b5564a9bb6470c35dd432dfc1ad1237b23e52eb"
+    },
+    {
+      "path": ".agents/skills/novel-studio/references/roles/editor.md",
+      "sha256": "ef6d929a0d35d4d344f3333f69fadb4324e1587b4d560b4495a62670dea0b222"
+    },
+    {
+      "path": ".agents/skills/novel-studio/references/roles/story-architect.md",
+      "sha256": "dbf661fde3657fab1a2baaeeefc1be945ee8a818e71369040c1eb7e61d95a308"
+    },
+    {
+      "path": ".agents/skills/novel-studio/references/roles/research-analyst.md",
+      "sha256": "21bb41bdb95df0665fb0b1960c75ad02cce8622b09c06bb53d6ce23c20391d4f"
+    },
+    {
+      "path": "LICENSES.md",
+      "sha256": "3ae66a437a456fb2e5c744e5338fb55a973146ee4ea895c6e5d34ec36bdbc0fd"
+    },
+    {
+      "path": "README.md",
+      "sha256": "fa16a647d948c18b7121742454ee0c7c2a6351385d6c365c0516ea8140ad7cfb"
+    },
+    {
+      "path": "runtime/studio/tests/test_zh_tw_localization_v266.py",
+      "sha256": "d8f1ae0651383a53370fd34b7edceaa90bf2be3d1a25c6c0c30a3deffd73f5e3"
+    },
+    {
+      "path": "scripts/novel_studio_zh_tw.py",
+      "sha256": "78eaaaafb2a06ab672dc314d005c7851271a1fdf72bf3e28211f4fac4bda58ca"
+    },
+    {
+      "path": "scripts/runtime_integrity_check.py",
+      "sha256": "74ed216ea1b51ebbc8b93865e34c72fdb79d82bd6995ce05603ce0d43d98ecc5"
+    },
+    {
+      "path": "tests/test_novel_craft_and_editing.py",
+      "sha256": "7ea89173e52daa11faa15f4251d2c50544c575d9a4893fa3e5dbba9520794558"
+    },
+    {
+      "path": "tests/test_runtime_integrity_v22.py",
+      "sha256": "6f1148f2976c0fb78216db14a97212770f63a78d2f0b51f56a5b75d74251b720"
+    },
+    {
+      "path": ".agents/skills/novel-studio/contracts/handoff.schema.json",
+      "sha256": "a35b80f0ab13ef9ecd23038769bbe578b3f62a155aa2db8c13c2d525516688e4"
+    },
+    {
+      "path": ".agents/skills/novel-studio/contracts/recovery-manifest.schema.json",
+      "sha256": "024ca75f913c8350fceaeab6fa9dd72f737f82381a5e41086e91f87ac64318ca"
+    },
+    {
+      "path": ".agents/skills/novel-studio/contracts/task-brief.schema.json",
+      "sha256": "762b1690ece87123a37b18df13bd94417fa82c17e1ed4619e79359758a6c989a"
+    },
+    {
+      "path": ".agents/skills/novel-studio/contracts/work-recipe.schema.json",
+      "sha256": "8282053352b42de6581465c99423ccae7d12b250376487d7f4938072437d3b34"
+    },
+    {
+      "path": "runtime/studio/capability_adapters.py",
+      "sha256": "3d5d1eb648bf21091e7a6958620bbd25f00e96ac8b5b17b06b0506068baf5427"
+    },
+    {
+      "path": "runtime/studio/main.py",
+      "sha256": "8e2bc4b4b5216e516ad6e039921842ec2fb63f8fb6901f15bc919776843c094d"
+    },
+    {
+      "path": "runtime/studio/application.py",
+      "sha256": "60a1b374a1d8a522051700bb1b2fe809f5742ef2fd94e100469e6cb492276ebd"
+    },
+    {
+      "path": "runtime/mcp/tool_api.py",
+      "sha256": "b916ede238c04262c60b38a48e66046a6ca90c1cad864ef6df2f5322f050cc38"
+    },
+    {
+      "path": "runtime/mcp/tool_contracts.py",
+      "sha256": "4988ca059734d158f8eccc53f8ad1cd56302460903a2e5da986bdad982c7c674"
+    },
+    {
+      "path": "tests/test_studio_application_v3.py",
+      "sha256": "aecb302a50dc1c3f048e2b198af99704dcca216cc35ab9b4658ce155009592d1"
+    },
+    {
+      "path": "runtime/studio/studio_core.py",
+      "sha256": "7cd1ecb014aff48613cbc53a58fea55383813679c21458c2ad175063273906ec"
+    },
+    {
+      "path": "runtime/studio/zh_tw.py",
+      "sha256": "4dba3f60563818e60b1a1cccdf38a2d791adf6819118246144938eb45161eff0"
+    },
+    {
+      "path": "runtime/studio/tests/test_capability_adapters_v290.py",
+      "sha256": "662f2e737e705b8cc8a48ee87cac79cbb026dfe5bd9881e9eb8dcdc9dc12430b"
+    },
+    {
+      "path": "runtime/studio/tests/test_narrative_evidence_v291.py",
+      "sha256": "49c0eeb97f38a9a889deb04f46713f1c4421da6808974a3572794f435cd73c5c"
+    },
+    {
+      "path": "scripts/studio_core_contract_check.py",
+      "sha256": "e78109d310d8d39c802ba29321cee47d28d926267e5ace70e70b1cc2f9f3d857"
+    },
+    {
+      "path": "scripts/validate_document_localization.py",
+      "sha256": "ad9be215da51e58d4d8cc85ea8ec6194f873cbe5fb5b0945274e8d2cc34339c4"
+    },
+    {
+      "path": "scripts/verify_repository_v2.py",
+      "sha256": "309faad6abfe5ef1d64005dc1d32ca8db51792d06b4a42d00de2c9880f88dfb6"
+    },
+    {
+      "path": "tests/test_document_localization.py",
+      "sha256": "654a68b52057a8dbbafb35ccdb28d35e013e57842346815c2167a6246b26b0c9"
+    }
+  ],
+  "evidenceBoundary": {
+    "predictiveClaimsAllowed": false,
+    "aggregateScoringAllowed": false,
+    "defaultAuthority": "advisory",
+    "blockingRequiresProjectOrTaskContract": true,
+    "blockingRequiresTrustedTaskContractHash": true,
+    "standalonePolicyCanBlock": false,
+    "persistedEvidenceEmbedsSourceText": false,
+    "traditionalChineseExternalValidity": "not-established",
+    "knowledgePromotionStatus": "CANDIDATE"
+  },
+  "distributionProjection": {
+    "schema": "novel-studio-distribution-projection/1",
+    "distribution_projection": true,
+    "availability": "MAINTAINER_ONLY_NOT_BUNDLED",
+    "withheldTopLevelKeyCount": 0,
+    "withheldHistoryEntryCount": 45,
+    "rewrittenFields": [
+      "timestamps"
+    ],
+    "resolve": [
+      "本檔是分發投影：維護倉庫的上游位址以中性代稱取代，維護歷史與只供維護倉庫使用的清單不隨包散布。",
+      "紀錄裡互相指向的雜湊，依本安裝包實際附帶的位元組重算；目前分發位元組以 INSTALL-MANIFEST.json 為準。",
+      "原始紀錄由維護者保管；本包不提供存取權，也不能據此重新核對維護倉庫的歷史。"
+    ]
+  }
+}

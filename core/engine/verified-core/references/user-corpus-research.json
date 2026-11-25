@@ -1,0 +1,260 @@
+{
+  "schema_version": "1.0",
+  "database_type": "fiction_derivative_research",
+  "updated_at": "2026-08-10",
+  "policy": {
+    "raw_chapter_text_forbidden": true,
+    "allowed_persistent_content": [
+      "identity",
+      "source_hashes_and_locators",
+      "chapter_titles",
+      "original_analysis",
+      "measurements",
+      "reader_response_evidence",
+      "aggregate_craft"
+    ]
+  },
+  "storage_format": "work_shards_text_carriers_v3",
+  "work_shards": [
+    {
+      "work_id": "corpus-c014991315a20a5f",
+      "title": "斗破苍穹",
+      "path": "user-corpus-research-works/corpus-c014991315a20a5f.json",
+      "byte_count": 4779768,
+      "sha256": "8caede301dbe20aae8f8651910dc6ebf2f0a611218f3d015a8f5b92543f68a77"
+    },
+    {
+      "work_id": "corpus-c62600d833559fa8",
+      "title": "诡秘之主",
+      "path": "user-corpus-research-works/corpus-c62600d833559fa8.json",
+      "byte_count": 6274492,
+      "sha256": "a8fe2771e21c8152771c2507e47a15a5fc9f67c8ad77dfc0a541b1a8216c3001"
+    },
+    {
+      "work_id": "corpus-c3ee61747ac6f4a9",
+      "title": "神墓",
+      "encoding": "gzip_base64_json_parts_v1",
+      "parts": [
+        {
+          "part_number": 1,
+          "path": "user-corpus-research-works/corpus-c3ee61747ac6f4a9/part-0001.json",
+          "byte_count": 100147,
+          "sha256": "1891746903e89b1ac1826cd0172c1670eb79ce455b3ee2e4f69479ad001ed096",
+          "payload_character_count": 100000,
+          "payload_sha256": "91f2ffe29ef092ffd7c9b095adcf5a5493934525553a4d2db0b1f01c3baf9f87"
+        },
+        {
+          "part_number": 2,
+          "path": "user-corpus-research-works/corpus-c3ee61747ac6f4a9/part-0002.json",
+          "byte_count": 100147,
+          "sha256": "8b4bcc9253339d6ab076f7041df92ca8dd2fac353249a9fa86b0b4f315aec7f5",
+          "payload_character_count": 100000,
+          "payload_sha256": "0e7e14397bf1328be453c420214a02601cd0085e42bd11cf68ea051b9b9315b3"
+        },
+        {
+          "part_number": 3,
+          "path": "user-corpus-research-works/corpus-c3ee61747ac6f4a9/part-0003.json",
+          "byte_count": 100147,
+          "sha256": "97865f0027d4aad78350bd1b030f6445349735957a29c1f8eefa3bab9746d258",
+          "payload_character_count": 100000,
+          "payload_sha256": "a27d364478f5739b3256c4430070fcdaa9856da135bd07f71feacf6620fb1cad"
+        },
+        {
+          "part_number": 4,
+          "path": "user-corpus-research-works/corpus-c3ee61747ac6f4a9/part-0004.json",
+          "byte_count": 100147,
+          "sha256": "9b4ce3bf0146fdcd092133a5176dc6496f7629fed9ac2427d0e67ccddc2801a0",
+          "payload_character_count": 100000,
+          "payload_sha256": "3cd32a2b7ff86052bccef1a242397b01fad2374436f846053a9e9265dc69fb4f"
+        },
+        {
+          "part_number": 5,
+          "path": "user-corpus-research-works/corpus-c3ee61747ac6f4a9/part-0005.json",
+          "byte_count": 100147,
+          "sha256": "629cd347d2ed67d6d99e852dabb42ea366efcff6b11d2de93d3008ea0be0cd41",
+          "payload_character_count": 100000,
+          "payload_sha256": "27cd73c579e37fdf73c0c32c27ce49a58d12b10ba1549719d496994649b30299"
+        },
+        {
+          "part_number": 6,
+          "path": "user-corpus-research-works/corpus-c3ee61747ac6f4a9/part-0006.json",
+          "byte_count": 100147,
+          "sha256": "eb52fdfb509fd5fabd86373a4f0d4ad6b84174235f7e7e218772f64812033d3e",
+          "payload_character_count": 100000,
+          "payload_sha256": "1408fdb53e4793ec93679db0d6c1646a9d6cc093ae9bc5e1d4996839f65adfd2"
+        },
+        {
+          "part_number": 7,
+          "path": "user-corpus-research-works/corpus-c3ee61747ac6f4a9/part-0007.json",
+          "byte_count": 100147,
+          "sha256": "6ab8ed4d79727d19623d82ef59abacfc0b20334e921ee7fb210ff8adce339671",
+          "payload_character_count": 100000,
+          "payload_sha256": "c22add225965d7f1d34b2933b22cb40804cc72929b9553d7869405d6b92d141a"
+        },
+        {
+          "part_number": 8,
+          "path": "user-corpus-research-works/corpus-c3ee61747ac6f4a9/part-0008.json",
+          "byte_count": 100147,
+          "sha256": "7b823f7b3082081676abcfbe73fa9142a304627182ed7da644a7821abd79a9de",
+          "payload_character_count": 100000,
+          "payload_sha256": "67b611994c47f0f6ec58025fdddbf9a1aa97f914d8f2d47a61403fb0eb3767ca"
+        },
+        {
+          "part_number": 9,
+          "path": "user-corpus-research-works/corpus-c3ee61747ac6f4a9/part-0009.json",
+          "byte_count": 100147,
+          "sha256": "25ac50455198ee84e0d15ff82d0e05e1e2117f5af4d69d560b6bbc2f72ef3d4a",
+          "payload_character_count": 100000,
+          "payload_sha256": "99c47764acb4c5d6b5b30997a3d0063cee93a673c6445c84b0afe02554a51086"
+        },
+        {
+          "part_number": 10,
+          "path": "user-corpus-research-works/corpus-c3ee61747ac6f4a9/part-0010.json",
+          "byte_count": 100148,
+          "sha256": "e7973ad19b085d720e81f7cde43554f2e899782eada9665c5f2feee8d8add7d6",
+          "payload_character_count": 100000,
+          "payload_sha256": "388bc535588536f615186f0d7d8ab39bd2e9667347281e633f6af5b3102874c0"
+        },
+        {
+          "part_number": 11,
+          "path": "user-corpus-research-works/corpus-c3ee61747ac6f4a9/part-0011.json",
+          "byte_count": 100148,
+          "sha256": "8831c1d8e833f70965c3c873c3295776fda8ec94ccd73f7bcb23f5d6fa47101a",
+          "payload_character_count": 100000,
+          "payload_sha256": "0a312fcbec65686598b28a31efbd9e952bef7b11d405ef125f7eca6148405b7c"
+        },
+        {
+          "part_number": 12,
+          "path": "user-corpus-research-works/corpus-c3ee61747ac6f4a9/part-0012.json",
+          "byte_count": 100148,
+          "sha256": "cf57f5f35bc7929a89d85a0ef44300165fdfae029cbc5af4b449da94d77986f2",
+          "payload_character_count": 100000,
+          "payload_sha256": "f12dfa831ec95e21b1170e41348d61252fcdf75112d544a964f1163e58bc04e6"
+        },
+        {
+          "part_number": 13,
+          "path": "user-corpus-research-works/corpus-c3ee61747ac6f4a9/part-0013.json",
+          "byte_count": 28192,
+          "sha256": "a834d6f66df6c8d25437c2cb179a9d2b7f1fcd6a5ba892302484cc5288278de1",
+          "payload_character_count": 28044,
+          "payload_sha256": "8521bf018701ccda29eb27d7777a47f1a89775b58653db9114ee61f769e731d5"
+        }
+      ],
+      "encoded_character_count": 1228044,
+      "encoded_sha256": "61009d7b3831ace0113688a83967cb912ee69e7fa2f4c4e4fc02886e97c42232",
+      "gzip_byte_count": 921031,
+      "gzip_sha256": "10f5c14938399d73831c804c78763dc113be27c49e6252f8bc3008a034efee17",
+      "json_byte_count": 7519704,
+      "json_sha256": "e166452e2b97f45944d8704b5b139573c3acd0acf27466c0d0bfdf86c345a762",
+      "semantic_sha256": "e166452e2b97f45944d8704b5b139573c3acd0acf27466c0d0bfdf86c345a762"
+    },
+    {
+      "work_id": "corpus-eb1feece8464b9ac",
+      "title": "大王饶命",
+      "encoding": "gzip_base64_json_parts_v1",
+      "parts": [
+        {
+          "part_number": 1,
+          "path": "user-corpus-research-works/corpus-eb1feece8464b9ac/part-0001.json",
+          "byte_count": 100146,
+          "sha256": "e189b72f73d38548cd8dd9c7ed8929dfacf8ace89e03baa39ad04924808d8411",
+          "payload_character_count": 100000,
+          "payload_sha256": "929b321bd3a6b4878f38ec00035468b186785ecb2eaacbef2b3f86c978934972"
+        },
+        {
+          "part_number": 2,
+          "path": "user-corpus-research-works/corpus-eb1feece8464b9ac/part-0002.json",
+          "byte_count": 100146,
+          "sha256": "5788889d94497e4c2b84c7f61b1d2f2312c1ac49c1c72f5fe00004773c1c8c4c",
+          "payload_character_count": 100000,
+          "payload_sha256": "d114ee1068641ce4c4ebf22c0a3b8736f483108e6bad0c64f7d18de0136262e2"
+        },
+        {
+          "part_number": 3,
+          "path": "user-corpus-research-works/corpus-eb1feece8464b9ac/part-0003.json",
+          "byte_count": 100146,
+          "sha256": "6afa41570de18f201ba4762a7957c2878d71c228567a1ba685ff4c2eaa19ef75",
+          "payload_character_count": 100000,
+          "payload_sha256": "fe5205fecf0df73b3aa0c0a568f26300d248d373215aaca7852e767619dc6b60"
+        },
+        {
+          "part_number": 4,
+          "path": "user-corpus-research-works/corpus-eb1feece8464b9ac/part-0004.json",
+          "byte_count": 100146,
+          "sha256": "a795d0c34f0a6dffbb449790f45ead4a89de363634e4d9af0f7c1a0a4f55ee4b",
+          "payload_character_count": 100000,
+          "payload_sha256": "ad2d7ff622ba79ed788452baad781a96fa50123893171ca061e35c728d51c902"
+        },
+        {
+          "part_number": 5,
+          "path": "user-corpus-research-works/corpus-eb1feece8464b9ac/part-0005.json",
+          "byte_count": 67906,
+          "sha256": "4bdc6cf9cb90c33f82e74a77b41c2fe1f4cebb2f3e0a9262a993abe93b9fb4db",
+          "payload_character_count": 67760,
+          "payload_sha256": "94946c99bdbfba1a4c937192c572c5621e2ce476a4d19d9848f7ee218f89fe07"
+        }
+      ],
+      "encoded_character_count": 467760,
+      "encoded_sha256": "9d29e3ae0cfcc06eac892720fbfadc995fd8e8af018e8ae254ed0b02af36693c",
+      "gzip_byte_count": 350818,
+      "gzip_sha256": "59278e1b22b2d49bdb995710f4e670290d8113bc0995f0d0dd0aff0c4494b767",
+      "json_byte_count": 8695418,
+      "json_sha256": "f2878523149114c741d84c5147d837533857d322b25f55b4706cf7b78abf4c65",
+      "semantic_sha256": "f2878523149114c741d84c5147d837533857d322b25f55b4706cf7b78abf4c65"
+    },
+    {
+      "work_id": "corpus-6ec324ab3aed7492",
+      "title": "十日终焉",
+      "encoding": "gzip_base64_json_parts_v1",
+      "parts": [
+        {
+          "part_number": 1,
+          "path": "user-corpus-research-works/corpus-6ec324ab3aed7492/part-0001.json",
+          "byte_count": 100146,
+          "sha256": "0aadd6b493b27af0ce93da77067ff823b6f9bbd05a3f8865bcbde62693ac1c13",
+          "payload_character_count": 100000,
+          "payload_sha256": "468bb00b768435557019ea2528ab36de3678af633eb16f604d4c156b3a5b793b"
+        },
+        {
+          "part_number": 2,
+          "path": "user-corpus-research-works/corpus-6ec324ab3aed7492/part-0002.json",
+          "byte_count": 100146,
+          "sha256": "bfe224a7d99b81cf3b11f66863982c84607508c1217ca070a46c29a0fd817add",
+          "payload_character_count": 100000,
+          "payload_sha256": "687dffb67e5ad19bbec0efd225be3cb943af65e70fd1deecc3957c96ad60cc10"
+        },
+        {
+          "part_number": 3,
+          "path": "user-corpus-research-works/corpus-6ec324ab3aed7492/part-0003.json",
+          "byte_count": 100146,
+          "sha256": "53f34ec4a8dc309d42f975cd8223585c792ae622a445fb369e58bcccda96b382",
+          "payload_character_count": 100000,
+          "payload_sha256": "83a6e66b9acde0939afe561db0192ce7c089aceaafecf1cbcfa963eeb2cc2af1"
+        },
+        {
+          "part_number": 4,
+          "path": "user-corpus-research-works/corpus-6ec324ab3aed7492/part-0004.json",
+          "byte_count": 100146,
+          "sha256": "4bb7ba9322d5dbfb754b939d8ad869fac743d0f10e3e75454590fcc6a4c3de08",
+          "payload_character_count": 100000,
+          "payload_sha256": "77f5fd70a71fa02bb3fd073aa8d9e3a2b394ef7a049088e30f08240403794e92"
+        },
+        {
+          "part_number": 5,
+          "path": "user-corpus-research-works/corpus-6ec324ab3aed7492/part-0005.json",
+          "byte_count": 60458,
+          "sha256": "2342c3371ba38876ba0ef7c3866154959a3c84c8669971554086c5f2f7f71239",
+          "payload_character_count": 60312,
+          "payload_sha256": "5c750c402f9f32906bcc8348e31e7106bc4b7e4260c4fd770123067c6ee78a54"
+        }
+      ],
+      "encoded_character_count": 460312,
+      "encoded_sha256": "772bf413c8667666e6a77790fa21e962f8c61cce6805142bba3fce85dfd857cb",
+      "gzip_byte_count": 345233,
+      "gzip_sha256": "0eaf6fd4ee174f892ae67538760d1470f29b07613ebe4ced810484a40268dbf3",
+      "json_byte_count": 6476394,
+      "json_sha256": "2ec32485d6e7ab24489f30ed5ac5135831596f789f7e30c1f7ac95ce0de9f62e",
+      "semantic_sha256": "2ec32485d6e7ab24489f30ed5ac5135831596f789f7e30c1f7ac95ce0de9f62e"
+    }
+  ]
+}

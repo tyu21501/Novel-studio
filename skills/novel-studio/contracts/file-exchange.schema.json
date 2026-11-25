@@ -1,0 +1,237 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://novel-studio.local/contracts/file-exchange.schema.json",
+  "title": "受限本機檔案交換",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "exchange_id",
+    "project",
+    "task",
+    "precondition",
+    "operation",
+    "arguments",
+    "input"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "exchange_id": {
+      "$ref": "#/$defs/id"
+    },
+    "project": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "project_id",
+        "config_sha256"
+      ],
+      "properties": {
+        "project_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 512
+        },
+        "config_sha256": {
+          "$ref": "#/$defs/hash"
+        }
+      }
+    },
+    "task": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "task_id",
+        "primary_mode",
+        "task_revision"
+      ],
+      "properties": {
+        "task_id": {
+          "$ref": "#/$defs/id"
+        },
+        "primary_mode": {
+          "enum": [
+            "setting-room",
+            "drafting",
+            "developmental-review",
+            "line-copy-edit",
+            "finalization"
+          ]
+        },
+        "task_revision": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 512
+        }
+      }
+    },
+    "precondition": {
+      "$ref": "#/$defs/precondition"
+    },
+    "operation": {
+      "enum": [
+        "record_artifact",
+        "register_handoff"
+      ]
+    },
+    "arguments": {
+      "oneOf": [
+        {
+          "$ref": "#/$defs/record_artifact"
+        },
+        {
+          "$ref": "#/$defs/register_handoff"
+        }
+      ]
+    },
+    "input": {
+      "$ref": "#/$defs/input"
+    }
+  },
+  "$defs": {
+    "id": {
+      "type": "string",
+      "pattern": "[A-Za-z0-9][A-Za-z0-9_-]{0,127}"
+    },
+    "hash": {
+      "type": "string",
+      "pattern": "[0-9a-f]{64}"
+    },
+    "path": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 1024,
+      "pattern": "[^\\\\:]+(?:/[^\\\\:]*)?"
+    },
+    "precondition": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "state_revision",
+        "state_sha256"
+      ],
+      "properties": {
+        "state_revision": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "state_sha256": {
+          "$ref": "#/$defs/hash"
+        }
+      }
+    },
+    "input": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "path",
+        "sha256"
+      ],
+      "properties": {
+        "path": {
+          "$ref": "#/$defs/path"
+        },
+        "sha256": {
+          "$ref": "#/$defs/hash"
+        }
+      }
+    },
+    "record_artifact": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "path",
+        "kind",
+        "role",
+        "revision"
+      ],
+      "properties": {
+        "path": {
+          "$ref": "#/$defs/path"
+        },
+        "kind": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 512
+        },
+        "role": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 512
+        },
+        "revision": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 512
+        },
+        "context_id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 512
+        }
+      }
+    },
+    "register_handoff": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "handoff"
+      ],
+      "properties": {
+        "handoff": {
+          "$ref": "#/$defs/path"
+        }
+      }
+    },
+    "receipt": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "exchange_id",
+        "request_sha256",
+        "operation",
+        "status",
+        "before",
+        "after_state_revision",
+        "input",
+        "result",
+        "result_sha256"
+      ],
+      "properties": {
+        "exchange_id": {
+          "$ref": "#/$defs/id"
+        },
+        "request_sha256": {
+          "$ref": "#/$defs/hash"
+        },
+        "operation": {
+          "enum": [
+            "record_artifact",
+            "register_handoff"
+          ]
+        },
+        "status": {
+          "const": "LOCAL_OPERATION_COMMITTED"
+        },
+        "before": {
+          "$ref": "#/$defs/precondition"
+        },
+        "after_state_revision": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "input": {
+          "$ref": "#/$defs/input"
+        },
+        "result": {
+          "type": "object"
+        },
+        "result_sha256": {
+          "$ref": "#/$defs/hash"
+        }
+      }
+    }
+  }
+}

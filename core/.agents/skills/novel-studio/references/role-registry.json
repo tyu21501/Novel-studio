@@ -1,0 +1,111 @@
+{
+  "schema_version": 1,
+  "registry_version": "1.0.0",
+  "entry_role": "director",
+  "roles": [
+    {
+      "role_id": "director",
+      "title_zh_tw": "小說總導演",
+      "group": "creative",
+      "card": "references/roles/director.md",
+      "work_modes": ["intake", "orchestration", "recovery", "delivery"],
+      "owns_artifacts": ["task-brief", "task-state", "recovery-manifest", "research-task"],
+      "capabilities": ["coordinate", "deliver"]
+    },
+    {
+      "role_id": "canon-steward",
+      "title_zh_tw": "設定與連續性管理員",
+      "group": "creative",
+      "card": "references/roles/canon-steward.md",
+      "work_modes": ["canon-snapshot", "continuity-audit", "canon-decision"],
+      "owns_artifacts": ["canon-snapshot", "canon-delta"],
+      "capabilities": ["review-canon", "commit-canon"]
+    },
+    {
+      "role_id": "story-architect",
+      "title_zh_tw": "故事設計師",
+      "group": "creative",
+      "card": "references/roles/story-architect.md",
+      "work_modes": ["project-planning", "world-design", "character-design", "outline-design", "scene-design"],
+      "owns_artifacts": ["story-contract", "canon-delta"],
+      "capabilities": ["design-story", "propose-canon"]
+    },
+    {
+      "role_id": "scene-writer",
+      "title_zh_tw": "小說寫手",
+      "group": "creative",
+      "card": "references/roles/scene-writer.md",
+      "work_modes": ["scene-drafting", "continuation", "authorized-rewrite"],
+      "owns_artifacts": ["draft", "canon-delta"],
+      "capabilities": ["create-prose", "modify-prose", "propose-canon"]
+    },
+    {
+      "role_id": "editor",
+      "title_zh_tw": "小說編輯",
+      "group": "creative",
+      "card": "references/roles/editor.md",
+      "work_modes": ["developmental-review", "character-dialogue-review", "line-copy-edit", "zh-tw-proofreading", "narrative-naturalness"],
+      "owns_artifacts": ["editorial-report", "narrative-evidence", "draft", "canon-delta"],
+      "capabilities": ["review-prose", "modify-prose", "propose-canon"]
+    },
+    {
+      "role_id": "reader-qa",
+      "title_zh_tw": "獨立讀者驗收員",
+      "group": "creative",
+      "card": "references/roles/reader-qa.md",
+      "work_modes": ["blind-reading", "release-review"],
+      "owns_artifacts": ["release-gate"],
+      "capabilities": ["review-release"]
+    },
+    {
+      "role_id": "corpus-curator",
+      "title_zh_tw": "資料策展員",
+      "group": "research",
+      "card": "references/roles/corpus-curator.md",
+      "work_modes": ["source-inventory", "source-rights", "work-identity", "chapter-boundaries", "duplicate-assessment"],
+      "owns_artifacts": ["source-curation"],
+      "capabilities": ["curate-sources"]
+    },
+    {
+      "role_id": "novel-analyst",
+      "title_zh_tw": "小說分析員",
+      "group": "research",
+      "card": "references/roles/novel-analyst.md",
+      "work_modes": ["chapter-analysis", "cross-chapter-analysis", "whole-work-analysis"],
+      "owns_artifacts": ["chapter-analysis", "work-analysis"],
+      "capabilities": ["analyze-novel"]
+    },
+    {
+      "role_id": "research-analyst",
+      "title_zh_tw": "跨領域研究員",
+      "group": "research",
+      "card": "references/roles/research-analyst.md",
+      "work_modes": ["domain-research", "source-comparison", "creative-research-brief"],
+      "owns_artifacts": ["research-brief", "domain-research"],
+      "capabilities": ["research-domains"]
+    },
+    {
+      "role_id": "craft-synthesizer",
+      "title_zh_tw": "技法提煉員",
+      "group": "research",
+      "card": "references/roles/craft-synthesizer.md",
+      "work_modes": ["craft-comparison", "technique-card", "application-case", "claim-candidate"],
+      "owns_artifacts": ["craft-synthesis"],
+      "capabilities": ["synthesize-craft"]
+    },
+    {
+      "role_id": "evidence-reviewer",
+      "title_zh_tw": "研究覆核員",
+      "group": "research",
+      "card": "references/roles/evidence-reviewer.md",
+      "work_modes": ["identity-boundary-review", "r3-review", "domain-review", "craft-review", "r4-review"],
+      "owns_artifacts": ["evidence-review"],
+      "capabilities": ["review-research"]
+    }
+  ],
+  "approval_separation": {
+    "canon": {"reviewer": "canon-steward", "producers": ["story-architect", "scene-writer", "editor"], "host_attestation_required": false},
+    "release": {"reviewer": "reader-qa", "producers": ["scene-writer", "editor"], "host_attestation_required": true},
+    "research": {"reviewer": "evidence-reviewer", "producers": ["corpus-curator", "novel-analyst", "research-analyst", "craft-synthesizer"], "host_attestation_required": true}
+  }
+}

@@ -1,0 +1,448 @@
+{
+  "artifact_type": "PORTABLE_AGENT_SKILL_WITH_BUNDLED_LOCAL_CORE",
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha256": "b19989182cccd0651c9858307f338c3b4d64aed8dc9ef0c891531f82a5d89b7e",
+      "size": 11336
+    },
+    {
+      "path": "LICENSES.md",
+      "sha256": "7d022fd2eb991ed5db233e6af5a49717ca5824efc67411321c91485dc0c5d121",
+      "size": 6633
+    },
+    {
+      "path": "LOCAL-CORE.json",
+      "sha256": "7e99b193007baf32c2289d01934ee59d2cfe74564e0682cb0087d612cb301b53",
+      "size": 601
+    },
+    {
+      "path": "NOTICE",
+      "sha256": "e2612e5fb7ae6a337f76202569dec79acca6330a9d4968ca408f24c2706936a8",
+      "size": 1658
+    },
+    {
+      "path": "SKILL.md",
+      "sha256": "3f77513372e589c5fa8c8639cfcd6b641dd8c38098d1082eb5817b95a3e511c8",
+      "size": 9534
+    },
+    {
+      "path": "agents/openai.yaml",
+      "sha256": "d7f79bd1454fb8b7b8ec4efb4d344553513634ecedf7921ab60ab4bbab0c6ee9",
+      "size": 267
+    },
+    {
+      "path": "assets/project-template/STYLE_CONTRACT.md",
+      "sha256": "f8e6fb0645cafa64bb42323cf2220cf324ecf768569aac9f290b6d577973677c",
+      "size": 908
+    },
+    {
+      "path": "assets/project-template/canon/CHARACTERS.md",
+      "sha256": "f0c1297399690128c810e111adcbca53a0f9d0dd1f5ec3508bb9a4bca1381e57",
+      "size": 1273
+    },
+    {
+      "path": "assets/project-template/canon/FORESHADOWING.md",
+      "sha256": "89ed8c804b9ea7df2a37da883e866984fe4c062101f27b3397cff6ddbd6ff80e",
+      "size": 1431
+    },
+    {
+      "path": "assets/project-template/canon/PROJECT_BRIEF.md",
+      "sha256": "004fb6ed3c368878e65fc93597aae3d80fe75683a0213ab08e3bcf4025f05c2c",
+      "size": 898
+    },
+    {
+      "path": "assets/project-template/canon/WORLD_SYSTEM.md",
+      "sha256": "8b5af747452229e9c4a1d1b3488df134582f11868de3f5cf6597ebb8c432aeb7",
+      "size": 1421
+    },
+    {
+      "path": "assets/project-template/novel.project.json",
+      "sha256": "bca14708cfbf4087ac8a33ee03882b219fae0c6b840cded9cf24d5fd52cc733e",
+      "size": 1150
+    },
+    {
+      "path": "assets/project-template/outlines/SERIES_ARC.md",
+      "sha256": "68eb3658713e988cfdb503703b262f958ffd875165c3ba2d7a558d5780968b8c",
+      "size": 1140
+    },
+    {
+      "path": "assets/project-template/outlines/VOLUME_PLAN.md",
+      "sha256": "8420cdea2d93501af65d2c70e7321c73afe13463e871791afb9bca04c3c81356",
+      "size": 1575
+    },
+    {
+      "path": "assets/work-recipe-template/WORK_RECIPE_INTAKE.md",
+      "sha256": "7afc7364e9d2c360f69d464cd72795f213fd75abbb31da575c36bbc68867cab0",
+      "size": 1030
+    },
+    {
+      "path": "contracts/canon-delta.schema.json",
+      "sha256": "9763a4382d355e9fbabd8b1d3e57c9cd6d3e979f493ccc6eb293b4ac504ad02f",
+      "size": 2317
+    },
+    {
+      "path": "contracts/comparative-study.schema.json",
+      "sha256": "6055e37f1a0f93b3e9f3e259c54dc19075c4dd0085923ca457b1db87263915f1",
+      "size": 12877
+    },
+    {
+      "path": "contracts/editorial-report.schema.json",
+      "sha256": "8455258b0979bf1d0b0318c83bc6c0135cce5ad2c83008148c26e46b6da03ad7",
+      "size": 2596
+    },
+    {
+      "path": "contracts/file-exchange.schema.json",
+      "sha256": "d50e57687a6742918d2b2af9b99362f75942811448e5152eadc6d7a676364ea2",
+      "size": 4893
+    },
+    {
+      "path": "contracts/generation-canon-snapshot.schema.json",
+      "sha256": "0112362d1e18a8490e1120f7fd772bc4377a6e488ee79c8e1b6c751f2655068a",
+      "size": 859
+    },
+    {
+      "path": "contracts/generation-request.schema.json",
+      "sha256": "4bd48007cb1c6b15f7745445ee4565efca743de84abce164ada423456979f579",
+      "size": 14307
+    },
+    {
+      "path": "contracts/handoff.schema.json",
+      "sha256": "c0e97f022448a9842ba99eee7e9e60b3129109e25b7d4fc38c86f27d1e8800be",
+      "size": 6782
+    },
+    {
+      "path": "contracts/narrative-evidence.schema.json",
+      "sha256": "83d8cd7588160a3a2970a876cda9bd7b571034cc398cebdb6a7ab6e42d52c308",
+      "size": 6537
+    },
+    {
+      "path": "contracts/narrative-transaction.schema.json",
+      "sha256": "74b03ecad6c181f144bdf427f4d54f460bdd8d28343d5f70c4dfad93debbc0ca",
+      "size": 26841
+    },
+    {
+      "path": "contracts/planning-contract.schema.json",
+      "sha256": "13602725a90b27655aa7817b2d250f96b5b41108d6732bbec9684f9a4a5a6d28",
+      "size": 4966
+    },
+    {
+      "path": "contracts/recovery-manifest.schema.json",
+      "sha256": "055f1c66a78cadef91ab7e54c2bc134d265aae8f2fa04b2a6adfc9ebf59e930c",
+      "size": 1490
+    },
+    {
+      "path": "contracts/release-gate.schema.json",
+      "sha256": "b2bbb3d21f64040657dac13c64cdf40f6ffec73322a3c80c372007334bd08e09",
+      "size": 10075
+    },
+    {
+      "path": "contracts/research-rule-query.schema.json",
+      "sha256": "c9bea9b3d7648b3178c03cb3d9a03f9e4ba34ff9832ba58a3d0953b579587666",
+      "size": 1848
+    },
+    {
+      "path": "contracts/research-rules.schema.json",
+      "sha256": "9917fca684d304e3eb6e6aa85d59fb791008760b5d716272b4c338df30faa4f3",
+      "size": 3500
+    },
+    {
+      "path": "contracts/revision-candidate.schema.json",
+      "sha256": "cb975acf6084692e1bb1414a8a8b0f2c8de0489552635b5f23df2557f2b84b74",
+      "size": 1904
+    },
+    {
+      "path": "contracts/scene-feedback.schema.json",
+      "sha256": "8cf1dfa304386e47c0602126c6edf8598f4856f85e89851de7873b3a49471e6f",
+      "size": 12944
+    },
+    {
+      "path": "contracts/spoiler-boundary.schema.json",
+      "sha256": "dd419a4baa3dd1d47ec7f21d1aa70f5082c642dd4ea345cc5bd179e4ada4c61f",
+      "size": 1859
+    },
+    {
+      "path": "contracts/stage34-selection.schema.json",
+      "sha256": "8a7c5d6b0008dd1030c441fd2f6323911f251862b18aabe683eee5c260739b85",
+      "size": 4363
+    },
+    {
+      "path": "contracts/story-contract.schema.json",
+      "sha256": "f7e75804eee7adaee209cd4f16bab1e29b6936955c19b89963f145411baf0ee4",
+      "size": 3097
+    },
+    {
+      "path": "contracts/task-brief.schema.json",
+      "sha256": "f17848b4e95d4f50fe20b0b7f6f866293ac6c152ee3605abbd1ce9a8609b380b",
+      "size": 7659
+    },
+    {
+      "path": "contracts/task-state.schema.json",
+      "sha256": "961551efd90ce0d1f8c4a136d7403317579d626e41ddae092daceb8acd226a4b",
+      "size": 2014
+    },
+    {
+      "path": "contracts/work-recipe.schema.json",
+      "sha256": "895b5643200f3fe1978f38da373757c18b4479687038210fefb09f70b60e088e",
+      "size": 6695
+    },
+    {
+      "path": "references/authority.md",
+      "sha256": "0797bbe819663257a08d25480856645832551e0e9c9c2c65bdfbccc45994f505",
+      "size": 6663
+    },
+    {
+      "path": "references/first-session.md",
+      "sha256": "2d4a26db57b423c3a00e6ab7402a830243d0914b3c8842a3f8aa2db0a37d2af7",
+      "size": 55386
+    },
+    {
+      "path": "references/host-execution.md",
+      "sha256": "24cdda8a95fdfb84a0965f5d922995d9201257e781a13e8c1254b9a79d0c1eb4",
+      "size": 7921
+    },
+    {
+      "path": "references/local-core.md",
+      "sha256": "fca4432a4e0ca9ba77fa296a0a341cfddce68bcaeaf4465fb97d4e253629b439",
+      "size": 22000
+    },
+    {
+      "path": "references/narrative-acceptance.md",
+      "sha256": "f5f4b3c5d66540c664b281594f938de62ca2698c517f1b3861224bf5a6fe50cd",
+      "size": 10874
+    },
+    {
+      "path": "references/narrative-naturalness.md",
+      "sha256": "56100bf0739447b4a4281364a44c490b9795f6306e6621facee7248218d83647",
+      "size": 9371
+    },
+    {
+      "path": "references/optional/generic-craft/RESEARCH-GUIDE.md",
+      "sha256": "8da9539503fb1f876b83c5c6049a10b436720466a18539b894fd93b61a09063f",
+      "size": 17462
+    },
+    {
+      "path": "references/optional/generic-craft/RESEARCH-SOURCES.json",
+      "sha256": "dd3bb89cc5423f7a6bd2e40320e8dd728d1d024b30a11c6a018e5a3f9fd67571",
+      "size": 2662
+    },
+    {
+      "path": "references/optional/sepia/DIAGNOSTICS.md",
+      "sha256": "064f3342c658193e5fd225755bf3632f7fb2a758069ff193f3aceef9fabbc50e",
+      "size": 7792
+    },
+    {
+      "path": "references/optional/sepia/SOURCES.json",
+      "sha256": "725b6898e857ff54adc7d51d410eee0a35a94cd823101493399d883ceaadabc8",
+      "size": 5802
+    },
+    {
+      "path": "references/planning-checklist.json",
+      "sha256": "1d8071362c3eb205e4e29b09ee4edce90f8d0c962a0656ff4f9d726206b04631",
+      "size": 3362
+    },
+    {
+      "path": "references/plugin-adapters.md",
+      "sha256": "63607c4937019575ef6238cc405f5b6e3cf0904015616df1812c5aa0129eee48",
+      "size": 2416
+    },
+    {
+      "path": "references/portable-evidence/knowledge-promotion.md",
+      "sha256": "58db9c4ccada07d320677044b8c10fbd81d53b5fa17756b9d67525741c4144af",
+      "size": 3139
+    },
+    {
+      "path": "references/portable-evidence/ranking-evidence.md",
+      "sha256": "440f40e47d9fac2f0449fdaae615fe908b56efa79a40e37dce7aca1d5a11716e",
+      "size": 1557
+    },
+    {
+      "path": "references/portable-evidence/research-tiers.md",
+      "sha256": "a3dcab92935c55e9cfdb37b278ac117c75d24785ab7f8c0be75206a7218a9161",
+      "size": 3126
+    },
+    {
+      "path": "references/portable-evidence/sepia-integration.manifest.json",
+      "sha256": "07c57e5b534b72cc9d8b031612a5d190b8843295f3a0a5dfd69f05d96b0ddf31",
+      "size": 14603
+    },
+    {
+      "path": "references/portable-evidence/sepia-integration.pre-20261021.json",
+      "sha256": "f1bd07b3c14c3b69c283170fe011ae01c41bf6399f9723e579a7eef200398c4e",
+      "size": 14203
+    },
+    {
+      "path": "references/portable-mode.md",
+      "sha256": "0a23243e5c31b17c922001279b80b07fc7f92822ad47d9302a63ebf854d2c1bc",
+      "size": 4201
+    },
+    {
+      "path": "references/reader-finalization.md",
+      "sha256": "2bae9d8e97cc2b93612b6d0f55e54c0a0a62dafc8f199eecb486ad5fb65d2edb",
+      "size": 20103
+    },
+    {
+      "path": "references/research-recipes.json",
+      "sha256": "b603e20c57f21bc91f4f60eedcaae27f817de6d7cb495d4cfa35c5b5d0dd1303",
+      "size": 4013
+    },
+    {
+      "path": "references/research-recipes.md",
+      "sha256": "a9022c69952db84be514d95b7fec95d647649a7f5da587311af379732f637563",
+      "size": 3498
+    },
+    {
+      "path": "references/role-registry.json",
+      "sha256": "46f93941f11a6d3a54af729d74f392e7b3cdc1ad0b1d424b0ace0d49f3afcb99",
+      "size": 4648
+    },
+    {
+      "path": "references/roles/canon-steward.md",
+      "sha256": "dafb091b9bab46a52c85aa4bb393c384e797db47c870ebc5932915ed9606661c",
+      "size": 4500
+    },
+    {
+      "path": "references/roles/corpus-curator.md",
+      "sha256": "be3d1978b6606a8a49354369d078f0b922dbc5b9badd7b1ed7c8ad425e809590",
+      "size": 1607
+    },
+    {
+      "path": "references/roles/craft-synthesizer.md",
+      "sha256": "8e9501b2d460c351e90fc4fef5ba1085cc9fcc991d0e2462c00dd42a559e8d74",
+      "size": 1566
+    },
+    {
+      "path": "references/roles/director.md",
+      "sha256": "686045617439ee244eca5b75848d7da553baa038510361fcd9f450ddef079149",
+      "size": 4203
+    },
+    {
+      "path": "references/roles/editor.md",
+      "sha256": "fee2f0231b2f1cacb6dfdbf9f6a950d26c725a0cf20b327c9fc916129eccb05b",
+      "size": 4942
+    },
+    {
+      "path": "references/roles/evidence-reviewer.md",
+      "sha256": "cc664da1ed1d85b9feffecff8b74c8b74a3821ae7fc28917948503abccf8fcb4",
+      "size": 1773
+    },
+    {
+      "path": "references/roles/novel-analyst.md",
+      "sha256": "73494047b8ea84399e600a2347e66421cf124c720ea38e01c174880e7e200917",
+      "size": 1808
+    },
+    {
+      "path": "references/roles/reader-qa.md",
+      "sha256": "2e607826fc5840c54c84c85e57121750826e3321bcefaeaf0c49401a9e3abfeb",
+      "size": 3725
+    },
+    {
+      "path": "references/roles/research-analyst.md",
+      "sha256": "897288fd6338eecac8ce0b4b58c46bffe003975ccd630ec65938d6fa4b990a6f",
+      "size": 4045
+    },
+    {
+      "path": "references/roles/scene-writer.md",
+      "sha256": "05c93a85d26608c74d68c7c208e132369c5ea74f5e6c7bcb110cadd2dbecaf0e",
+      "size": 3638
+    },
+    {
+      "path": "references/roles/story-architect.md",
+      "sha256": "13ae177eb3ec9d6a1e4bc7681fc89c2922d6433d8a6fbc8e14cdc7793f14d029",
+      "size": 6022
+    },
+    {
+      "path": "references/routing.md",
+      "sha256": "e3cddc9da26caad1e0ac5bc690e364a8b51b3e3e313a47b739817a74a7272cb3",
+      "size": 23497
+    },
+    {
+      "path": "references/setting-master.md",
+      "sha256": "59d3aecedc95837c68c3fedfa93c7a136acb22429607b97cd4cfa78ab8b80fbe",
+      "size": 35780
+    },
+    {
+      "path": "references/single-environment.md",
+      "sha256": "786ea1c264a7fb112336967dbcb64886aa1f6e3880c50bf036ed04ce176466bf",
+      "size": 601
+    },
+    {
+      "path": "references/source-derived/action-and-progression-systems.md",
+      "sha256": "617c4bab2bd7bdca2182ea8e065354da78c83675be7fe4478d91677f467da646",
+      "size": 2544
+    },
+    {
+      "path": "references/source-derived/character-psychology-and-relationships.md",
+      "sha256": "47d5cc994f8f9320610b5b357e313223b55845930597e64e2dc896880f78eba9",
+      "size": 2429
+    },
+    {
+      "path": "references/source-derived/market-and-platform-lenses.md",
+      "sha256": "e130fb7059be9981ecf788198c948e6af795b02377ce4f3c572293947f30a9d5",
+      "size": 2490
+    },
+    {
+      "path": "references/source-derived/myth-occult-and-strategy-lenses.md",
+      "sha256": "bd4b066e262ca0be4570b0410ad3452d82ec5b13de445963ed92719c5d4edb4c",
+      "size": 2422
+    },
+    {
+      "path": "references/source-derived/reader-feedback-and-serial-planning.md",
+      "sha256": "014db4b0a34b03f6c4cae13613e997deffadfc31aea9e9bf5c9b00cd8854e0be",
+      "size": 2666
+    },
+    {
+      "path": "references/style-and-language.md",
+      "sha256": "f67678d8c1fe1aece2e2d6676055bc64c1dfc4f5d54d27d9d462b8b6292a341b",
+      "size": 2720
+    },
+    {
+      "path": "references/work-recipes.json",
+      "sha256": "b7d0cce09ae235ae67fd56fed9eabcae6059d36fb733e10e31a435bd82e9f26c",
+      "size": 26619
+    },
+    {
+      "path": "references/work-recipes.md",
+      "sha256": "fc2a903585d2e4f0ecb92aa0a193ea152237c62d40cdb9b5db19cd2ee6b29e40",
+      "size": 11913
+    },
+    {
+      "path": "references/zero-project-planning.md",
+      "sha256": "7c88f6d46a2d9478f30ef9e83f2aaaf09e90726dc995db41f0fc0cc15b2362f7",
+      "size": 35293
+    },
+    {
+      "path": "references/zh-tw-terminology.md",
+      "sha256": "fd2c123f76708a3102151dc912167fad4658870ab0cd3154dd98894a40ecb7c7",
+      "size": 5763
+    }
+  ],
+  "name": "novel-studio",
+  "platforms": [
+    "antigravity",
+    "claude",
+    "codex",
+    "gemini-cli"
+  ],
+  "private_manuscript_included": false,
+  "raw_research_source_included": false,
+  "safety_validation": {
+    "checked_files": 84,
+    "checks": [
+      "approved-source-inventory",
+      "path-policy",
+      "known-secret-patterns",
+      "raw-json-fields"
+    ],
+    "policy_version": "1.0.0",
+    "semantic_manuscript_detection": "NOT_CLAIMED"
+  },
+  "schema_version": "1.0.0",
+  "scope": null,
+  "source": {
+    "canonical_skill": ".agents/skills/novel-studio/SKILL.md",
+    "canonical_skill_sha256": "3fedba61742a6e0ee8d7f6a637180381f90eb69044a7f682efdb16db36618546",
+    "generated_from_single_entry": true
+  },
+  "version": "2.9.0"
+}

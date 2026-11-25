@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://novel-studio.local/contracts/canon-delta.schema.json",
+  "title": "Novel Studio Canon Delta",
+  "description": "正式設定變更的載體（canon-delta.json）。deltas 的每一項沿用 handoff.schema.json 的 canonDelta 七個欄位與列舉值（delta_id、operation、target、summary、status、authority_refs、requires_user_decision），可另附前值 before、後值 after 與影響範圍 impact_refs。delta_id 不可重複；標為 accepted 時 authority_refs 至少要有一項核准依據。只有設定管理員（canon-steward）能登錄含 accepted 的設定變更，提出變更的角色不得自行核准；絕不默認接受。",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "task_id", "revision", "deltas"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "task_id": {"$ref": "#/$defs/text"},
+    "revision": {"$ref": "#/$defs/text"},
+    "deltas": {
+      "type": "array",
+      "items": {"$ref": "#/$defs/delta"}
+    }
+  },
+  "$defs": {
+    "text": {"type": "string", "minLength": 1, "pattern": "\\S"},
+    "texts": {"type": "array", "items": {"$ref": "#/$defs/text"}},
+    "delta": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["delta_id", "operation", "target", "summary", "status", "authority_refs", "requires_user_decision"],
+      "properties": {
+        "delta_id": {"$ref": "#/$defs/text"},
+        "operation": {"enum": ["add", "update", "retcon", "remove"]},
+        "target": {"$ref": "#/$defs/text"},
+        "summary": {"$ref": "#/$defs/text"},
+        "status": {"enum": ["proposed", "accepted", "rejected", "needs-decision"]},
+        "authority_refs": {"$ref": "#/$defs/texts"},
+        "requires_user_decision": {"type": "boolean"},
+        "before": {"description": "變更前的值（add 通常省略）；任何 JSON 值，不得夾帶正文欄位。"},
+        "after": {"description": "變更後的值（remove 通常省略）；任何 JSON 值，不得夾帶正文欄位。"},
+        "impact_refs": {"$ref": "#/$defs/texts"}
+      },
+      "if": {"required": ["status"], "properties": {"status": {"const": "accepted"}}},
+      "then": {"properties": {"authority_refs": {"minItems": 1}}}
+    }
+  }
+}

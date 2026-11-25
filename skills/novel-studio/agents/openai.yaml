@@ -1,0 +1,4 @@
+interface:
+  display_name: "小說工作室"
+  short_description: "協作小說企劃、研究、寫作、續寫、審校、讀者測試與連續性管理"
+  default_prompt: "使用 $novel-studio 協調必要角色，規劃、創作、審校並定稿我的小說。"
