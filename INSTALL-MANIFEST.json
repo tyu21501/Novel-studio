@@ -3,23 +3,23 @@
   "files": [
     {
       "path": ".antigravity-plugin/plugin.json",
-      "sha256": "2162fb63845177058a41cdc1af1bca499bd093aec05f2584139f93b172318ead",
-      "size": 876
+      "sha256": "b658b47d6cf4ef94492fcc154a82ea9e092646841424afae9444ae72aa6e7835",
+      "size": 855
     },
     {
       "path": ".claude-plugin/marketplace.json",
-      "sha256": "5b93ff719c08e2dbe03a21d1f194714213db8f314abd644caa34cf46d6cfe67d",
-      "size": 630
+      "sha256": "4f0908fc4be2fa86e32ef9ae5f374f561f26dd8d264bd92e10bd94c710cf0841",
+      "size": 609
     },
     {
       "path": ".claude-plugin/plugin.json",
-      "sha256": "35785f8b57b7a1ca4605a486207467ac43f55d8854deff66bbcc9c3786f4cb4d",
-      "size": 833
+      "sha256": "f89c8097f892dce68636b84855b86c75756c7d9ffe82cb398db4ae490aa9f088",
+      "size": 812
     },
     {
       "path": ".codex-plugin/plugin.json",
-      "sha256": "0708ab18c1eb4f7b455502744c2269b64ae7073269e909e60a840ce268c1bce8",
-      "size": 713
+      "sha256": "874eff4e4b66e4238a773ac897009dc1dfd2b360ea8d1a6f3c8ccf5a77ff1892",
+      "size": 692
     },
     {
       "path": ".gitattributes",
@@ -38,8 +38,8 @@
     },
     {
       "path": "LICENSES.md",
-      "sha256": "7d022fd2eb991ed5db233e6af5a49717ca5824efc67411321c91485dc0c5d121",
-      "size": 6633
+      "sha256": "568af3a78f9df621566396b44196da5616c91ad263964ae7fa10059fe4bb1c40",
+      "size": 6681
     },
     {
       "path": "NOTICE",
@@ -48,8 +48,8 @@
     },
     {
       "path": "README.md",
-      "sha256": "4e4eb2e3f5a9db35f9b097ebb2bd0450fcf9efef5066c8cdd6b78d056d4296d7",
-      "size": 17241
+      "sha256": "c47ea51880f3aa1e4ada35befca125425c7d5b5a8dbe30aee3b22ec96406c626",
+      "size": 17845
     },
     {
       "path": "core/.agents/rules/research-integrity.md",
@@ -343,7 +343,7 @@
     },
     {
       "path": "core/.agents/skills/novel-studio/references/research/sepia-integration.manifest.json",
-      "sha256": "07c57e5b534b72cc9d8b031612a5d190b8843295f3a0a5dfd69f05d96b0ddf31",
+      "sha256": "286b62500e188ab369f7210dd7ca048bfeae450aca60149b42a39096d69b4979",
       "size": 14603
     },
     {
@@ -508,7 +508,7 @@
     },
     {
       "path": "core/INSTALL-MANIFEST.json",
-      "sha256": "f02f21f3ea6ff5a93d985bb1c49b9708bb83910f70903614069ef06e18ad2b71",
+      "sha256": "84efa572b8c061458f3c948b6d44cf7a3774b132935ee79b6600688a0ae2c47a",
       "size": 47674
     },
     {
@@ -518,8 +518,8 @@
     },
     {
       "path": "core/LICENSES.md",
-      "sha256": "7d022fd2eb991ed5db233e6af5a49717ca5824efc67411321c91485dc0c5d121",
-      "size": 6633
+      "sha256": "568af3a78f9df621566396b44196da5616c91ad263964ae7fa10059fe4bb1c40",
+      "size": 6681
     },
     {
       "path": "core/NOTICE",
@@ -528,18 +528,18 @@
     },
     {
       "path": "core/SOURCE-PROVENANCE.json",
-      "sha256": "6e6c588b6cc7bde9f07e99b6a60ff49146d9b23d616413aa638aacb67836183b",
+      "sha256": "13fc017340c662e3487f006a16fef37dae5c913d617e80d71992225bd62789df",
       "size": 8555
     },
     {
       "path": "core/docs/HOST-MEMORY-WORKFLOW.md",
-      "sha256": "880f9167f631e12bf0a740e932c44014f0291842d9f7b0da35adaebef5d6a13c",
-      "size": 9986
+      "sha256": "f84fec285c4d99833e64b00119daca0c29f512eb14a285a7457054f1ebe94646",
+      "size": 9980
     },
     {
       "path": "core/docs/NOVEL-WORKFLOW-QUICKSTART.md",
-      "sha256": "14ee327ab4cac562bb964de1e6bb6759a5eaef2d4bbe91423dd340f8385c861e",
-      "size": 17975
+      "sha256": "e3e38fe49ce4502d7e59ea1e01faf47866ce9c1c358c8b91cc9d705cd724829c",
+      "size": 17858
     },
     {
       "path": "core/docs/PORTABLE-INSTALLATION.md",
@@ -548,8 +548,8 @@
     },
     {
       "path": "core/docs/SDK-DISPATCH-INTEGRATION.md",
-      "sha256": "1d14d75860d837009214b83a2902c8aa202a59e008d9c97326dfa4cbc432f764",
-      "size": 7199
+      "sha256": "48b3bd9f834bf445464f32113f88c6e645012b79d0b3fc6239b6b2116586fe38",
+      "size": 7321
     },
     {
       "path": "core/engine/verified-core/assets/icon.svg",
@@ -1268,8 +1268,8 @@
     },
     {
       "path": "gemini-extension.json",
-      "sha256": "9213df4f4a26baa6ff8450d5a4fcaabd9f64b2d1ff163b03fde459ae1ff45b66",
-      "size": 655
+      "sha256": "2a32838dc6ecb1c1ef7b5f85e05b39f6986178316bb73682c2e51dda0ae07413",
+      "size": 634
     },
     {
       "path": "mcp_config.json",
@@ -1278,7 +1278,7 @@
     },
     {
       "path": "skills/novel-studio/INSTALL-MANIFEST.json",
-      "sha256": "0b01fc670a835fa5abe7f18b0879ffc834f0e2429f3424ef24852454d9edad79",
+      "sha256": "7b58c11311ac00a73886384d840815d08ced6746f38d871bc0e71879a68aa23d",
       "size": 14997
     },
     {
@@ -1288,12 +1288,12 @@
     },
     {
       "path": "skills/novel-studio/LICENSES.md",
-      "sha256": "7d022fd2eb991ed5db233e6af5a49717ca5824efc67411321c91485dc0c5d121",
-      "size": 6633
+      "sha256": "568af3a78f9df621566396b44196da5616c91ad263964ae7fa10059fe4bb1c40",
+      "size": 6681
     },
     {
       "path": "skills/novel-studio/LOCAL-CORE.json",
-      "sha256": "7e99b193007baf32c2289d01934ee59d2cfe74564e0682cb0087d612cb301b53",
+      "sha256": "09ca80288e6ade336dcb243b132bcc2ea363aab1cbd76edc9158487c53cda56a",
       "size": 601
     },
     {
@@ -1543,7 +1543,7 @@
     },
     {
       "path": "skills/novel-studio/references/portable-evidence/sepia-integration.manifest.json",
-      "sha256": "07c57e5b534b72cc9d8b031612a5d190b8843295f3a0a5dfd69f05d96b0ddf31",
+      "sha256": "286b62500e188ab369f7210dd7ca048bfeae450aca60149b42a39096d69b4979",
       "size": 14603
     },
     {
@@ -1724,5 +1724,5 @@
     "canonical_skill_sha256": "3fedba61742a6e0ee8d7f6a637180381f90eb69044a7f682efdb16db36618546",
     "generated_from_single_entry": true
   },
-  "version": "2.9.0-build.h7c921605"
+  "version": "2.9.0-build.h9df21d33"
 }

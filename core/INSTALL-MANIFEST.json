@@ -293,7 +293,7 @@
     },
     {
       "path": ".agents/skills/novel-studio/references/research/sepia-integration.manifest.json",
-      "sha256": "07c57e5b534b72cc9d8b031612a5d190b8843295f3a0a5dfd69f05d96b0ddf31",
+      "sha256": "286b62500e188ab369f7210dd7ca048bfeae450aca60149b42a39096d69b4979",
       "size": 14603
     },
     {
@@ -463,8 +463,8 @@
     },
     {
       "path": "LICENSES.md",
-      "sha256": "7d022fd2eb991ed5db233e6af5a49717ca5824efc67411321c91485dc0c5d121",
-      "size": 6633
+      "sha256": "568af3a78f9df621566396b44196da5616c91ad263964ae7fa10059fe4bb1c40",
+      "size": 6681
     },
     {
       "path": "NOTICE",
@@ -473,18 +473,18 @@
     },
     {
       "path": "SOURCE-PROVENANCE.json",
-      "sha256": "6e6c588b6cc7bde9f07e99b6a60ff49146d9b23d616413aa638aacb67836183b",
+      "sha256": "13fc017340c662e3487f006a16fef37dae5c913d617e80d71992225bd62789df",
       "size": 8555
     },
     {
       "path": "docs/HOST-MEMORY-WORKFLOW.md",
-      "sha256": "880f9167f631e12bf0a740e932c44014f0291842d9f7b0da35adaebef5d6a13c",
-      "size": 9986
+      "sha256": "f84fec285c4d99833e64b00119daca0c29f512eb14a285a7457054f1ebe94646",
+      "size": 9980
     },
     {
       "path": "docs/NOVEL-WORKFLOW-QUICKSTART.md",
-      "sha256": "14ee327ab4cac562bb964de1e6bb6759a5eaef2d4bbe91423dd340f8385c861e",
-      "size": 17975
+      "sha256": "e3e38fe49ce4502d7e59ea1e01faf47866ce9c1c358c8b91cc9d705cd724829c",
+      "size": 17858
     },
     {
       "path": "docs/PORTABLE-INSTALLATION.md",
@@ -493,8 +493,8 @@
     },
     {
       "path": "docs/SDK-DISPATCH-INTEGRATION.md",
-      "sha256": "1d14d75860d837009214b83a2902c8aa202a59e008d9c97326dfa4cbc432f764",
-      "size": 7199
+      "sha256": "48b3bd9f834bf445464f32113f88c6e645012b79d0b3fc6239b6b2116586fe38",
+      "size": 7321
     },
     {
       "path": "engine/verified-core/assets/icon.svg",

@@ -219,7 +219,7 @@
     },
     {
       "path": "LICENSES.md",
-      "sha256": "7d022fd2eb991ed5db233e6af5a49717ca5824efc67411321c91485dc0c5d121"
+      "sha256": "568af3a78f9df621566396b44196da5616c91ad263964ae7fa10059fe4bb1c40"
     },
     {
       "path": "README.md",
@@ -342,7 +342,7 @@
     "distribution_projection": true,
     "availability": "MAINTAINER_ONLY_NOT_BUNDLED",
     "withheldTopLevelKeyCount": 0,
-    "withheldHistoryEntryCount": 76,
+    "withheldHistoryEntryCount": 77,
     "rewrittenFields": [
       "timestamps"
     ],

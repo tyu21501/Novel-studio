@@ -150,4 +150,4 @@ python -B runtime/studio/main.py --json experience-brief --project "$NOVEL_PROJE
 python -B runtime/studio/main.py --json experience-brief --project "$NOVEL_PROJECT" --ref .studio-work/SCENE-001/experience-E1.json --model-version ACTUAL-NEW-VERSION --workflow-version ACTUAL-WORKFLOW-VERSION
 ```
 
-版本相同不列抽查；沒有 ref 或沒有真人資料回傳 no-human-cases，不合成作品湊數。接受／退回與修訂結果是外部技能記憶，不是模型權重訓練；這次沒有新增真實真人案例。
+版本相同不列抽查；沒有 ref 或沒有真人資料回傳 no-human-cases，不合成作品湊數。接受／退回與修訂結果是外部技能記憶，不是模型權重訓練；目前沒有真實真人案例。

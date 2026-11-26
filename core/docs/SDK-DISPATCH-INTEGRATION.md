@@ -1,6 +1,6 @@
 # SDK 實際送出與宿主接入
 
-本輪補齊上一版「僅場景 brief 預算」與手動記錄用量的缺口。`runtime/openai/budget_guard.py` 在真正 Responses serializer 完成後、送出前檢查整個請求；`host_workflow.py` 沿既有 Studio 帳本完成助理準備與自動收據。不新增憑證或模型呼叫權限。
+這份文件說明可選的託管入口怎麼在送出前檢查整個請求。`runtime/openai/` 只在維護者的完整倉庫裡，宿主安裝包與核心包都不附；沒有它不影響核心工作。`runtime/openai/budget_guard.py` 在真正 Responses serializer 完成後、送出前檢查整個請求；`host_workflow.py` 沿既有 Studio 帳本完成助理準備與自動收據。不新增憑證或模型呼叫權限。
 
 ## 已支援的執行範圍
 
