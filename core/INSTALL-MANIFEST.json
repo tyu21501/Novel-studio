@@ -178,8 +178,8 @@
     },
     {
       "path": ".agents/skills/novel-studio/references/continuity-record.md",
-      "sha256": "3d4ea4442619668fc3aeaadd9b442936fe6eadff22c2894f00f743fe0d07d403",
-      "size": 24161
+      "sha256": "56ba5ce25c6a1c0953c4b6a0258532127d36babc4103604ffbe432e7118159e0",
+      "size": 26183
     },
     {
       "path": ".agents/skills/novel-studio/references/engine-map.md",
@@ -188,8 +188,8 @@
     },
     {
       "path": ".agents/skills/novel-studio/references/first-session.md",
-      "sha256": "4135aa07e63cdb66c3bac87cfbbe180a0e4bb610e98b017ebea7fa7aea34b3de",
-      "size": 57695
+      "sha256": "24da3c1b7a85c96abb382fb5b9ef973b164359a1aec82f880e2f5ccf68bc8c06",
+      "size": 61001
     },
     {
       "path": ".agents/skills/novel-studio/references/host-execution.md",
@@ -198,8 +198,8 @@
     },
     {
       "path": ".agents/skills/novel-studio/references/local-core.md",
-      "sha256": "b9d6cc89ed463de060c4c91d01546562e08f5a72f6dccb5165c8d5439dca0e83",
-      "size": 22506
+      "sha256": "99ecb232889ebd803cfccf05dc69c4f7eb7882742f174c0ccb87531fc57367e4",
+      "size": 23949
     },
     {
       "path": ".agents/skills/novel-studio/references/narrative-acceptance.md",
@@ -298,7 +298,7 @@
     },
     {
       "path": ".agents/skills/novel-studio/references/research/sepia-integration.manifest.json",
-      "sha256": "ccdf16e2626cf46e676e1ef1f16bb253a3b704bd4f6d8813808ebcd03512f8bd",
+      "sha256": "e11eea6bb633e1330f6392464cf01c7a5e1ec892e8f2652048a39ba28ea75234",
       "size": 14603
     },
     {
@@ -478,7 +478,7 @@
     },
     {
       "path": "SOURCE-PROVENANCE.json",
-      "sha256": "b79d52ab4021e086bb809f4be565a2323af0c1634d579f146d393f983f7680d5",
+      "sha256": "f561b32203de0cb738631fd498663864b7154f9aeedd015544673515bd289c0f",
       "size": 8555
     },
     {
@@ -488,8 +488,8 @@
     },
     {
       "path": "docs/NOVEL-WORKFLOW-QUICKSTART.md",
-      "sha256": "029081498911737c11879529f78cc50510b00f7a250294b0fa42086ea5e2b6a4",
-      "size": 19730
+      "sha256": "ab3c0532d0145f64d67f2dbdd616456ff3f74bff7031b189b5afcf85185f6dd5",
+      "size": 20464
     },
     {
       "path": "docs/PORTABLE-INSTALLATION.md",
@@ -973,13 +973,13 @@
     },
     {
       "path": "runtime/mcp/tool_api.py",
-      "sha256": "29b377bd699bfe5f32030031f24944a924fef84c193ee730f6fc5cf4dcb087ea",
-      "size": 23610
+      "sha256": "2ae7f3e0a828dbaf367f3d1329d115579aeaa285c1c8640cb8c0a694d2ab85f4",
+      "size": 23861
     },
     {
       "path": "runtime/mcp/tool_contracts.py",
-      "sha256": "49fba3e57d58c0ec5b0283b8a6a4f9c7abccc59192bef9b7e9266854479922e1",
-      "size": 34974
+      "sha256": "5aa511c4fffe62c52b90262e4b81aa644f77f57ff4c45bea847b6fe19928efaf",
+      "size": 35626
     },
     {
       "path": "runtime/studio/application.py",
@@ -1013,8 +1013,8 @@
     },
     {
       "path": "runtime/studio/continuity.py",
-      "sha256": "624c70b0b0ff1afe8822316fb285e5780d84325bf22b6cb4f50c0d23fd62a2ce",
-      "size": 91744
+      "sha256": "b2cf2d0f87ac1285a2539f4c3fde61ec3249653671082bc26ffdac2a847124bb",
+      "size": 92150
     },
     {
       "path": "runtime/studio/drive_candidate_handoff.py",
@@ -1048,8 +1048,8 @@
     },
     {
       "path": "runtime/studio/main.py",
-      "sha256": "0fbfc28d1c481057310191edf1d84630c9a46bcad3ea3aa0ef6b4c90a903814d",
-      "size": 49862
+      "sha256": "6fd619fd55f00a93a6e790fa1d7448513752cbc5d3578bd9521da617b11439bd",
+      "size": 50764
     },
     {
       "path": "runtime/studio/manual_research.py",
@@ -1090,6 +1090,11 @@
       "path": "runtime/studio/project_checkpoint.py",
       "sha256": "1bbaa774b60b8677ccc5e51a6e1ffd6ca205b421172bcdecac9370a63a91b13f",
       "size": 21761
+    },
+    {
+      "path": "runtime/studio/proofread.py",
+      "sha256": "b6fced7c727efc116db6a047ff677f0924170432a74c6915ae42393892d3e7db",
+      "size": 12222
     },
     {
       "path": "runtime/studio/reader_trust.py",
@@ -1178,8 +1183,8 @@
     },
     {
       "path": "runtime/studio/zh_tw.py",
-      "sha256": "baa94dec7375c015dc26fe40c7393fc7db90162b97e6ae3967262660f8f8258b",
-      "size": 30214
+      "sha256": "b8597a1d747cc6022483a4a66c47f7a206a2b7ffa330d25043bc8083cb093102",
+      "size": 30265
     },
     {
       "path": "scripts/anti_ai_style_validator.py",
@@ -1208,8 +1213,8 @@
     },
     {
       "path": "scripts/portable_package.py",
-      "sha256": "9d8b5ec331dd3982d802ee6e4e52de76fd3d8558ad11f2303e7d65c7010f429d",
-      "size": 72928
+      "sha256": "d9da30f44ac85c5c97706c556780c4860aa367d9e5e5e5fbdc4fa767095a3556",
+      "size": 72963
     },
     {
       "path": "scripts/validate_portable_skill.py",
@@ -1233,7 +1238,7 @@
   "private_manuscript_included": false,
   "raw_research_source_included": false,
   "safety_validation": {
-    "checked_files": 244,
+    "checked_files": 245,
     "checks": [
       "approved-source-inventory",
       "path-policy",

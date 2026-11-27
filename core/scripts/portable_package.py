@@ -89,6 +89,7 @@ CORE_PATHS = (
     "runtime/studio/author_reserved.py",
     "runtime/studio/author_signoff.py",
     "runtime/studio/continuity.py",
+    "runtime/studio/proofread.py",
     "runtime/studio/author_sources.py",
     "runtime/studio/capability_adapters.py",
     "runtime/studio/file_exchange.py",

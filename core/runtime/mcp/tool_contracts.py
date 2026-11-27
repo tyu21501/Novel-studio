@@ -243,6 +243,13 @@ TOOLS = [
                  "graph": {"type": "boolean", "description": "預設 false；true 另外回傳 nodes 與 edges。"}},
                 ["project"]),
          read_only=True),
+    tool("proofread", "機械校對",
+         "與指令 proofread 相同：唯讀檢查專案裡的一個草稿或章節檔——半形標點夾在中文裡、引號與刪節號和專案標點設定不一致、重複標點、"
+         "多餘空白、簡體字。只列提醒、不改檔、不擋任何步驟；同音或形近的錯字、漏字與用詞查不到，仍要通讀。",
+         schema({"project": IDENTITY_PROPERTIES["project"],
+                 "path": {"type": "string", "description": "相對於專案資料夾的路徑，例如 .studio-work/SCENE-002/draft.md。"}},
+                ["project", "path"]),
+         read_only=True),
     tool("validate_artifact", "驗證工作產物", "驗證 Novel Studio JSON 工作產物，不修改內容；task-brief 另列出永遠無法登錄的交付（新簡報會被 start-task 拒絕；已開始任務的簡報也照列）。", schema({"kind": {"type": "string", "enum": ["task-brief", "story-contract", "planning-contract", "spoiler-boundary", "editorial-report", "narrative-evidence", "release-gate"]}, "path": {"type": "string"}}, ["kind", "path"]), read_only=True),
     tool("research_query", "研究查詢", "只讀取核准的衍生研究中繼資料，不回傳 Drive 原始位元組或小說正文。", schema({"work_id": {"type": "string"}, "source_id": {"type": "string"}, "task_id": {"type": "string"}, "rule_id": {"type": "string"}}), read_only=True),
 ]

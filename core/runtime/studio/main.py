@@ -205,6 +205,14 @@ def parser() -> argparse.ArgumentParser:
     continuity_status.add_argument('--repair-evidence', action='store_true',
                                    help='章節留底不見、而章節檔與記錄時完全相同的，重新補上留底（會寫入 .studio/continuity/evidence/）')
 
+    proofread_parser = sub.add_parser(
+        'proofread',
+        help='唯讀：替專案裡的草稿或章節檔做機械校對（半形標點、引號與刪節號和標點設定不一致、重複標點、多餘空白、簡體字）；'
+             '只列提醒、不改檔、不擋任何步驟，同音或形近的錯字查不到')
+    proofread_parser.add_argument('--project', type=Path, required=True, action=GivenOnce)
+    proofread_parser.add_argument('--path', required=True, action=GivenOnce, metavar='RELATIVE',
+                                  help='相對於專案資料夾的路徑，例如 .studio-work/SCENE-002/draft.md 或 chapters/第二章.md')
+
     rules = sub.add_parser("research-rule-brief", help="唯讀候選技法檢索；不執行研究或晉升")
     rules.add_argument("--catalog", type=Path, required=True)
     rules.add_argument("--query", type=Path, required=True)
@@ -469,6 +477,10 @@ def main() -> int:
                 args.project, sets=args.sets, source_ref=args.source_ref, note=args.note, write=args.write,
                 expected_plan_sha256=args.expected_plan_sha256)
             emit({'ok': True, **payload}, args.json, args.zh_tw, args.command)
+            return 0
+        if args.command == 'proofread':
+            from runtime.studio import proofread
+            emit({'ok': True, **proofread.proofread(args.project, path=args.path)}, args.json, args.zh_tw, args.command)
             return 0
         if args.command in ('continuity-record', 'continuity-brief', 'continuity-status'):
             from runtime.studio import continuity

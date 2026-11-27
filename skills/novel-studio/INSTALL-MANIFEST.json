@@ -13,7 +13,7 @@
     },
     {
       "path": "LOCAL-CORE.json",
-      "sha256": "a5aaeae9caabb6d22a379447fa78f341c2514a2e7ecdf2835019a2ec00b25ce9",
+      "sha256": "5fb393b29c35c0f03b20e6ee38115c6fab4df799d8452beac5e823e4c4574b54",
       "size": 601
     },
     {
@@ -193,13 +193,13 @@
     },
     {
       "path": "references/continuity-record.md",
-      "sha256": "3d4ea4442619668fc3aeaadd9b442936fe6eadff22c2894f00f743fe0d07d403",
-      "size": 24161
+      "sha256": "56ba5ce25c6a1c0953c4b6a0258532127d36babc4103604ffbe432e7118159e0",
+      "size": 26183
     },
     {
       "path": "references/first-session.md",
-      "sha256": "4135aa07e63cdb66c3bac87cfbbe180a0e4bb610e98b017ebea7fa7aea34b3de",
-      "size": 57695
+      "sha256": "24da3c1b7a85c96abb382fb5b9ef973b164359a1aec82f880e2f5ccf68bc8c06",
+      "size": 61001
     },
     {
       "path": "references/host-execution.md",
@@ -208,8 +208,8 @@
     },
     {
       "path": "references/local-core.md",
-      "sha256": "b9d6cc89ed463de060c4c91d01546562e08f5a72f6dccb5165c8d5439dca0e83",
-      "size": 22506
+      "sha256": "99ecb232889ebd803cfccf05dc69c4f7eb7882742f174c0ccb87531fc57367e4",
+      "size": 23949
     },
     {
       "path": "references/narrative-acceptance.md",
@@ -268,7 +268,7 @@
     },
     {
       "path": "references/portable-evidence/sepia-integration.manifest.json",
-      "sha256": "ccdf16e2626cf46e676e1ef1f16bb253a3b704bd4f6d8813808ebcd03512f8bd",
+      "sha256": "e11eea6bb633e1330f6392464cf01c7a5e1ec892e8f2652048a39ba28ea75234",
       "size": 14603
     },
     {

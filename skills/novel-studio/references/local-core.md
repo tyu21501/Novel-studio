@@ -26,7 +26,20 @@
 
 每一段新對話做一次，接續舊對話時也要重做：安裝包更新後，核心可能換到另一個資料夾，記在對話裡的舊路徑不能再用。路徑一律由技能資料夾與 `LOCAL-CORE.json` 推得，不要假設安裝包放在哪裡（有的宿主直接使用作者下載的那個資料夾）。
 
-1. 找 Python，需要 3.10 以上。依序執行下列指令，採用第一個回報 3.10 以上版本的，以下稱 `<Python>`：
+1. 找 Python，需要 3.10 以上。先用一行列出這台電腦上有哪些 Python 指令；這一行不論找到幾個都會正常結束，畫面上不會出現「失敗」：
+
+   ```text
+   for n in python3 python py python3.14 python3.13 python3.12 python3.11 python3.10; do command -v "$n"; done; true
+   ```
+
+   上面是 bash、zsh 這類殼層的寫法。Windows 的 PowerShell 用這一行：
+
+   ```text
+   'python','python3','py' | ForEach-Object { $c = Get-Command $_ -ErrorAction SilentlyContinue; if ($c) { "$_ => $($c.Source)" } }
+   ```
+
+   再對列出來的指令，依下面清單的順序逐一確認版本，採用第一個回報 3.10 以上版本的，以下稱 `<Python>`。**一行只放一個指令**，不要用 `;` 或 `&&` 把好幾個串在同一行：串在一起時只要其中一個指令不存在，整行就會被宿主標成失敗，作者會以為出了問題。沒有列出來的指令不必試。那一行本身執行不了（殼層不同）時，才照清單從頭逐一試；某一個回報找不到指令是預期中的結果，換下一個就好，不必告訴作者。
+
 
    ```text
    python3 --version
@@ -53,7 +66,7 @@
    | `mcp_server` | 本機 MCP 工具的伺服器程式 | 不要自己啟動；要不要接上由作者在宿主設定 |
    | `core_install_manifest`、`core_install_manifest_sha256`、`schema_version` | 核心的檔案清單、清單的雜湊、本檔的格式版本 | 用不到 |
 
-3. 執行兩個檢查指令：
+3. 執行兩個檢查指令，各自一行、分開執行（不要和找 Python 的指令串在一起，也不要接 `| head` 或 `Select-Object -First` 這類截斷輸出的寫法：截斷會讓指令以錯誤代碼結束）：
 
    ```text
    <Python> -X utf8 -B "<核心根目錄>/.agents/skills/novel-studio/scripts/novel_agents.py" system-check
@@ -107,6 +120,7 @@
 | `continuity-record` | `continuity_record` | 無（`input` 給筆記檔的絕對路徑） |
 | `continuity-brief` | `continuity_brief` | 多個 `--about` 合成清單 `about`；`chapter`、`story_time`、`limit`、`max_chars` 給整數 |
 | `continuity-status` | `continuity_status` | 工具沒有 `--repair-evidence`：補留底維持用指令 |
+| `proofread` | `proofread` | 無 |
 | 專案工具 `status` | `project_status` | 指令的第一個位置參數是 `project` |
 | 專案工具 `adopt` | `project_adopt` | 指令的第一個位置參數是 `project`；多個 `--existing-folder` 合成清單 `existing_folders`。帶 `--tab`、`--status-note`，或 `--exclude` 與 `--exclude-reason` 的接入維持用指令 |
 | 專案工具 `export` | `project_export` | 指令的第一個位置參數是 `project` |
@@ -152,6 +166,7 @@
 下面是依各家文件預期的做法；我們只在 Linux 上實際驗證過。在這些環境以實際結果為準，不符時照實告訴作者。
 
 - macOS 的 zsh：預期和上面 bash 的寫法相同。
+- 接入步驟第 1 步列出 Python 指令的那一行：bash 的寫法在 Linux 上執行過；PowerShell 的寫法沒有執行過，是照 PowerShell 的文件寫的，執行不了就照該步驟的說明改成逐一試。
 - Windows：`py -3` 是 Python 啟動器；安裝 Python 時要勾選加入 PATH。路徑用正斜線也可以，宿主回報的反斜線路徑先改成正斜線。少了 `-X utf8`，中文輸出可能變成亂碼或直接當掉，而且寫入類指令是寫完才當掉，容易誤判為失敗。
 - PowerShell：雙引號裡的 `$` 與反引號同樣會被改寫，所以同樣改用單引號包；單引號裡的單引號寫成兩個單引號（`''`），不是 `'\''`。內容有半形雙引號時，先用上面的確認指令試。找不到 Python 指令、但作者知道 Python 的完整路徑時，寫成 `& "<完整路徑>" -X utf8 -B …`：開頭的程式帶引號時，前面要加呼叫運算子 `&`。
 

@@ -57,6 +57,7 @@ LIMITS = {
     "record_bytes": 4_000_000, "line_ranges": 8, "retract": 60, "labels": 60, "sequence": 999_999,
     "chapter": 100_000, "story_time": 10_000_000, "brief_records": 60, "brief_chars": 20_000,
     "brief_open_items": 40, "overdue_notices": 10, "brief_time_labels": 40,
+    "suggested_items": 8,
 }
 DEFAULT_DUE_HORIZON = 30
 DEFAULT_TIME_STEP = 10
@@ -1034,6 +1035,10 @@ def _notices(plan: dict[str, Any]) -> list[dict[str, str]]:
     elif chain.latest_chapter is not None and chapter < chain.latest_chapter:
         notices.append({"code": "EARLIER_CHAPTER", "message": (
             f"目前已經記到第 {chain.latest_chapter} 章，這次是回頭補記第 {chapter} 章。")})
+    if expanded["items"] > LIMITS["suggested_items"]:
+        notices.append({"code": "MANY_ITEMS", "message": (
+            f"這次整理了 {expanded['items']} 筆，比建議的 {LIMITS['suggested_items']} 筆多。清單是給作者看的，太長就沒有人讀："
+            "只留之後的章節可能寫錯或需要呼應的事，其餘先刪掉再給作者看。")})
     if "story_time" in expanded["defaults"]:
         notices.append({"code": "STORY_TIME_DEFAULTED", "message": (
             f"筆記沒有寫故事時間，系統用 {expanded['defaults']['story_time']}（{expanded['defaults']['story_time_how']}）。"

@@ -3,7 +3,7 @@
   "files": [
     {
       "path": ".antigravity-plugin/plugin.json",
-      "sha256": "58bd560f8a8b00ebfe3adb377feee8f40d6d3b52109b2836291b04d7e400de46",
+      "sha256": "967192200e384250e383abc91fd2bf0c7a10a5995de57f4619684770891ecbf2",
       "size": 855
     },
     {
@@ -13,12 +13,12 @@
     },
     {
       "path": ".claude-plugin/plugin.json",
-      "sha256": "626db24d39c5d8048efdd7d0bf386b57e7e0a6ddb5471044ea84910d46be5e16",
+      "sha256": "b146f8d1b184129f834bde35e8c340bdf7724563d5e646dd0bd1eadaf0107364",
       "size": 812
     },
     {
       "path": ".codex-plugin/plugin.json",
-      "sha256": "61fe7358e65d9f4f61fc96349f33bbbbeb9036278e9d6bddc2564cc143db9178",
+      "sha256": "d170c9fc0c521fe7e247726acb2c1bd92e4fd2781df0939fdc25cf90b80cdf36",
       "size": 692
     },
     {
@@ -48,8 +48,8 @@
     },
     {
       "path": "README.md",
-      "sha256": "cc81252e2d12a5c326edc77865abbdd9d19fafe153564e8b50cca4994d147f9c",
-      "size": 18073
+      "sha256": "b815a77ddaf53d5185e2f7a945612efee28f5a21386dcac000f84a55d77abf72",
+      "size": 18274
     },
     {
       "path": "core/.agents/rules/research-integrity.md",
@@ -228,8 +228,8 @@
     },
     {
       "path": "core/.agents/skills/novel-studio/references/continuity-record.md",
-      "sha256": "3d4ea4442619668fc3aeaadd9b442936fe6eadff22c2894f00f743fe0d07d403",
-      "size": 24161
+      "sha256": "56ba5ce25c6a1c0953c4b6a0258532127d36babc4103604ffbe432e7118159e0",
+      "size": 26183
     },
     {
       "path": "core/.agents/skills/novel-studio/references/engine-map.md",
@@ -238,8 +238,8 @@
     },
     {
       "path": "core/.agents/skills/novel-studio/references/first-session.md",
-      "sha256": "4135aa07e63cdb66c3bac87cfbbe180a0e4bb610e98b017ebea7fa7aea34b3de",
-      "size": 57695
+      "sha256": "24da3c1b7a85c96abb382fb5b9ef973b164359a1aec82f880e2f5ccf68bc8c06",
+      "size": 61001
     },
     {
       "path": "core/.agents/skills/novel-studio/references/host-execution.md",
@@ -248,8 +248,8 @@
     },
     {
       "path": "core/.agents/skills/novel-studio/references/local-core.md",
-      "sha256": "b9d6cc89ed463de060c4c91d01546562e08f5a72f6dccb5165c8d5439dca0e83",
-      "size": 22506
+      "sha256": "99ecb232889ebd803cfccf05dc69c4f7eb7882742f174c0ccb87531fc57367e4",
+      "size": 23949
     },
     {
       "path": "core/.agents/skills/novel-studio/references/narrative-acceptance.md",
@@ -348,7 +348,7 @@
     },
     {
       "path": "core/.agents/skills/novel-studio/references/research/sepia-integration.manifest.json",
-      "sha256": "ccdf16e2626cf46e676e1ef1f16bb253a3b704bd4f6d8813808ebcd03512f8bd",
+      "sha256": "e11eea6bb633e1330f6392464cf01c7a5e1ec892e8f2652048a39ba28ea75234",
       "size": 14603
     },
     {
@@ -513,8 +513,8 @@
     },
     {
       "path": "core/INSTALL-MANIFEST.json",
-      "sha256": "7b0e3b0d5433bd1568977aba073ced4ed9f92ff00d4f5fa850572fdb4b66991f",
-      "size": 48031
+      "sha256": "f5acdb97c3bad4d03832cbe70c7f58d0743b617cd1257c144ededd048475ad68",
+      "size": 48193
     },
     {
       "path": "core/LICENSE",
@@ -533,7 +533,7 @@
     },
     {
       "path": "core/SOURCE-PROVENANCE.json",
-      "sha256": "b79d52ab4021e086bb809f4be565a2323af0c1634d579f146d393f983f7680d5",
+      "sha256": "f561b32203de0cb738631fd498663864b7154f9aeedd015544673515bd289c0f",
       "size": 8555
     },
     {
@@ -543,8 +543,8 @@
     },
     {
       "path": "core/docs/NOVEL-WORKFLOW-QUICKSTART.md",
-      "sha256": "029081498911737c11879529f78cc50510b00f7a250294b0fa42086ea5e2b6a4",
-      "size": 19730
+      "sha256": "ab3c0532d0145f64d67f2dbdd616456ff3f74bff7031b189b5afcf85185f6dd5",
+      "size": 20464
     },
     {
       "path": "core/docs/PORTABLE-INSTALLATION.md",
@@ -1028,13 +1028,13 @@
     },
     {
       "path": "core/runtime/mcp/tool_api.py",
-      "sha256": "29b377bd699bfe5f32030031f24944a924fef84c193ee730f6fc5cf4dcb087ea",
-      "size": 23610
+      "sha256": "2ae7f3e0a828dbaf367f3d1329d115579aeaa285c1c8640cb8c0a694d2ab85f4",
+      "size": 23861
     },
     {
       "path": "core/runtime/mcp/tool_contracts.py",
-      "sha256": "49fba3e57d58c0ec5b0283b8a6a4f9c7abccc59192bef9b7e9266854479922e1",
-      "size": 34974
+      "sha256": "5aa511c4fffe62c52b90262e4b81aa644f77f57ff4c45bea847b6fe19928efaf",
+      "size": 35626
     },
     {
       "path": "core/runtime/studio/application.py",
@@ -1068,8 +1068,8 @@
     },
     {
       "path": "core/runtime/studio/continuity.py",
-      "sha256": "624c70b0b0ff1afe8822316fb285e5780d84325bf22b6cb4f50c0d23fd62a2ce",
-      "size": 91744
+      "sha256": "b2cf2d0f87ac1285a2539f4c3fde61ec3249653671082bc26ffdac2a847124bb",
+      "size": 92150
     },
     {
       "path": "core/runtime/studio/drive_candidate_handoff.py",
@@ -1103,8 +1103,8 @@
     },
     {
       "path": "core/runtime/studio/main.py",
-      "sha256": "0fbfc28d1c481057310191edf1d84630c9a46bcad3ea3aa0ef6b4c90a903814d",
-      "size": 49862
+      "sha256": "6fd619fd55f00a93a6e790fa1d7448513752cbc5d3578bd9521da617b11439bd",
+      "size": 50764
     },
     {
       "path": "core/runtime/studio/manual_research.py",
@@ -1145,6 +1145,11 @@
       "path": "core/runtime/studio/project_checkpoint.py",
       "sha256": "1bbaa774b60b8677ccc5e51a6e1ffd6ca205b421172bcdecac9370a63a91b13f",
       "size": 21761
+    },
+    {
+      "path": "core/runtime/studio/proofread.py",
+      "sha256": "b6fced7c727efc116db6a047ff677f0924170432a74c6915ae42393892d3e7db",
+      "size": 12222
     },
     {
       "path": "core/runtime/studio/reader_trust.py",
@@ -1233,8 +1238,8 @@
     },
     {
       "path": "core/runtime/studio/zh_tw.py",
-      "sha256": "baa94dec7375c015dc26fe40c7393fc7db90162b97e6ae3967262660f8f8258b",
-      "size": 30214
+      "sha256": "b8597a1d747cc6022483a4a66c47f7a206a2b7ffa330d25043bc8083cb093102",
+      "size": 30265
     },
     {
       "path": "core/scripts/anti_ai_style_validator.py",
@@ -1263,8 +1268,8 @@
     },
     {
       "path": "core/scripts/portable_package.py",
-      "sha256": "9d8b5ec331dd3982d802ee6e4e52de76fd3d8558ad11f2303e7d65c7010f429d",
-      "size": 72928
+      "sha256": "d9da30f44ac85c5c97706c556780c4860aa367d9e5e5e5fbdc4fa767095a3556",
+      "size": 72963
     },
     {
       "path": "core/scripts/validate_portable_skill.py",
@@ -1278,7 +1283,7 @@
     },
     {
       "path": "gemini-extension.json",
-      "sha256": "cfa4fa6a6eb64d64764257fbdaa6b3865127d43c9a8a848505724bbdcdcc4a9e",
+      "sha256": "51c8cb69a471fa8f469910a8c51c9b6f8b89ab0ab6b3f098a8ba699d2da8901f",
       "size": 634
     },
     {
@@ -1288,7 +1293,7 @@
     },
     {
       "path": "skills/novel-studio/INSTALL-MANIFEST.json",
-      "sha256": "375589cb1931e17f75bdc00c6a144469bea4dd2d8d9eac0460f4c1d8d37899dd",
+      "sha256": "95d527a220259114ed1528959053ecf066253e59521d4d09ac546765d8a5cd06",
       "size": 15163
     },
     {
@@ -1303,7 +1308,7 @@
     },
     {
       "path": "skills/novel-studio/LOCAL-CORE.json",
-      "sha256": "a5aaeae9caabb6d22a379447fa78f341c2514a2e7ecdf2835019a2ec00b25ce9",
+      "sha256": "5fb393b29c35c0f03b20e6ee38115c6fab4df799d8452beac5e823e4c4574b54",
       "size": 601
     },
     {
@@ -1483,13 +1488,13 @@
     },
     {
       "path": "skills/novel-studio/references/continuity-record.md",
-      "sha256": "3d4ea4442619668fc3aeaadd9b442936fe6eadff22c2894f00f743fe0d07d403",
-      "size": 24161
+      "sha256": "56ba5ce25c6a1c0953c4b6a0258532127d36babc4103604ffbe432e7118159e0",
+      "size": 26183
     },
     {
       "path": "skills/novel-studio/references/first-session.md",
-      "sha256": "4135aa07e63cdb66c3bac87cfbbe180a0e4bb610e98b017ebea7fa7aea34b3de",
-      "size": 57695
+      "sha256": "24da3c1b7a85c96abb382fb5b9ef973b164359a1aec82f880e2f5ccf68bc8c06",
+      "size": 61001
     },
     {
       "path": "skills/novel-studio/references/host-execution.md",
@@ -1498,8 +1503,8 @@
     },
     {
       "path": "skills/novel-studio/references/local-core.md",
-      "sha256": "b9d6cc89ed463de060c4c91d01546562e08f5a72f6dccb5165c8d5439dca0e83",
-      "size": 22506
+      "sha256": "99ecb232889ebd803cfccf05dc69c4f7eb7882742f174c0ccb87531fc57367e4",
+      "size": 23949
     },
     {
       "path": "skills/novel-studio/references/narrative-acceptance.md",
@@ -1558,7 +1563,7 @@
     },
     {
       "path": "skills/novel-studio/references/portable-evidence/sepia-integration.manifest.json",
-      "sha256": "ccdf16e2626cf46e676e1ef1f16bb253a3b704bd4f6d8813808ebcd03512f8bd",
+      "sha256": "e11eea6bb633e1330f6392464cf01c7a5e1ec892e8f2652048a39ba28ea75234",
       "size": 14603
     },
     {
@@ -1722,7 +1727,7 @@
   "private_manuscript_included": false,
   "raw_research_source_included": false,
   "safety_validation": {
-    "checked_files": 342,
+    "checked_files": 343,
     "checks": [
       "approved-source-inventory",
       "path-policy",
@@ -1739,5 +1744,5 @@
     "canonical_skill_sha256": "3fedba61742a6e0ee8d7f6a637180381f90eb69044a7f682efdb16db36618546",
     "generated_from_single_entry": true
   },
-  "version": "2.9.0-build.hd7b64e15"
+  "version": "2.9.0-build.h43f605cd"
 }

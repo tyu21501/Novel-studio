@@ -163,7 +163,7 @@
     },
     {
       "path": "scripts/portable_package.py",
-      "sha256": "9d8b5ec331dd3982d802ee6e4e52de76fd3d8558ad11f2303e7d65c7010f429d"
+      "sha256": "d9da30f44ac85c5c97706c556780c4860aa367d9e5e5e5fbdc4fa767095a3556"
     },
     {
       "path": "tests/test_reader_final_export_v3.py",
@@ -267,7 +267,7 @@
     },
     {
       "path": "runtime/studio/main.py",
-      "sha256": "0fbfc28d1c481057310191edf1d84630c9a46bcad3ea3aa0ef6b4c90a903814d"
+      "sha256": "6fd619fd55f00a93a6e790fa1d7448513752cbc5d3578bd9521da617b11439bd"
     },
     {
       "path": "runtime/studio/application.py",
@@ -275,11 +275,11 @@
     },
     {
       "path": "runtime/mcp/tool_api.py",
-      "sha256": "29b377bd699bfe5f32030031f24944a924fef84c193ee730f6fc5cf4dcb087ea"
+      "sha256": "2ae7f3e0a828dbaf367f3d1329d115579aeaa285c1c8640cb8c0a694d2ab85f4"
     },
     {
       "path": "runtime/mcp/tool_contracts.py",
-      "sha256": "49fba3e57d58c0ec5b0283b8a6a4f9c7abccc59192bef9b7e9266854479922e1"
+      "sha256": "5aa511c4fffe62c52b90262e4b81aa644f77f57ff4c45bea847b6fe19928efaf"
     },
     {
       "path": "tests/test_studio_application_v3.py",
@@ -291,7 +291,7 @@
     },
     {
       "path": "runtime/studio/zh_tw.py",
-      "sha256": "baa94dec7375c015dc26fe40c7393fc7db90162b97e6ae3967262660f8f8258b"
+      "sha256": "b8597a1d747cc6022483a4a66c47f7a206a2b7ffa330d25043bc8083cb093102"
     },
     {
       "path": "runtime/studio/tests/test_capability_adapters_v290.py",
@@ -342,7 +342,7 @@
     "distribution_projection": true,
     "availability": "MAINTAINER_ONLY_NOT_BUNDLED",
     "withheldTopLevelKeyCount": 0,
-    "withheldHistoryEntryCount": 78,
+    "withheldHistoryEntryCount": 79,
     "rewrittenFields": [
       "timestamps"
     ],

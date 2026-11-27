@@ -82,6 +82,7 @@ COMMAND_LABELS = {
     "continuity-record": "記下一章的連續性筆記（作者確認過的記事，不是正式設定）",
     "continuity-brief": "寫下一場前的連續性摘要",
     "continuity-status": "檢查連續性紀錄",
+    "proofread": "機械校對（只列提醒）",
 }
 
 MODE_LABELS = {

@@ -413,6 +413,11 @@ def continuity_status(arguments: dict[str, Any]) -> dict[str, Any]:
     return envelope(continuity.status(Path(arguments["project"]), graph=arguments.get("graph", False)))
 
 
+def proofread(arguments: dict[str, Any]) -> dict[str, Any]:
+    from runtime.studio import proofread as proofread_module
+    return envelope(proofread_module.proofread(Path(arguments["project"]), path=arguments["path"]))
+
+
 def author_signoff(arguments: dict[str, Any]) -> dict[str, Any]:
     from runtime.studio import author_signoff as signoff_module
     result = signoff_module.signoff(
@@ -492,6 +497,7 @@ HANDLERS: dict[str, Callable[[dict[str, Any]], dict[str, Any]]] = {
     "continuity_record": continuity_record,
     "continuity_brief": continuity_brief,
     "continuity_status": continuity_status,
+    "proofread": proofread,
 }
 
 

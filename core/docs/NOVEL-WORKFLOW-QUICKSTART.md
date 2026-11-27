@@ -181,3 +181,11 @@ python -B runtime/studio/main.py --json continuity-status --project "$NOVEL_PROJ
 - `continuity-brief` 唯讀：寫下一場之前查閱已記下的事實、視角人物知道與相信的事、未交代與已過期限的事項。只有記下來的才查得到，沒有列出不代表沒有發生。
 - `continuity-status` 唯讀：檢查紀錄鏈、還沒記的章節檔、記錄後改過的章節與出處副本；`--graph` 另外輸出人物與紀錄的關聯，`--repair-evidence` 補回遺失的副本（只在章節檔與記錄當時相同時）。
 - 筆記檔格式、對作者的說法與各種拒絕見 [連續性紀錄](../.agents/skills/novel-studio/references/continuity-record.md)；設計與限制見完整倉庫的 `docs/architecture/CONTINUITY-RECORD.md`。系統只驗結構、出處與可判定的矛盾，不判斷內容是否符合正文。
+
+## 9. 機械校對
+
+```bash
+python -B runtime/studio/main.py --json proofread --project "$NOVEL_PROJECT" --path '.studio-work/SCENE-002/draft.md'
+```
+
+唯讀，只列提醒，不改檔、不擋任何步驟。檢查半形標點夾在中文裡、引號與刪節號和專案標點設定（`writingContract.punctuation`）不一致、重複的標點、多餘的空白、常見的簡體字（只收在正體文字裡沒有其他用法的字，寧可漏報）。同音或形近的錯字、漏字、用詞與人名前後不一致查不到；對話流程裡助理在工具之後還要自己通讀一遍，見技能參考「第一次使用與接續」的「給使用者看之前先校對」。破折號的寫法由專案決定，不檢查。
