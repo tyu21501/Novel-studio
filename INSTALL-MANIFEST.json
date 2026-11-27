@@ -3,7 +3,7 @@
   "files": [
     {
       "path": ".antigravity-plugin/plugin.json",
-      "sha256": "967192200e384250e383abc91fd2bf0c7a10a5995de57f4619684770891ecbf2",
+      "sha256": "91bc63f40327aece18d0510a8a7ad111363accbdcb19d76eb377269dc25d92e1",
       "size": 855
     },
     {
@@ -13,12 +13,12 @@
     },
     {
       "path": ".claude-plugin/plugin.json",
-      "sha256": "b146f8d1b184129f834bde35e8c340bdf7724563d5e646dd0bd1eadaf0107364",
+      "sha256": "987aef47d047141e45840907a57a2ab0be5d84625b7919a8be290675d58baf61",
       "size": 812
     },
     {
       "path": ".codex-plugin/plugin.json",
-      "sha256": "d170c9fc0c521fe7e247726acb2c1bd92e4fd2781df0939fdc25cf90b80cdf36",
+      "sha256": "4f61fa846de8a4d0f38a0201c387bef78deedcd932d70da904dd117771f01a92",
       "size": 692
     },
     {
@@ -38,17 +38,17 @@
     },
     {
       "path": "LICENSES.md",
-      "sha256": "568af3a78f9df621566396b44196da5616c91ad263964ae7fa10059fe4bb1c40",
+      "sha256": "5c28a8d5b2197919155fb3d9cb180f9f802595d27a4490abd37ef4f8d2345d4e",
       "size": 6681
     },
     {
       "path": "NOTICE",
-      "sha256": "e2612e5fb7ae6a337f76202569dec79acca6330a9d4968ca408f24c2706936a8",
+      "sha256": "9f5064d941ff843145dfdb426cd3957f5355b312fb937865975355e05aba7476",
       "size": 1658
     },
     {
       "path": "README.md",
-      "sha256": "b815a77ddaf53d5185e2f7a945612efee28f5a21386dcac000f84a55d77abf72",
+      "sha256": "40216e6a283ce9e27cdbd3194554e476bc8e9b12db75bf19d66da9eddc41322e",
       "size": 18274
     },
     {
@@ -248,8 +248,8 @@
     },
     {
       "path": "core/.agents/skills/novel-studio/references/local-core.md",
-      "sha256": "99ecb232889ebd803cfccf05dc69c4f7eb7882742f174c0ccb87531fc57367e4",
-      "size": 23949
+      "sha256": "6fb2848913838a0ab99656f042d5dbfc1c34a29b0bd89873bbc1373d0543c7fb",
+      "size": 24225
     },
     {
       "path": "core/.agents/skills/novel-studio/references/narrative-acceptance.md",
@@ -348,7 +348,7 @@
     },
     {
       "path": "core/.agents/skills/novel-studio/references/research/sepia-integration.manifest.json",
-      "sha256": "e11eea6bb633e1330f6392464cf01c7a5e1ec892e8f2652048a39ba28ea75234",
+      "sha256": "24a30672a2248dc5a0f69eb0144452c435ed05c2108609fbf9ec2e4075928d52",
       "size": 14603
     },
     {
@@ -513,7 +513,7 @@
     },
     {
       "path": "core/INSTALL-MANIFEST.json",
-      "sha256": "f5acdb97c3bad4d03832cbe70c7f58d0743b617cd1257c144ededd048475ad68",
+      "sha256": "aedb5f70a6615f0b4334527e1f13db7a5b44b6f691c1b40b2c70259d3bf5dd3a",
       "size": 48193
     },
     {
@@ -523,17 +523,17 @@
     },
     {
       "path": "core/LICENSES.md",
-      "sha256": "568af3a78f9df621566396b44196da5616c91ad263964ae7fa10059fe4bb1c40",
+      "sha256": "5c28a8d5b2197919155fb3d9cb180f9f802595d27a4490abd37ef4f8d2345d4e",
       "size": 6681
     },
     {
       "path": "core/NOTICE",
-      "sha256": "e2612e5fb7ae6a337f76202569dec79acca6330a9d4968ca408f24c2706936a8",
+      "sha256": "9f5064d941ff843145dfdb426cd3957f5355b312fb937865975355e05aba7476",
       "size": 1658
     },
     {
       "path": "core/SOURCE-PROVENANCE.json",
-      "sha256": "f561b32203de0cb738631fd498663864b7154f9aeedd015544673515bd289c0f",
+      "sha256": "bed9b07f3e3ca1807b958bf4e4c5f11de36c788753d7bb3febab6325a14d093b",
       "size": 8555
     },
     {
@@ -1283,7 +1283,7 @@
     },
     {
       "path": "gemini-extension.json",
-      "sha256": "51c8cb69a471fa8f469910a8c51c9b6f8b89ab0ab6b3f098a8ba699d2da8901f",
+      "sha256": "a9888bc6418cca4029a801cb585a043a1764a12b7538ed31a94c87011801d70d",
       "size": 634
     },
     {
@@ -1293,7 +1293,7 @@
     },
     {
       "path": "skills/novel-studio/INSTALL-MANIFEST.json",
-      "sha256": "95d527a220259114ed1528959053ecf066253e59521d4d09ac546765d8a5cd06",
+      "sha256": "ea9b641c01d7ed5b9f607e95b76c1ebb8a61020f064ab4f1c5edcb1b976e4394",
       "size": 15163
     },
     {
@@ -1303,17 +1303,17 @@
     },
     {
       "path": "skills/novel-studio/LICENSES.md",
-      "sha256": "568af3a78f9df621566396b44196da5616c91ad263964ae7fa10059fe4bb1c40",
+      "sha256": "5c28a8d5b2197919155fb3d9cb180f9f802595d27a4490abd37ef4f8d2345d4e",
       "size": 6681
     },
     {
       "path": "skills/novel-studio/LOCAL-CORE.json",
-      "sha256": "5fb393b29c35c0f03b20e6ee38115c6fab4df799d8452beac5e823e4c4574b54",
+      "sha256": "71bef19a74fd5b692f8075b996a91b121b149dd4f455ac3a004c8aee49eae56f",
       "size": 601
     },
     {
       "path": "skills/novel-studio/NOTICE",
-      "sha256": "e2612e5fb7ae6a337f76202569dec79acca6330a9d4968ca408f24c2706936a8",
+      "sha256": "9f5064d941ff843145dfdb426cd3957f5355b312fb937865975355e05aba7476",
       "size": 1658
     },
     {
@@ -1503,8 +1503,8 @@
     },
     {
       "path": "skills/novel-studio/references/local-core.md",
-      "sha256": "99ecb232889ebd803cfccf05dc69c4f7eb7882742f174c0ccb87531fc57367e4",
-      "size": 23949
+      "sha256": "6fb2848913838a0ab99656f042d5dbfc1c34a29b0bd89873bbc1373d0543c7fb",
+      "size": 24225
     },
     {
       "path": "skills/novel-studio/references/narrative-acceptance.md",
@@ -1563,7 +1563,7 @@
     },
     {
       "path": "skills/novel-studio/references/portable-evidence/sepia-integration.manifest.json",
-      "sha256": "e11eea6bb633e1330f6392464cf01c7a5e1ec892e8f2652048a39ba28ea75234",
+      "sha256": "24a30672a2248dc5a0f69eb0144452c435ed05c2108609fbf9ec2e4075928d52",
       "size": 14603
     },
     {
@@ -1744,5 +1744,5 @@
     "canonical_skill_sha256": "3fedba61742a6e0ee8d7f6a637180381f90eb69044a7f682efdb16db36618546",
     "generated_from_single_entry": true
   },
-  "version": "2.9.0-build.h43f605cd"
+  "version": "2.9.0-build.h7b83fa74"
 }

@@ -219,7 +219,7 @@
     },
     {
       "path": "LICENSES.md",
-      "sha256": "568af3a78f9df621566396b44196da5616c91ad263964ae7fa10059fe4bb1c40"
+      "sha256": "5c28a8d5b2197919155fb3d9cb180f9f802595d27a4490abd37ef4f8d2345d4e"
     },
     {
       "path": "README.md",
@@ -311,7 +311,7 @@
     },
     {
       "path": "scripts/verify_repository_v2.py",
-      "sha256": "530097456b41f4a5a6958d19aba2394ece5c073b6c20d021896f0ff739b539eb"
+      "sha256": "86f1a0edb6e96d2c8ac473b30ba2d8418656eaec5484ee787a59e26d7a0138cf"
     },
     {
       "path": "tests/test_document_localization.py",
@@ -342,7 +342,7 @@
     "distribution_projection": true,
     "availability": "MAINTAINER_ONLY_NOT_BUNDLED",
     "withheldTopLevelKeyCount": 0,
-    "withheldHistoryEntryCount": 79,
+    "withheldHistoryEntryCount": 80,
     "rewrittenFields": [
       "timestamps"
     ],

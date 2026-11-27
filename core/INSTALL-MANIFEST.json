@@ -198,8 +198,8 @@
     },
     {
       "path": ".agents/skills/novel-studio/references/local-core.md",
-      "sha256": "99ecb232889ebd803cfccf05dc69c4f7eb7882742f174c0ccb87531fc57367e4",
-      "size": 23949
+      "sha256": "6fb2848913838a0ab99656f042d5dbfc1c34a29b0bd89873bbc1373d0543c7fb",
+      "size": 24225
     },
     {
       "path": ".agents/skills/novel-studio/references/narrative-acceptance.md",
@@ -298,7 +298,7 @@
     },
     {
       "path": ".agents/skills/novel-studio/references/research/sepia-integration.manifest.json",
-      "sha256": "e11eea6bb633e1330f6392464cf01c7a5e1ec892e8f2652048a39ba28ea75234",
+      "sha256": "24a30672a2248dc5a0f69eb0144452c435ed05c2108609fbf9ec2e4075928d52",
       "size": 14603
     },
     {
@@ -468,17 +468,17 @@
     },
     {
       "path": "LICENSES.md",
-      "sha256": "568af3a78f9df621566396b44196da5616c91ad263964ae7fa10059fe4bb1c40",
+      "sha256": "5c28a8d5b2197919155fb3d9cb180f9f802595d27a4490abd37ef4f8d2345d4e",
       "size": 6681
     },
     {
       "path": "NOTICE",
-      "sha256": "e2612e5fb7ae6a337f76202569dec79acca6330a9d4968ca408f24c2706936a8",
+      "sha256": "9f5064d941ff843145dfdb426cd3957f5355b312fb937865975355e05aba7476",
       "size": 1658
     },
     {
       "path": "SOURCE-PROVENANCE.json",
-      "sha256": "f561b32203de0cb738631fd498663864b7154f9aeedd015544673515bd289c0f",
+      "sha256": "bed9b07f3e3ca1807b958bf4e4c5f11de36c788753d7bb3febab6325a14d093b",
       "size": 8555
     },
     {

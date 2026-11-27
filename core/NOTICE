@@ -16,9 +16,9 @@ full repository. They are not part of the host package, the core bundle or the
 portable skill.
 
 The source-only integration adapters reference these external projects:
-- Hermes Agent, commit c7fe8502a8d8a71e6e8050e1baaad9321f7cca41:
+- Hermes Agent, commit 8fc0374447313e276f6b9a2764bfc750190c966a:
   root LICENSE is MIT, Copyright (c) 2025 Nous Research.
-- ainovel-cli, commit 1c4fd8b3f9f2ade663b238cb2bf1ea7ac7d43bcf:
+- ainovel-cli, commit e05771e136ea32363ca073f88281f46abb8373c0:
   root LICENSE contains Apache License 2.0, while README labels it MIT.
   This upstream inconsistency remains unresolved. This notice records the
   discrepancy without changing or replacing upstream statements or inferring

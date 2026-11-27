@@ -108,7 +108,7 @@
         "notice": "LICENSES.md section 4"
       },
       "integrationManifest": ".agents/skills/novel-studio/references/research/sepia-integration.manifest.json",
-      "integrationManifestSha256": "e11eea6bb633e1330f6392464cf01c7a5e1ec892e8f2652048a39ba28ea75234",
+      "integrationManifestSha256": "24a30672a2248dc5a0f69eb0144452c435ed05c2108609fbf9ec2e4075928d52",
       "classification": {
         "directCopies": 0,
         "licenseNoticeCopies": 1,
