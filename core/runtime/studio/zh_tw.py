@@ -79,6 +79,9 @@ COMMAND_LABELS = {
     "style-decide": "記錄文風作者決定",
     "author-signoff": "作者自行簽收（非讀者驗收、非正式定稿）",
     "author-signoff-status": "查詢作者自行簽收紀錄",
+    "continuity-record": "記下一章的連續性筆記（作者確認過的記事，不是正式設定）",
+    "continuity-brief": "寫下一場前的連續性摘要",
+    "continuity-status": "檢查連續性紀錄",
 }
 
 MODE_LABELS = {

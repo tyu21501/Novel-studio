@@ -166,3 +166,18 @@ python -B runtime/studio/main.py --json author-signoff-status --project "$NOVEL_
 
 - `style-decide` 記錄作者對文風契約欄位的決定（三個標點欄位，以及目前或接入時為「作者保留」的欄位）。預覽列出每個欄位的舊值、新值與 `plan_sha256`；寫入時以相同參數加上 `--write --expected-plan-sha256 <plan_sha256>`，並在專案的 `.studio/style-decisions/` 留下編號收據。規則見 [零作品啟動與設定清單](../.agents/skills/novel-studio/references/zero-project-planning.md)。
 - `author-signoff` 讓作者宣告選定的章節是自己的定稿。預覽列出章節與 `plan_sha256`；寫入時以相同參數加上 `--write --decision-ref <作者決定的定位> --expected-plan-sha256 <plan_sha256>`，產生合併稿與編號收據。收據明載沒有讀者驗收，也不是正式定稿；它不取代 `verify-reader` 與 `export-final`。三種匯出的差別見 [受信讀者驗證與定稿匯出](../.agents/skills/novel-studio/references/reader-finalization.md) 的「三種匯出與作者簽收」。
+
+## 8. 連續性紀錄
+
+每一章寫完後，把之後還用得到的事（誰知道什麼、發生了什麼、留下哪些待交代的事）記成作者確認過的記事索引。它存在專案的 `.studio/continuity/`，不是正式設定：不改狀態帳本與伏筆登記表，也不進 `prepare-generation` 的檢查。
+
+```bash
+python -B runtime/studio/main.py --json continuity-record --project "$NOVEL_PROJECT" --input "$NOVEL_PROJECT/.studio-work/continuity/chapter-001.json"
+python -B runtime/studio/main.py --json continuity-brief --project "$NOVEL_PROJECT" --actor '<視角人物>'
+python -B runtime/studio/main.py --json continuity-status --project "$NOVEL_PROJECT"
+```
+
+- `continuity-record` 先預覽（不寫入），列出每筆紀錄的白話說明、要讓作者知道的事與 `plan_sha256`；寫入時以相同參數加上 `--write --source-ref <作者確認的定位> --expected-plan-sha256 <plan_sha256>`。每次寫入是一個只新增、以雜湊串接的紀錄檔，並留一份章節檔的副本當出處；定位由呼叫端記錄，不是獨立的人工驗證。
+- `continuity-brief` 唯讀：寫下一場之前查閱已記下的事實、視角人物知道與相信的事、未交代與已過期限的事項。只有記下來的才查得到，沒有列出不代表沒有發生。
+- `continuity-status` 唯讀：檢查紀錄鏈、還沒記的章節檔、記錄後改過的章節與出處副本；`--graph` 另外輸出人物與紀錄的關聯，`--repair-evidence` 補回遺失的副本（只在章節檔與記錄當時相同時）。
+- 筆記檔格式、對作者的說法與各種拒絕見 [連續性紀錄](../.agents/skills/novel-studio/references/continuity-record.md)；設計與限制見完整倉庫的 `docs/architecture/CONTINUITY-RECORD.md`。系統只驗結構、出處與可判定的矛盾，不判斷內容是否符合正文。

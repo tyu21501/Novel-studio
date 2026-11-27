@@ -391,6 +391,28 @@ def style_decide(arguments: dict[str, Any]) -> dict[str, Any]:
     return envelope(result)
 
 
+def continuity_record(arguments: dict[str, Any]) -> dict[str, Any]:
+    from runtime.studio import continuity
+    result = continuity.record(
+        Path(arguments["project"]), input_path=Path(arguments["input"]), write=arguments.get("write", False),
+        source_ref=arguments.get("source_ref"), expected_plan_sha256=arguments.get("expected_plan_sha256"))
+    return envelope(result)
+
+
+def continuity_brief(arguments: dict[str, Any]) -> dict[str, Any]:
+    from runtime.studio import continuity
+    result = continuity.brief(
+        Path(arguments["project"]), chapter=arguments.get("chapter"), story_time=arguments.get("story_time"),
+        actor=arguments.get("actor"), about=arguments.get("about"), limit=arguments.get("limit"),
+        max_chars=arguments.get("max_chars"))
+    return envelope(result)
+
+
+def continuity_status(arguments: dict[str, Any]) -> dict[str, Any]:
+    from runtime.studio import continuity
+    return envelope(continuity.status(Path(arguments["project"]), graph=arguments.get("graph", False)))
+
+
 def author_signoff(arguments: dict[str, Any]) -> dict[str, Any]:
     from runtime.studio import author_signoff as signoff_module
     result = signoff_module.signoff(
@@ -467,6 +489,9 @@ HANDLERS: dict[str, Callable[[dict[str, Any]], dict[str, Any]]] = {
     "author_signoff": author_signoff,
     "author_signoff_status": author_signoff_status,
     "project_export": project_export,
+    "continuity_record": continuity_record,
+    "continuity_brief": continuity_brief,
+    "continuity_status": continuity_status,
 }
 
 

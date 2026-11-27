@@ -212,6 +212,37 @@ TOOLS = [
                  "force": {"type": "boolean", "description": "預設 false；true 會覆寫同名的既有工作稿。"}},
                 ["project"]),
          read_only=False, idempotent=False),
+    tool("continuity_record", "記下一章的連續性筆記",
+         "與指令 continuity-record 相同：把一章的連續性筆記（誰知道什麼、發生了什麼、留下哪些待交代的事）記進專案的 .studio/continuity/"
+         "（預設只預覽）。這是作者確認過的記事索引，不是正式設定，不改狀態帳本。write=true 須附 source_ref"
+         "（作者看過清單後表示同意的原話定位，由呼叫端記錄，不是獨立人工驗證）與預覽回傳的 expected_plan_sha256；預覽時不可帶 source_ref。"
+         "不得由模型代作者確認。",
+         schema({"project": IDENTITY_PROPERTIES["project"],
+                 "input": {"type": "string", "description": "連續性筆記檔（JSON）的路徑；格式見技能參考 continuity-record.md。"},
+                 "write": {"type": "boolean", "description": "預設 false 只預覽；作者看過清單並同意後才設為 true。"},
+                 "source_ref": {"type": "string", "description": "作者同意的定位，寫成「種類:定位」的單行文字；只用於 write=true。"},
+                 "expected_plan_sha256": {"type": "string"}},
+                ["project", "input"]),
+         read_only=False, idempotent=False),
+    tool("continuity_brief", "寫下一場前的連續性摘要",
+         "與指令 continuity-brief 相同：唯讀列出已記下的事實、視角人物知道與相信的事、還沒交代與已過期限的事項。"
+         "只有記下來的才查得到，沒有列出的事不代表沒有發生；內容是作者確認過的記事，不是正式設定，也不保證語意正確。",
+         schema({"project": IDENTITY_PROPERTIES["project"],
+                 "chapter": {"type": "integer", "description": "要寫的章序；不給就是已記錄的最後一章的下一章。"},
+                 "story_time": {"type": "integer", "description": "故事時間（整數刻度）；倒敘時填較早的時間。"},
+                 "actor": {"type": "string", "description": "視角人物；給了才列出這個人物知道、相信、聽過與想要的事。"},
+                 "about": {"type": "array", "items": {"type": "string"}, "description": "關鍵字；任一符合即列出。"},
+                 "limit": {"type": "integer", "description": "最多列出幾筆（預設 60）。"},
+                 "max_chars": {"type": "integer", "description": "列出的文字總長上限（預設 20000）。"}},
+                ["project"]),
+         read_only=True),
+    tool("continuity_status", "檢查連續性紀錄",
+         "與指令 continuity-status 相同（不含 --repair-evidence，補留底請用指令）：唯讀檢查紀錄鏈是否完整、每章記了幾筆、"
+         "哪些章節檔還沒記、哪些章節記錄後被改過、章節留底是否齊全；graph=true 另外回傳人物與紀錄的關聯。不代表任何驗收結果。",
+         schema({"project": IDENTITY_PROPERTIES["project"],
+                 "graph": {"type": "boolean", "description": "預設 false；true 另外回傳 nodes 與 edges。"}},
+                ["project"]),
+         read_only=True),
     tool("validate_artifact", "驗證工作產物", "驗證 Novel Studio JSON 工作產物，不修改內容；task-brief 另列出永遠無法登錄的交付（新簡報會被 start-task 拒絕；已開始任務的簡報也照列）。", schema({"kind": {"type": "string", "enum": ["task-brief", "story-contract", "planning-contract", "spoiler-boundary", "editorial-report", "narrative-evidence", "release-gate"]}, "path": {"type": "string"}}, ["kind", "path"]), read_only=True),
     tool("research_query", "研究查詢", "只讀取核准的衍生研究中繼資料，不回傳 Drive 原始位元組或小說正文。", schema({"work_id": {"type": "string"}, "source_id": {"type": "string"}, "task_id": {"type": "string"}, "rule_id": {"type": "string"}}), read_only=True),
 ]

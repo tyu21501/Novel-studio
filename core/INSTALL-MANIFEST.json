@@ -177,14 +177,19 @@
       "size": 6663
     },
     {
+      "path": ".agents/skills/novel-studio/references/continuity-record.md",
+      "sha256": "3d4ea4442619668fc3aeaadd9b442936fe6eadff22c2894f00f743fe0d07d403",
+      "size": 24161
+    },
+    {
       "path": ".agents/skills/novel-studio/references/engine-map.md",
       "sha256": "497cfc26f56e333298eac2026fcf973f1a50d97ab4ed5a0db4515fbd36332aca",
       "size": 3671
     },
     {
       "path": ".agents/skills/novel-studio/references/first-session.md",
-      "sha256": "2d4a26db57b423c3a00e6ab7402a830243d0914b3c8842a3f8aa2db0a37d2af7",
-      "size": 55386
+      "sha256": "4135aa07e63cdb66c3bac87cfbbe180a0e4bb610e98b017ebea7fa7aea34b3de",
+      "size": 57695
     },
     {
       "path": ".agents/skills/novel-studio/references/host-execution.md",
@@ -193,8 +198,8 @@
     },
     {
       "path": ".agents/skills/novel-studio/references/local-core.md",
-      "sha256": "fca4432a4e0ca9ba77fa296a0a341cfddce68bcaeaf4465fb97d4e253629b439",
-      "size": 22000
+      "sha256": "b9d6cc89ed463de060c4c91d01546562e08f5a72f6dccb5165c8d5439dca0e83",
+      "size": 22506
     },
     {
       "path": ".agents/skills/novel-studio/references/narrative-acceptance.md",
@@ -293,7 +298,7 @@
     },
     {
       "path": ".agents/skills/novel-studio/references/research/sepia-integration.manifest.json",
-      "sha256": "286b62500e188ab369f7210dd7ca048bfeae450aca60149b42a39096d69b4979",
+      "sha256": "ccdf16e2626cf46e676e1ef1f16bb253a3b704bd4f6d8813808ebcd03512f8bd",
       "size": 14603
     },
     {
@@ -473,7 +478,7 @@
     },
     {
       "path": "SOURCE-PROVENANCE.json",
-      "sha256": "13fc017340c662e3487f006a16fef37dae5c913d617e80d71992225bd62789df",
+      "sha256": "b79d52ab4021e086bb809f4be565a2323af0c1634d579f146d393f983f7680d5",
       "size": 8555
     },
     {
@@ -483,8 +488,8 @@
     },
     {
       "path": "docs/NOVEL-WORKFLOW-QUICKSTART.md",
-      "sha256": "e3e38fe49ce4502d7e59ea1e01faf47866ce9c1c358c8b91cc9d705cd724829c",
-      "size": 17858
+      "sha256": "029081498911737c11879529f78cc50510b00f7a250294b0fa42086ea5e2b6a4",
+      "size": 19730
     },
     {
       "path": "docs/PORTABLE-INSTALLATION.md",
@@ -968,13 +973,13 @@
     },
     {
       "path": "runtime/mcp/tool_api.py",
-      "sha256": "2c271dadd670d2509a916d2d4b66d7ca6ca6b092dc022bab15dc458bc5710249",
-      "size": 22450
+      "sha256": "29b377bd699bfe5f32030031f24944a924fef84c193ee730f6fc5cf4dcb087ea",
+      "size": 23610
     },
     {
       "path": "runtime/mcp/tool_contracts.py",
-      "sha256": "ae3e3eb74fa5a10f4a7454e7afce9b5eac1938b170cfd06ac29df7d21ac8cd97",
-      "size": 31788
+      "sha256": "49fba3e57d58c0ec5b0283b8a6a4f9c7abccc59192bef9b7e9266854479922e1",
+      "size": 34974
     },
     {
       "path": "runtime/studio/application.py",
@@ -1005,6 +1010,11 @@
       "path": "runtime/studio/comparative_eval.py",
       "sha256": "73b43646bdf782f546fa53259d7365dc077417e4c0f1285316000c0fecf45f8d",
       "size": 24288
+    },
+    {
+      "path": "runtime/studio/continuity.py",
+      "sha256": "624c70b0b0ff1afe8822316fb285e5780d84325bf22b6cb4f50c0d23fd62a2ce",
+      "size": 91744
     },
     {
       "path": "runtime/studio/drive_candidate_handoff.py",
@@ -1038,8 +1048,8 @@
     },
     {
       "path": "runtime/studio/main.py",
-      "sha256": "e941b7afa5bf703fa7b13e74fd7a64a863c57f1f80f078f873415abdc82f5543",
-      "size": 45243
+      "sha256": "0fbfc28d1c481057310191edf1d84630c9a46bcad3ea3aa0ef6b4c90a903814d",
+      "size": 49862
     },
     {
       "path": "runtime/studio/manual_research.py",
@@ -1168,8 +1178,8 @@
     },
     {
       "path": "runtime/studio/zh_tw.py",
-      "sha256": "8f030e28cbbbea9efeea236d2c2e9f83581aaaf3ac6da4fc3f81bd3e0ab51b41",
-      "size": 29993
+      "sha256": "baa94dec7375c015dc26fe40c7393fc7db90162b97e6ae3967262660f8f8258b",
+      "size": 30214
     },
     {
       "path": "scripts/anti_ai_style_validator.py",
@@ -1198,8 +1208,8 @@
     },
     {
       "path": "scripts/portable_package.py",
-      "sha256": "a4218b8c45d291a7da4bc49f27b40e5e397ba50436c02e26a1b35b428b9a999f",
-      "size": 72853
+      "sha256": "9d8b5ec331dd3982d802ee6e4e52de76fd3d8558ad11f2303e7d65c7010f429d",
+      "size": 72928
     },
     {
       "path": "scripts/validate_portable_skill.py",
@@ -1223,7 +1233,7 @@
   "private_manuscript_included": false,
   "raw_research_source_included": false,
   "safety_validation": {
-    "checked_files": 242,
+    "checked_files": 244,
     "checks": [
       "approved-source-inventory",
       "path-policy",

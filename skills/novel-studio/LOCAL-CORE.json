@@ -1,11 +1,11 @@
 {
   "core_install_manifest": "../../core/INSTALL-MANIFEST.json",
-  "core_install_manifest_sha256": "84efa572b8c061458f3c948b6d44cf7a3774b132935ee79b6600688a0ae2c47a",
+  "core_install_manifest_sha256": "7b0e3b0d5433bd1568977aba073ced4ed9f92ff00d4f5fa850572fdb4b66991f",
   "core_root": "../../core",
   "entry_skill": "../../core/.agents/skills/novel-studio/SKILL.md",
   "mcp_server": "../../core/runtime/mcp/server.py",
   "package_source": "tyu21501/Novel-studio",
-  "package_version": "2.9.0-build.h9df21d33",
+  "package_version": "2.9.0-build.hd7b64e15",
   "project_cli": "../../core/.agents/skills/novel-studio/scripts/novel_agents.py",
   "python_minimum": "3.10",
   "schema_version": "1.0.0",

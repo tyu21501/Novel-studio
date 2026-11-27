@@ -104,6 +104,9 @@
 | `revalidate-task` | `revalidate_task` | 無 |
 | `author-signoff` | `author_signoff` | 多個 `--chapter` 合成清單 `chapters` |
 | `author-signoff-status` | `author_signoff_status` | 無 |
+| `continuity-record` | `continuity_record` | 無（`input` 給筆記檔的絕對路徑） |
+| `continuity-brief` | `continuity_brief` | 多個 `--about` 合成清單 `about`；`chapter`、`story_time`、`limit`、`max_chars` 給整數 |
+| `continuity-status` | `continuity_status` | 工具沒有 `--repair-evidence`：補留底維持用指令 |
 | 專案工具 `status` | `project_status` | 指令的第一個位置參數是 `project` |
 | 專案工具 `adopt` | `project_adopt` | 指令的第一個位置參數是 `project`；多個 `--existing-folder` 合成清單 `existing_folders`。帶 `--tab`、`--status-note`，或 `--exclude` 與 `--exclude-reason` 的接入維持用指令 |
 | 專案工具 `export` | `project_export` | 指令的第一個位置參數是 `project` |
@@ -165,7 +168,7 @@
 ## 對作者怎麼說
 
 - 每一段新對話第一次執行指令前，先說一次：「接下來助理程式會逐次請你同意幾個指令。這些指令只在你的電腦上執行，用來建立和讀寫小說資料夾；看不懂內容沒關係，可以問我每一個在做什麼。」
-- 對作者說話時，專案資料夾叫「小說資料夾」，狀態帳本叫「連續性紀錄」。
+- 對作者說話時，專案資料夾叫「小說資料夾」；每一章寫完後記下的記事叫「連續性紀錄」（見 [連續性紀錄](continuity-record.md)）。正式狀態帳本是另一個東西，對話流程不更新它，作者沒問就不提。
 - 指令輸出的 JSON、雜湊與版本號是助理自己處理的內部資料，不必唸給作者聽，也不要求作者輸入。
 - 結果、警告與被拒絕的原因必須用白話轉述，不可省略。
 - `--zh-tw` 輸出第一行的 `[通過] <指令名稱>` 只表示指令執行完成、沒有出錯，不是對稿子或簽收的評語；回答作者時看輸出的內容，不看這一行。

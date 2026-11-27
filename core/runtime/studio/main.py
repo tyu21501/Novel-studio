@@ -173,6 +173,38 @@ def parser() -> argparse.ArgumentParser:
              '以及逐章檢視（每個目前的章節由哪一筆簽收涵蓋、是否仍相同）')
     author_signoff_status.add_argument('--project', type=Path, required=True, action=GivenOnce)
 
+    # 連續性紀錄：作者確認過的記事索引，存在專案的 .studio/continuity/；不是正式設定，不改狀態帳本，也不送進 prepare-generation。
+    continuity_record = sub.add_parser(
+        'continuity-record',
+        help='把一章的連續性筆記記下來（預設只預覽）：誰知道什麼、發生了什麼、留下哪些待交代的事；'
+             '寫入需 --write、--source-ref 與預覽的 --expected-plan-sha256。這是作者確認過的記事索引，不是正式設定')
+    continuity_record.add_argument('--project', type=Path, required=True, action=GivenOnce)
+    continuity_record.add_argument('--input', dest='input_path', type=Path, required=True, action=GivenOnce, metavar='NOTES.json',
+                                   help='連續性筆記檔（JSON）；格式見技能參考 continuity-record.md')
+    continuity_record.add_argument('--write', action='store_true', help='依預覽計畫寫入一筆不可變的紀錄與章節留底；內容相同的重複寫入只重播')
+    continuity_record.add_argument('--source-ref', action=GivenOnce,
+                                   help='作者看過清單後表示同意的定位，只用於 --write（預覽不可帶）；寫成「種類:定位」的單行文字，'
+                                        '例如 conversation:<今天日期> 作者看過這一章的連續性清單後說「可以，記下來」（呼叫端記錄，不是獨立人工驗證）')
+    continuity_record.add_argument('--expected-plan-sha256', action=GivenOnce, help='預覽輸出的 plan_sha256')
+    continuity_brief = sub.add_parser(
+        'continuity-brief',
+        help='唯讀：寫下一場之前要看的連續性摘要——已記下的事實、視角人物知道與相信的事、還沒交代與已過期限的事項；'
+             '沒有列出的事不代表沒有發生')
+    continuity_brief.add_argument('--project', type=Path, required=True, action=GivenOnce)
+    continuity_brief.add_argument('--chapter', type=int, action=GivenOnce, help='要寫的章序；不給就是已記錄的最後一章的下一章')
+    continuity_brief.add_argument('--story-time', type=int, action=GivenOnce, help='故事時間（整數刻度）；倒敘時填較早的時間，不給就是已記錄的最晚時間')
+    continuity_brief.add_argument('--actor', action=GivenOnce, help='視角人物；給了才列出這個人物知道、相信、聽過與想要的事')
+    continuity_brief.add_argument('--about', action='append', default=None, metavar='KEYWORD', help='只列出文字裡含這個關鍵字的紀錄；可重複（任一符合即列出）')
+    continuity_brief.add_argument('--limit', type=int, action=GivenOnce, help='最多列出幾筆（預設 60）；被省略的筆數會在 truncated 裡回報')
+    continuity_brief.add_argument('--max-chars', type=int, action=GivenOnce, help='列出的文字總長上限（預設 20000）')
+    continuity_status = sub.add_parser(
+        'continuity-status',
+        help='唯讀：連續性紀錄的檢查——紀錄鏈是否完整、每章記了幾筆、哪些章節檔還沒記、哪些章節記錄後被改過、章節留底是否齊全')
+    continuity_status.add_argument('--project', type=Path, required=True, action=GivenOnce)
+    continuity_status.add_argument('--graph', action='store_true', help='另外輸出人物與紀錄的關聯（nodes／edges），給畫圖用')
+    continuity_status.add_argument('--repair-evidence', action='store_true',
+                                   help='章節留底不見、而章節檔與記錄時完全相同的，重新補上留底（會寫入 .studio/continuity/evidence/）')
+
     rules = sub.add_parser("research-rule-brief", help="唯讀候選技法檢索；不執行研究或晉升")
     rules.add_argument("--catalog", type=Path, required=True)
     rules.add_argument("--query", type=Path, required=True)
@@ -436,6 +468,18 @@ def main() -> int:
             payload = style_decisions.decide(
                 args.project, sets=args.sets, source_ref=args.source_ref, note=args.note, write=args.write,
                 expected_plan_sha256=args.expected_plan_sha256)
+            emit({'ok': True, **payload}, args.json, args.zh_tw, args.command)
+            return 0
+        if args.command in ('continuity-record', 'continuity-brief', 'continuity-status'):
+            from runtime.studio import continuity
+            if args.command == 'continuity-record':
+                payload = continuity.record(args.project, input_path=args.input_path, write=args.write, source_ref=args.source_ref,
+                                            expected_plan_sha256=args.expected_plan_sha256)
+            elif args.command == 'continuity-brief':
+                payload = continuity.brief(args.project, chapter=args.chapter, story_time=args.story_time, actor=args.actor,
+                                           about=args.about, limit=args.limit, max_chars=args.max_chars)
+            else:
+                payload = continuity.status(args.project, repair_evidence=args.repair_evidence, graph=args.graph)
             emit({'ok': True, **payload}, args.json, args.zh_tw, args.command)
             return 0
         if args.command in ('author-signoff', 'author-signoff-status'):
