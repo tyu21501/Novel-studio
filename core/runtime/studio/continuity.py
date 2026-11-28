@@ -31,6 +31,7 @@ from datetime import date
 from functools import wraps
 import hashlib
 import json
+import math
 import os
 from pathlib import Path
 import re
@@ -57,7 +58,7 @@ LIMITS = {
     "record_bytes": 4_000_000, "line_ranges": 8, "retract": 60, "labels": 60, "sequence": 999_999,
     "chapter": 100_000, "story_time": 10_000_000, "brief_records": 60, "brief_chars": 20_000,
     "brief_open_items": 40, "overdue_notices": 10, "brief_time_labels": 40,
-    "suggested_items": 8,
+    "suggested_items": 8, "focus_chars": 2000, "reread_chapters": 5, "reread_shared_terms": 3, "related_open_items": 8, "related_shared_terms": 2, "roster": 60,
 }
 DEFAULT_DUE_HORIZON = 30
 DEFAULT_TIME_STEP = 10
@@ -897,15 +898,21 @@ def describe(row: dict[str, Any], entries: dict[tuple[str, str], dict[str, Any]]
     return f"伏筆，對應「{promise['commitment'] if promise else '紀錄 ' + row['promise_id']}」（{_STATUS_LABEL.get(row['status'], row['status'])}）"
 
 
+def _evidence_file(chain: Chain, ref: dict[str, Any]) -> str | None:
+    """這個出處指的是哪個章節檔。內容完全相同的幾個檔案共用一份留底，所以要再看章序：取記成那一章的那個檔案。"""
+    candidates = sorted(chain.source_paths.get(ref["path"], ()))
+    same_chapter = [path for path in candidates if chain.path_chapter.get(path) == ref["chapter"]]
+    return (same_chapter or candidates or [None])[0]
+
+
 def _public_row(row: dict[str, Any], chain_like: Chain | None, entries: dict[tuple[str, str], dict[str, Any]], *,
                 labels: dict[int, str], paths: dict[str, str] | None = None) -> dict[str, Any]:
     reference = _key(row["kind"], row["id"])
     item = {"id": reference, "kind": row["kind"], "label": _KIND_LABEL[row["kind"]], "text": describe(row, entries),
             "chapter": row["at_chapter"], "story_time": row["story_time"], "lines": _lines_text(row)}
     known = dict(paths or {})
-    if chain_like is not None:
-        known.update({evidence: source["path"] for evidence, source in chain_like.sources.items()})
-    files = sorted({known[ref["path"]] for ref in row["evidence"] if ref["path"] in known})
+    located = ((_evidence_file(chain_like, ref) if chain_like is not None else None) or known.get(ref["path"]) for ref in row["evidence"])
+    files = sorted({path for path in located if path})
     if files:
         item["files"] = files  # 行號所指的章節檔（記錄當時的路徑）
     if row["story_time"] in labels:
@@ -946,6 +953,62 @@ def _bounded_open(lists: dict[str, list[dict[str, Any]]], *, at_chapter: int) ->
 
 def _fold(name: str) -> str:
     return "".join(char for char in unicodedata.normalize("NFKC", name).casefold() if not char.isspace())
+
+
+def _grams(text: str) -> set[str]:
+    """比對用的字元二元組：去掉空白與標點、不分全半形與大小寫。中文沒有空格分詞，用相鄰兩個字當單位最穩定。"""
+    cleaned = "".join(char for char in _fold(text) if unicodedata.category(char)[0] in "LN")
+    if len(cleaned) < 2:
+        return {cleaned} if cleaned else set()
+    return {cleaned[index:index + 2] for index in range(len(cleaned) - 1)}
+
+
+def _row_names(row: dict[str, Any], entries: dict[tuple[str, str], dict[str, Any]]) -> list[str]:
+    """一筆紀錄牽涉到的名字：人物、對象、事實的主題（知情與讀者已知則看它指的那個事實）。"""
+    names = [row[field] for field in ("actor", "audience", "subject") if isinstance(row.get(field), str)]
+    if row["kind"] in ("knowledge", "reader_info"):
+        fact = entries.get(("world_fact", row["fact_id"]))
+        if fact is not None:
+            names.append(fact["subject"])
+    return names
+
+
+# 怎樣才算真的和構想對上（strong）：對到一個不常見的名字，或共有的用字加起來夠稀有。
+# 只對到到處都有的名字或用字（長篇裡的主角、「的時候」）不算，否則每一章都會被建議重讀。
+_DISTINCT_NAME = 0.5  # 名字的稀有度到這裡才算不常見（大約是：出現的筆數不超過候選筆數的平方根）
+_DISTINCT_TEXT = 1.0  # 共有用字的稀有度合計
+
+
+def _rank_by_focus(rows: list[dict[str, Any]], texts: dict[tuple[str, str], str], entries: dict[tuple[str, str], dict[str, Any]], *,
+                   focus: str, target_chapter: int) -> dict[tuple[str, str], dict[str, Any]]:
+    """每一筆紀錄和這一場的構想有多相關：名字出現在構想裡最重，其次是文字重疊，最後才是遠近。
+
+    全部是字面比對，不懂語意。越少見的名字與字詞越有分量：長篇裡主角幾乎每一筆都有，光憑主角的名字分不出哪一筆要緊。
+    """
+    folded, focus_grams = _fold(focus), _grams(focus)
+    row_grams: dict[tuple[str, str], set[str]] = {}
+    row_names: dict[tuple[str, str], set[str]] = {}
+    seen: dict[str, int] = {}
+    for row in rows:
+        identity = (row["kind"], row["id"])
+        row_grams[identity] = _grams(texts[identity])
+        row_names[identity] = {name for name in _row_names(row, entries) if len(_fold(name)) >= 2 and _fold(name) in folded}
+        for token in (*(row_grams[identity] & focus_grams), *(f"name:{name}" for name in row_names[identity])):
+            seen[token] = seen.get(token, 0) + 1
+    scale = math.log1p(len(rows)) or 1.0
+    weight = {token: math.log1p(len(rows) / count) / scale for token, count in seen.items()}  # 只出現一次的是 1，到處都有的趨近 0
+    scores = {}
+    for row in rows:
+        identity = (row["kind"], row["id"])
+        grams, names = row_grams[identity], row_names[identity]
+        shared = grams & focus_grams
+        overlap = sum(weight[gram] for gram in shared) / (max(len(grams), 8) / 8) ** 0.5
+        recency = 0.5 / (1.0 + max(0, target_chapter - row["at_chapter"]) / 20.0)  # 遠近只在其他條件差不多時才分得出高下
+        strong = (any(weight[f"name:{name}"] >= _DISTINCT_NAME for name in names)
+                  or sum(weight[gram] for gram in shared) >= _DISTINCT_TEXT)
+        scores[identity] = {"score": round(3.0 * sum(weight[f"name:{name}"] for name in names) + 2.0 * overlap + recency, 4),
+                            "matched_names": sorted(names), "shared_terms": len(shared), "strong": strong}
+    return scores
 
 
 def _actors(entries: dict[tuple[str, str], dict[str, Any]]) -> set[str]:
@@ -1262,8 +1325,11 @@ def _changed_list(states: dict[str, Any]) -> list[dict[str, Any]]:
 
 @_contained
 def brief(project: Any, *, chapter: Any = None, story_time: Any = None, actor: Any = None, about: Any = None,
-          limit: Any = None, max_chars: Any = None) -> dict[str, Any]:
-    """唯讀：規劃下一場要看的事實、視角人物的認知、未回收與逾期的事項。"""
+          limit: Any = None, max_chars: Any = None, focus: Any = None) -> dict[str, Any]:
+    """唯讀：規劃下一場要看的事實、視角人物的認知、未回收與逾期的事項。
+
+    給了 focus（這一場的構想，一兩句話）時，各組改依相關程度排列，並回傳建議重讀的章節與行號；沒給時由近到遠。
+    """
     root = _project_root(project)
     config = read_project_config(root)
     chain = read_chain(root)
@@ -1278,6 +1344,13 @@ def brief(project: Any, *, chapter: Any = None, story_time: Any = None, actor: A
     if not isinstance(keywords, list) or len(keywords) > 20:
         raise _fail("--about 最多 20 個關鍵字")
     keywords = [_fold(_text(word, "--about 的關鍵字", limit=80)) for word in keywords]
+    focus_text = None
+    if focus is not None:
+        if not isinstance(focus, str) or not focus.strip() or len(focus) > LIMITS["focus_chars"]:
+            raise _fail(f"--focus 要是 1 到 {LIMITS['focus_chars']} 字的文字（這一場的構想）")
+        if any(unicodedata.category(char) == "Cs" for char in focus):
+            raise _fail("--focus 含有無法處理的字元")
+        focus_text = focus.strip()
     budget_records = LIMITS["brief_records"] if limit is None else limit
     budget_chars = LIMITS["brief_chars"] if max_chars is None else max_chars
     if type(budget_records) is not int or not 1 <= budget_records <= 500 or type(budget_chars) is not int or not 500 <= budget_chars <= 200_000:
@@ -1314,7 +1387,14 @@ def brief(project: Any, *, chapter: Any = None, story_time: Any = None, actor: A
     open_items = _open_items(visible, at_chapter=target_chapter, first=chain.first)
     soon = [item for item in open_items["open"] if type(item["due_chapter"]) is int and item["due_chapter"] - target_chapter <= 3]
     order = lambda row: (-row["at_chapter"], -row["story_time"], row["id"])  # noqa: E731  最近的章節優先
+    scores: dict[tuple[str, str], dict[str, Any]] = {}
+    if focus_text is not None:
+        candidates = [*view, *facts, *others]
+        scores = _rank_by_focus(candidates, {(row["kind"], row["id"]): describe(row, visible) for row in candidates}, visible,
+                                focus=focus_text, target_chapter=target_chapter)
+        order = lambda row: (-scores[(row["kind"], row["id"])]["score"], -row["at_chapter"], -row["story_time"], row["id"])  # noqa: E731
     groups = {"viewpoint": sorted(view, key=order), "facts": sorted(facts, key=order), "unsettled": sorted(others, key=order)}
+    listed_rows: list[dict[str, Any]] = []
     out: dict[str, list[dict[str, Any]]] = {name: [] for name in groups}
     used_chars, used_records, dropped = 0, 0, {name: 0 for name in groups}
     # 三組輪流取，各自由近到遠：任何一組再多，也不會把另外兩組擠到一筆都不剩
@@ -1329,6 +1409,9 @@ def brief(project: Any, *, chapter: Any = None, story_time: Any = None, actor: A
             if used_chars + len(item["text"]) > budget_chars:
                 dropped[name] += 1
                 continue
+            if focus_text is not None:
+                item["relevance"] = scores[(rows[position]["kind"], rows[position]["id"])]
+            listed_rows.append(rows[position])
             out[name].append(item)
             used_records += 1
             used_chars += len(item["text"])
@@ -1337,9 +1420,51 @@ def brief(project: Any, *, chapter: Any = None, story_time: Any = None, actor: A
     changed = _changed_list(states)
     shown_labels = sorted(labels.items())
     label_limit = LIMITS["brief_time_labels"]
+    reread, related = None, None
+    if focus_text is not None:
+        # 這一場可能碰到的未回收事項：不受「離到期最近的 40 筆」限制，從全部還沒回收的裡面挑字面上對得上的
+        by_id = {item["id"]: {**item, "overdue": group == "overdue"} for group in ("overdue", "open") for item in open_items[group]}
+        unsettled_rows = [visible[identity] for identity in sorted(visible) if _key(*identity) in by_id]
+        open_scores = _rank_by_focus(unsettled_rows, {(row["kind"], row["id"]): by_id[_key(row["kind"], row["id"])]["text"]
+                                                      for row in unsettled_rows}, visible, focus=focus_text, target_chapter=target_chapter)
+        touched = sorted((row for row in unsettled_rows
+                          if open_scores[(row["kind"], row["id"])]["strong"]
+                          and (open_scores[(row["kind"], row["id"])]["matched_names"]
+                               or open_scores[(row["kind"], row["id"])]["shared_terms"] >= LIMITS["related_shared_terms"])),
+                         key=lambda row: (-open_scores[(row["kind"], row["id"])]["score"], row["kind"], row["id"]))
+        related = {"items": [{**by_id[_key(row["kind"], row["id"])], "relevance": open_scores[(row["kind"], row["id"])]}
+                             for row in touched[:LIMITS["related_open_items"]]],
+                   "omitted": max(0, len(touched) - LIMITS["related_open_items"])}
+        # 建議重讀：列出來的紀錄裡，真的和構想對得上的（名字出現，或文字重疊夠多），它們的出處在哪幾章、哪幾行
+        spots: dict[tuple[int, str], dict[str, Any]] = {}
+        for row, relevance in (*((row, scores[(row["kind"], row["id"])]) for row in listed_rows),
+                               *((row, open_scores[(row["kind"], row["id"])]) for row in touched[:LIMITS["related_open_items"]])):
+            if not relevance["strong"] or (not relevance["matched_names"] and relevance["shared_terms"] < LIMITS["reread_shared_terms"]):
+                continue
+            for ref in row["evidence"]:
+                path = _evidence_file(chain, ref)
+                if path is None:
+                    continue
+                spot = spots.setdefault((ref["chapter"], path), {"chapter": ref["chapter"], "path": path, "score": 0.0, "spans": set(),
+                                                                 "records": set(), "stale": False})
+                spot["score"] += relevance["score"]
+                spot["spans"].add((ref["line_start"], ref["line_end"]))
+                spot["records"].add(_key(row["kind"], row["id"]))
+                # 行號是記錄當時那一版的：章節之後改過，或這筆紀錄不是照最新一版記的，行號可能對不上
+                if chain.latest_source.get(path) != ref["path"] or states["chapters"].get(path, {}).get("state") != "unchanged":
+                    spot["stale"] = True
+        ranked = sorted(spots.values(), key=lambda spot: (-spot["score"], -spot["chapter"], spot["path"]))
+        reread = {"chapters": [{"chapter": spot["chapter"], "path": spot["path"],
+                                "lines": [list(span) for span in sorted(spot["spans"])][:LIMITS["line_ranges"] * 2],
+                                "records": sorted(spot["records"])[:20], "line_numbers_may_be_stale": spot["stale"]}
+                               for spot in ranked[:LIMITS["reread_chapters"]]],
+                  "omitted": max(0, len(ranked) - LIMITS["reread_chapters"]),
+                  "basis": "literal-name-and-text-overlap-not-semantic"}
     return {
         "command": "continuity-brief", "authority": AUTHORITY, "chapter": target_chapter, "story_time": moment,
-        "actor": viewpoint, "about": [] if about is None else list(about),
+        "actor": viewpoint, "about": [] if about is None else list(about), "focus": focus_text, "reread": reread,
+        "related_open_items": related,
+        "ordering": "relevance-to-focus" if focus_text is not None else "most-recent-first",
         "recorded": {"sequence": chain.sequence, "latest_chapter": chain.latest_chapter, "records": len(chain.entries)},
         "facts": out["facts"], "viewpoint": out["viewpoint"], "unsettled": out["unsettled"],
         "open_items": open_lists, "open_counts": open_counts, "open_items_omitted": open_omitted,
@@ -1484,8 +1609,23 @@ def status(project: Any, *, repair_evidence: Any = False, graph: Any = False) ->
     for items in open_lists.values():
         items.sort(key=lambda item: (item["due_chapter"] if type(item["due_chapter"]) is int else 10 ** 9, item["id"]))
     open_counts = {name: len(items) for name, items in open_lists.items()}
+    roster: dict[tuple[str, str], dict[str, Any]] = {}
+    for identity, row in chain.entries.items():
+        if identity in withheld:
+            continue
+        for kind_name, names in (("person", [row[field] for field in ("actor", "audience") if isinstance(row.get(field), str)]),
+                                 ("subject", [row["subject"]] if row["kind"] == "world_fact" else [])):
+            for name in names:
+                entry = roster.setdefault((kind_name, name), {"name": name, "type": kind_name, "records": 0,
+                                                              "first_chapter": row["at_chapter"], "last_chapter": row["at_chapter"]})
+                entry["records"] += 1
+                entry["first_chapter"] = min(entry["first_chapter"], row["at_chapter"])
+                entry["last_chapter"] = max(entry["last_chapter"], row["at_chapter"])
+    roster_list = sorted(roster.values(), key=lambda entry: (-entry["last_chapter"], -entry["records"], entry["type"], entry["name"]))
     result = {
         "command": "continuity-status", "authority": AUTHORITY,
+        # 已經用過的人物名稱與事實主題（最近出現的優先）：整理新的筆記時沿用同一個寫法
+        "roster": roster_list[:LIMITS["roster"]], "roster_omitted": max(0, len(roster_list) - LIMITS["roster"]),
         "chain": {"ok": True, "sequence": chain.sequence, "latest_chapter": chain.latest_chapter, "records": len(chain.entries),
                   "retracted": len(chain.retracted), "last_sha256": chain.last_sha256},
         "chapters": [{"chapter": number, "records": count} for number, count in sorted(per_chapter.items())],

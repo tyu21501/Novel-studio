@@ -195,6 +195,8 @@ def parser() -> argparse.ArgumentParser:
     continuity_brief.add_argument('--story-time', type=int, action=GivenOnce, help='故事時間（整數刻度）；倒敘時填較早的時間，不給就是已記錄的最晚時間')
     continuity_brief.add_argument('--actor', action=GivenOnce, help='視角人物；給了才列出這個人物知道、相信、聽過與想要的事')
     continuity_brief.add_argument('--about', action='append', default=None, metavar='KEYWORD', help='只列出文字裡含這個關鍵字的紀錄；可重複（任一符合即列出）')
+    continuity_brief.add_argument('--focus', action=GivenOnce, metavar='TEXT',
+                                  help='這一場的構想（一兩句話）；給了就依相關程度排列，並列出建議重讀的章節與行號。字面比對，不懂語意')
     continuity_brief.add_argument('--limit', type=int, action=GivenOnce, help='最多列出幾筆（預設 60）；被省略的筆數會在 truncated 裡回報')
     continuity_brief.add_argument('--max-chars', type=int, action=GivenOnce, help='列出的文字總長上限（預設 20000）')
     continuity_status = sub.add_parser(
@@ -489,7 +491,7 @@ def main() -> int:
                                             expected_plan_sha256=args.expected_plan_sha256)
             elif args.command == 'continuity-brief':
                 payload = continuity.brief(args.project, chapter=args.chapter, story_time=args.story_time, actor=args.actor,
-                                           about=args.about, limit=args.limit, max_chars=args.max_chars)
+                                           about=args.about, limit=args.limit, max_chars=args.max_chars, focus=args.focus)
             else:
                 payload = continuity.status(args.project, repair_evidence=args.repair_evidence, graph=args.graph)
             emit({'ok': True, **payload}, args.json, args.zh_tw, args.command)

@@ -226,19 +226,23 @@ TOOLS = [
          read_only=False, idempotent=False),
     tool("continuity_brief", "寫下一場前的連續性摘要",
          "與指令 continuity-brief 相同：唯讀列出已記下的事實、視角人物知道與相信的事、還沒交代與已過期限的事項。"
-         "只有記下來的才查得到，沒有列出的事不代表沒有發生；內容是作者確認過的記事，不是正式設定，也不保證語意正確。",
+         "只有記下來的才查得到，沒有列出的事不代表沒有發生；內容是作者確認過的記事，不是正式設定，也不保證語意正確。"
+         "給了 focus 就把和這一場對得上的舊紀錄排到前面，另外列出會碰到的未回收事項與建議重讀的章節行號；那是字面比對，不懂語意。",
          schema({"project": IDENTITY_PROPERTIES["project"],
                  "chapter": {"type": "integer", "description": "要寫的章序；不給就是已記錄的最後一章的下一章。"},
                  "story_time": {"type": "integer", "description": "故事時間（整數刻度）；倒敘時填較早的時間。"},
                  "actor": {"type": "string", "description": "視角人物；給了才列出這個人物知道、相信、聽過與想要的事。"},
                  "about": {"type": "array", "items": {"type": "string"}, "description": "關鍵字；任一符合即列出。"},
+                 "focus": {"type": "string", "description": "這一場的構想（一兩句話，最多 2000 字），用作品裡的人名與說法寫；"
+                                                           "給了就依相關程度排列，並回傳 related_open_items 與 reread。"},
                  "limit": {"type": "integer", "description": "最多列出幾筆（預設 60）。"},
                  "max_chars": {"type": "integer", "description": "列出的文字總長上限（預設 20000）。"}},
                 ["project"]),
          read_only=True),
     tool("continuity_status", "檢查連續性紀錄",
          "與指令 continuity-status 相同（不含 --repair-evidence，補留底請用指令）：唯讀檢查紀錄鏈是否完整、每章記了幾筆、"
-         "哪些章節檔還沒記、哪些章節記錄後被改過、章節留底是否齊全；graph=true 另外回傳人物與紀錄的關聯。不代表任何驗收結果。",
+         "哪些章節檔還沒記、哪些章節記錄後被改過、章節留底是否齊全；roster 是已經用過的人物名稱與事實主題（整理新筆記時沿用同一個寫法）；"
+         "graph=true 另外回傳人物與紀錄的關聯。不代表任何驗收結果。",
          schema({"project": IDENTITY_PROPERTIES["project"],
                  "graph": {"type": "boolean", "description": "預設 false；true 另外回傳 nodes 與 edges。"}},
                 ["project"]),

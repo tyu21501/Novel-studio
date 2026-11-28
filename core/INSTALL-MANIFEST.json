@@ -178,8 +178,8 @@
     },
     {
       "path": ".agents/skills/novel-studio/references/continuity-record.md",
-      "sha256": "56ba5ce25c6a1c0953c4b6a0258532127d36babc4103604ffbe432e7118159e0",
-      "size": 26183
+      "sha256": "1b3486d9df6c7f468a60f62e781e4735c89769355f9fc790a95f16e893515b1a",
+      "size": 29077
     },
     {
       "path": ".agents/skills/novel-studio/references/engine-map.md",
@@ -188,8 +188,8 @@
     },
     {
       "path": ".agents/skills/novel-studio/references/first-session.md",
-      "sha256": "24da3c1b7a85c96abb382fb5b9ef973b164359a1aec82f880e2f5ccf68bc8c06",
-      "size": 61001
+      "sha256": "1ba4be27c46fd40b5e4fbc75279aba1a921a2c2f4cc333821320250701bca650",
+      "size": 61227
     },
     {
       "path": ".agents/skills/novel-studio/references/host-execution.md",
@@ -198,8 +198,8 @@
     },
     {
       "path": ".agents/skills/novel-studio/references/local-core.md",
-      "sha256": "6fb2848913838a0ab99656f042d5dbfc1c34a29b0bd89873bbc1373d0543c7fb",
-      "size": 24225
+      "sha256": "3ec843ea6716d60477af56946e5b591181f90b5f47abbf358d182d79a6a2d9ed",
+      "size": 24255
     },
     {
       "path": ".agents/skills/novel-studio/references/narrative-acceptance.md",
@@ -298,7 +298,7 @@
     },
     {
       "path": ".agents/skills/novel-studio/references/research/sepia-integration.manifest.json",
-      "sha256": "24a30672a2248dc5a0f69eb0144452c435ed05c2108609fbf9ec2e4075928d52",
+      "sha256": "951a918ec7c86d9906ef1ad034a0ff61a53fe0b6ab36ee8e956fe014c18df297",
       "size": 14603
     },
     {
@@ -478,7 +478,7 @@
     },
     {
       "path": "SOURCE-PROVENANCE.json",
-      "sha256": "bed9b07f3e3ca1807b958bf4e4c5f11de36c788753d7bb3febab6325a14d093b",
+      "sha256": "53124a0f3d4aa5136f2a2206768b2c11dcda1cbf186fefc5cf6716f10ca69785",
       "size": 8555
     },
     {
@@ -488,8 +488,8 @@
     },
     {
       "path": "docs/NOVEL-WORKFLOW-QUICKSTART.md",
-      "sha256": "ab3c0532d0145f64d67f2dbdd616456ff3f74bff7031b189b5afcf85185f6dd5",
-      "size": 20464
+      "sha256": "7e1182958d9003de68a443592bc3334afdd6b5725c0c053c40f56d7bea73f851",
+      "size": 20823
     },
     {
       "path": "docs/PORTABLE-INSTALLATION.md",
@@ -973,13 +973,13 @@
     },
     {
       "path": "runtime/mcp/tool_api.py",
-      "sha256": "2ae7f3e0a828dbaf367f3d1329d115579aeaa285c1c8640cb8c0a694d2ab85f4",
-      "size": 23861
+      "sha256": "7fb52b2358856cb09cd1e3dacdfc63a457cc7fc63985c2404ba434052a186c7a",
+      "size": 23891
     },
     {
       "path": "runtime/mcp/tool_contracts.py",
-      "sha256": "5aa511c4fffe62c52b90262e4b81aa644f77f57ff4c45bea847b6fe19928efaf",
-      "size": 35626
+      "sha256": "41b1f16706ba656dcaa9dbc09a8ba82dfb74a075e741b68c42cfe043980b28ad",
+      "size": 36220
     },
     {
       "path": "runtime/studio/application.py",
@@ -1013,8 +1013,8 @@
     },
     {
       "path": "runtime/studio/continuity.py",
-      "sha256": "b2cf2d0f87ac1285a2539f4c3fde61ec3249653671082bc26ffdac2a847124bb",
-      "size": 92150
+      "sha256": "13cc714daab733bacd32315ac506fefab483c8ad93387e99da846c2a50e2d5b4",
+      "size": 102638
     },
     {
       "path": "runtime/studio/drive_candidate_handoff.py",
@@ -1048,8 +1048,8 @@
     },
     {
       "path": "runtime/studio/main.py",
-      "sha256": "6fd619fd55f00a93a6e790fa1d7448513752cbc5d3578bd9521da617b11439bd",
-      "size": 50764
+      "sha256": "6f20f8af5744070cbe7fe68ce5ebf847fab899b70c6ba4f2f8dc0601f95f6cc9",
+      "size": 51045
     },
     {
       "path": "runtime/studio/manual_research.py",

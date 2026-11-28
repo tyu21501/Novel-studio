@@ -267,7 +267,7 @@
     },
     {
       "path": "runtime/studio/main.py",
-      "sha256": "6fd619fd55f00a93a6e790fa1d7448513752cbc5d3578bd9521da617b11439bd"
+      "sha256": "6f20f8af5744070cbe7fe68ce5ebf847fab899b70c6ba4f2f8dc0601f95f6cc9"
     },
     {
       "path": "runtime/studio/application.py",
@@ -275,11 +275,11 @@
     },
     {
       "path": "runtime/mcp/tool_api.py",
-      "sha256": "2ae7f3e0a828dbaf367f3d1329d115579aeaa285c1c8640cb8c0a694d2ab85f4"
+      "sha256": "7fb52b2358856cb09cd1e3dacdfc63a457cc7fc63985c2404ba434052a186c7a"
     },
     {
       "path": "runtime/mcp/tool_contracts.py",
-      "sha256": "5aa511c4fffe62c52b90262e4b81aa644f77f57ff4c45bea847b6fe19928efaf"
+      "sha256": "41b1f16706ba656dcaa9dbc09a8ba82dfb74a075e741b68c42cfe043980b28ad"
     },
     {
       "path": "tests/test_studio_application_v3.py",
@@ -311,7 +311,7 @@
     },
     {
       "path": "scripts/verify_repository_v2.py",
-      "sha256": "86f1a0edb6e96d2c8ac473b30ba2d8418656eaec5484ee787a59e26d7a0138cf"
+      "sha256": "7a78da6c0e3d92fa2312abaf52facf65128c2c750786574542614828d418102a"
     },
     {
       "path": "tests/test_document_localization.py",
@@ -342,7 +342,7 @@
     "distribution_projection": true,
     "availability": "MAINTAINER_ONLY_NOT_BUNDLED",
     "withheldTopLevelKeyCount": 0,
-    "withheldHistoryEntryCount": 80,
+    "withheldHistoryEntryCount": 83,
     "rewrittenFields": [
       "timestamps"
     ],

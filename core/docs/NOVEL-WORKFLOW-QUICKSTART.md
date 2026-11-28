@@ -173,13 +173,13 @@ python -B runtime/studio/main.py --json author-signoff-status --project "$NOVEL_
 
 ```bash
 python -B runtime/studio/main.py --json continuity-record --project "$NOVEL_PROJECT" --input "$NOVEL_PROJECT/.studio-work/continuity/chapter-001.json"
-python -B runtime/studio/main.py --json continuity-brief --project "$NOVEL_PROJECT" --actor '<視角人物>'
+python -B runtime/studio/main.py --json continuity-brief --project "$NOVEL_PROJECT" --actor '<視角人物>' --focus '<這一場的構想>'
 python -B runtime/studio/main.py --json continuity-status --project "$NOVEL_PROJECT"
 ```
 
 - `continuity-record` 先預覽（不寫入），列出每筆紀錄的白話說明、要讓作者知道的事與 `plan_sha256`；寫入時以相同參數加上 `--write --source-ref <作者確認的定位> --expected-plan-sha256 <plan_sha256>`。每次寫入是一個只新增、以雜湊串接的紀錄檔，並留一份章節檔的副本當出處；定位由呼叫端記錄，不是獨立的人工驗證。
-- `continuity-brief` 唯讀：寫下一場之前查閱已記下的事實、視角人物知道與相信的事、未交代與已過期限的事項。只有記下來的才查得到，沒有列出不代表沒有發生。
-- `continuity-status` 唯讀：檢查紀錄鏈、還沒記的章節檔、記錄後改過的章節與出處副本；`--graph` 另外輸出人物與紀錄的關聯，`--repair-evidence` 補回遺失的副本（只在章節檔與記錄當時相同時）。
+- `continuity-brief` 唯讀：寫下一場之前查閱已記下的事實、視角人物知道與相信的事、未交代與已過期限的事項。只有記下來的才查得到，沒有列出不代表沒有發生。加上 `--focus`（一兩句這一場的構想）時，和這一場對得上的舊紀錄排到前面，並列出會碰到的未交代事項（`related_open_items`）與建議重讀的章節行號（`reread`）；那是字面比對，換了說法就對不上。
+- `continuity-status` 唯讀：檢查紀錄鏈、還沒記的章節檔、記錄後改過的章節與出處副本，並列出已經用過的人物名稱與事實主題（`roster`）；`--graph` 另外輸出人物與紀錄的關聯，`--repair-evidence` 補回遺失的副本（只在章節檔與記錄當時相同時）。
 - 筆記檔格式、對作者的說法與各種拒絕見 [連續性紀錄](../.agents/skills/novel-studio/references/continuity-record.md)；設計與限制見完整倉庫的 `docs/architecture/CONTINUITY-RECORD.md`。系統只驗結構、出處與可判定的矛盾，不判斷內容是否符合正文。
 
 ## 9. 機械校對

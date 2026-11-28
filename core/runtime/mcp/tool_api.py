@@ -404,7 +404,7 @@ def continuity_brief(arguments: dict[str, Any]) -> dict[str, Any]:
     result = continuity.brief(
         Path(arguments["project"]), chapter=arguments.get("chapter"), story_time=arguments.get("story_time"),
         actor=arguments.get("actor"), about=arguments.get("about"), limit=arguments.get("limit"),
-        max_chars=arguments.get("max_chars"))
+        max_chars=arguments.get("max_chars"), focus=arguments.get("focus"))
     return envelope(result)
 
 

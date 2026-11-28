@@ -118,7 +118,7 @@
 | `author-signoff` | `author_signoff` | 多個 `--chapter` 合成清單 `chapters` |
 | `author-signoff-status` | `author_signoff_status` | 無 |
 | `continuity-record` | `continuity_record` | 無（`input` 給筆記檔的絕對路徑） |
-| `continuity-brief` | `continuity_brief` | 多個 `--about` 合成清單 `about`；`chapter`、`story_time`、`limit`、`max_chars` 給整數 |
+| `continuity-brief` | `continuity_brief` | 多個 `--about` 合成清單 `about`；`chapter`、`story_time`、`limit`、`max_chars` 給整數；`--focus` 是文字 `focus` |
 | `continuity-status` | `continuity_status` | 工具沒有 `--repair-evidence`：補留底維持用指令 |
 | `proofread` | `proofread` | 無 |
 | 專案工具 `status` | `project_status` | 指令的第一個位置參數是 `project` |
